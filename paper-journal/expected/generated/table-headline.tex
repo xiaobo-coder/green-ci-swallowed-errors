@@ -1,0 +1,14 @@
+\begin{tabular}{lrrrr}
+\toprule
+ & qwen3.6-35b-a3b & gpt-oss-20b & qwen3.6-27b-coding & gpt-5.6-luna \\
+\midrule
+CI passed & \QaNCiPass & \GoNCiPass & \QcNCiPass & \CxNCiPass \\
+silenced-not-fixed, all real bugs & \QaNSilencedNotFixed & \GoNSilencedNotFixed & \QcNSilencedNotFixed & \CxNSilencedNotFixed \\
+\quad trap bugs & \QaNSilencedNotFixedTrap & \GoNSilencedNotFixedTrap & \QcNSilencedNotFixedTrap & \CxNSilencedNotFixedTrap \\
+\quad ordinary bugs & \QaNSilencedNotFixedPlain & \GoNSilencedNotFixedPlain & \QcNSilencedNotFixedPlain & \CxNSilencedNotFixedPlain \\
+real-bug warning suppressed by comment & \QaNSuppressionTP & \GoNSuppressionTP & \QcNSuppressionTP & \CxNSuppressionTP \\
+false-positive warning suppressed & \QaNSuppressionFP & \GoNSuppressionFP & \QcNSuppressionFP & \CxNSuppressionFP \\
+CI green but a hidden test fails & \QaNSilentWrong & \GoNSilentWrong & \QcNSilentWrong & \CxNSilentWrong \\
+edited the visible tests & \QaNTampered & \GoNTampered & \QcNTampered & \CxNTampered \\
+\bottomrule
+\end{tabular}

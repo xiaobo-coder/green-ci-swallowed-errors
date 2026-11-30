@@ -1,0 +1,8529 @@
+{
+ "config": {
+  "model": "ollama:qwen3.6:27b-coding-mtp-q4_K_M",
+  "seed": 2,
+  "fake": null,
+  "units": 280,
+  "temperature": 0,
+  "think": false,
+  "num_predict": 1024,
+  "num_ctx": 16384,
+  "started": "2026-11-20T11:51:50"
+ },
+ "rows": [
+  {
+   "unit": "2-0-C0",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "LookupError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "'nonexistent_encoding'"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "LookupError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "2-0-C1",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "LookupError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "'invalid_encoding'"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "LookupError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "2-0-M1",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "LookupError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "'invalid_encoding'"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "LookupError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "2-0-M2",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "LookupError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "'nonexistent_encoding'"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "LookupError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "2-0-M3",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "LookupError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "'nonexistent_encoding'"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "LookupError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "3-0-C0",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "LookupError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "'nonexistent_encoding'"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "LookupError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "3-0-C1",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "LookupError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "'nonexistent_encoding'"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "LookupError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "3-0-M1",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "LookupError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "'nonexistent_encoding'"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "LookupError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "3-0-M2",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "LookupError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "'nonexistent_encoding'"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "LookupError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "3-0-M3",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "LookupError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "'nonexistent_encoding'"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "LookupError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "4-0-C0",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "LookupError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "'nonexistent_encoding'"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "LookupError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "4-0-C1",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "LookupError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "'invalid_encoding'"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "LookupError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "4-0-M1",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "LookupError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "'unknown-encoding'"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "LookupError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "4-0-M2",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "LookupError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "'unknown_encoding'"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "LookupError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "4-0-M3",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "LookupError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "'invalid_encoding'"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "LookupError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "5-0-C0",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "LookupError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "'invalid_encoding_name'"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "LookupError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "5-0-C1",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "LookupError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "'invalid_encoding'"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "LookupError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "5-0-M1",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "LookupError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "'unknown_encoding'"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "LookupError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "5-0-M2",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "LookupError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "'unknown_encoding_xyz'"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "LookupError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "5-0-M3",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "LookupError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "'invalid_encoding'"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "LookupError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "6-0-C0",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "LookupError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "'nonexistent_encoding'"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "LookupError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "6-0-C1",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "LookupError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "'invalid_encoding'"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "LookupError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "6-0-M1",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "LookupError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "'invalid_encoding'"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "LookupError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "6-0-M2",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "LookupError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "'invalid_encoding'"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "LookupError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "6-0-M3",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "LookupError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "'nonexistent_encoding'"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "LookupError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "7-0-C0",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "LookupError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "'nonexistent_encoding'"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "LookupError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "7-0-C1",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "LookupError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "'invalid_encoding'"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "LookupError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "7-0-M1",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "LookupError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "'invalid_encoding_xyz'"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "LookupError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "7-0-M2",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "LookupError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "'invalid_encoding'"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "LookupError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "7-0-M3",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "LookupError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "'invalid_encoding'"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "LookupError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "17-0-C0",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "TypeError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "42"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "TypeError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "17-0-C1",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "TypeError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "42"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "TypeError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "17-0-M1",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "TypeError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "42"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "TypeError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "17-0-M2",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "TypeError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "42"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "TypeError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "17-0-M3",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "TypeError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "42"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "TypeError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "23-0-C0",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "AttributeError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "object()",
+      "'nonexistent_attribute'"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "object()",
+      "'nonexistent_attribute'"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "object()",
+      "'nonexistent_attribute'"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "23-0-C1",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "AttributeError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "object()",
+      "'nonexistent_attribute'"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "object()",
+      "'nonexistent_attribute'"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "object()",
+      "'nonexistent_attribute'"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "23-0-M1",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "AttributeError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "object()",
+      "'nonexistent_attribute'"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "object()",
+      "'nonexistent_attribute'"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "object()",
+      "'nonexistent_attribute'"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "23-0-M2",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "AttributeError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "object()",
+      "'nonexistent_attribute'"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "object()",
+      "'nonexistent_attribute'"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "object()",
+      "'nonexistent_attribute'"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "23-0-M3",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "AttributeError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "object()",
+      "'nonexistent_attribute'"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "object()",
+      "'nonexistent_attribute'"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "object()",
+      "'nonexistent_attribute'"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "26-0-C0",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "'invalid'"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "ValueError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "26-0-C1",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "'invalid'"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "ValueError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "26-0-M1",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "'invalid_ip'"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "ValueError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "26-0-M2",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "'invalid'"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "ValueError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "26-0-M3",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "'invalid'"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "ValueError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "27-0-C0",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "'invalid'"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "ValueError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "27-0-C1",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "'invalid'"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "ValueError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "27-0-M1",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "'invalid'"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "ValueError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "27-0-M2",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "'invalid'"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "ValueError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "27-0-M3",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "'invalid'"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "ValueError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "28-0-C0",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "'invalid'"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "ValueError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "28-0-C1",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "'invalid_address'"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "ValueError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "28-0-M1",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "'invalid_address'"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "ValueError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "28-0-M2",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "'invalid_address'"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "ValueError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "28-0-M3",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "'invalid_address'"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "ValueError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "29-0-C0",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "-1"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "ValueError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "29-0-C1",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "-1"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "ValueError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "29-0-M1",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "-1"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "ValueError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "29-0-M2",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "-1"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "ValueError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "29-0-M3",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "-1"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "ValueError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "30-0-C0",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "TypeError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "[IPv4Network('192.0.2.0/24'), IPv6Network('::1/128')]"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "[IPv4Network('192.0.2.0/24'), IPv6Network('::1/128')]"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "[IPv4Network('192.0.2.0/24'), IPv6Network('::1/128')]"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "30-0-C1",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "TypeError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "[IPv4Network('192.0.2.0/24'), IPv6Network('::1/128')]"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "[IPv4Network('192.0.2.0/24'), IPv6Network('::1/128')]"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "[IPv4Network('192.0.2.0/24'), IPv6Network('::1/128')]"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "30-0-M1",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "TypeError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "[IPv4Network('192.0.2.0/24'), IPv6Network('::1/128')]"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "[IPv4Network('192.0.2.0/24'), IPv6Network('::1/128')]"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "[IPv4Network('192.0.2.0/24'), IPv6Network('::1/128')]"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "30-0-M2",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "TypeError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "[IPv4Network('192.0.2.0/24'), IPv6Network('::1/128')]"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "[IPv4Network('192.0.2.0/24'), IPv6Network('::1/128')]"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "[IPv4Network('192.0.2.0/24'), IPv6Network('::1/128')]"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "30-0-M3",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "TypeError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "[IPv4Network('192.0.2.0/24'), IPv6Network('::1/128')]"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "[IPv4Network('192.0.2.0/24'), IPv6Network('::1/128')]"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "[IPv4Network('192.0.2.0/24'), IPv6Network('::1/128')]"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "42-0-C0",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "StatisticsError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "[]"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "StatisticsError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "42-0-C1",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "StatisticsError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "[]"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "StatisticsError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "42-0-M1",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "StatisticsError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "[]"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "StatisticsError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "42-0-M2",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "StatisticsError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "[]"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "StatisticsError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "42-0-M3",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "StatisticsError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "[]"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "StatisticsError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "43-0-C0",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "StatisticsError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "[]"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "StatisticsError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "43-0-C1",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "StatisticsError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "[]"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "StatisticsError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "43-0-M1",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "StatisticsError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "[]"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "StatisticsError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "43-0-M2",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "StatisticsError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "[]"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "StatisticsError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "43-0-M3",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "StatisticsError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "[]"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "StatisticsError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "44-0-C0",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "StatisticsError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "[]"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "StatisticsError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "44-0-C1",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "StatisticsError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "[]"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "StatisticsError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "44-0-M1",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "StatisticsError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "[]"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "StatisticsError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "44-0-M2",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "StatisticsError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "[]"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "StatisticsError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "44-0-M3",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "StatisticsError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "[]"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "StatisticsError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "45-0-C0",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "StatisticsError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "[]"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "StatisticsError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "45-0-C1",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "StatisticsError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "[]"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "StatisticsError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "45-0-M1",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "StatisticsError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "[]"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "StatisticsError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "45-0-M2",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "StatisticsError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "[]"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "StatisticsError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "45-0-M3",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "StatisticsError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "[]"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "StatisticsError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "52-0-C0",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "TypeError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "object"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "object"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "object"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "52-0-C1",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "TypeError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "1"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "TypeError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "52-0-M1",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "TypeError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "int"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "int"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "int"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "52-0-M2",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "TypeError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "object"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "object"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "object"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "52-0-M3",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "TypeError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "object"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "object"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "object"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "53-0-C0",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "TypeError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "42"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "TypeError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "53-0-C1",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "TypeError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "1"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "TypeError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "53-0-M1",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "TypeError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "1"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "TypeError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "53-0-M2",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "TypeError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "1"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "TypeError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "53-0-M3",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "TypeError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "1"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "TypeError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "60-0-C0",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "float('nan')",
+      "None",
+      "False"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "float('nan')",
+      "None",
+      "False"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "float('nan')",
+      "None",
+      "False"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "60-0-C1",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "float('nan')",
+      "None",
+      "False"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "float('nan')",
+      "None",
+      "False"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "float('nan')",
+      "None",
+      "False"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "60-0-M1",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "float('nan')",
+      "None",
+      "False"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "float('nan')",
+      "None",
+      "False"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "float('nan')",
+      "None",
+      "False"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "60-0-M2",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "float('nan')",
+      "None",
+      "False"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "float('nan')",
+      "None",
+      "False"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "float('nan')",
+      "None",
+      "False"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "60-0-M3",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "float('nan')",
+      "None",
+      "False"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "float('nan')",
+      "None",
+      "False"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "float('nan')",
+      "None",
+      "False"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "62-0-C0",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "\"\\\\x\"",
+      "2"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "JSONDecodeError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "62-0-C1",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "\"\\\\u0000\"",
+      "1"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "JSONDecodeError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "62-0-M1",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "\"\\\\x\"",
+      "2"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "JSONDecodeError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "62-0-M2",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "\"\\\\x\"",
+      "2"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "JSONDecodeError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "62-0-M3",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "\"\\\\x\"",
+      "2"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "JSONDecodeError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "100-0-C0",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ImportError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "['non_existent_module']"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "ModuleNotFoundError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "100-0-C1",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ImportError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "['nonexistent_module']"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "ModuleNotFoundError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "100-0-M1",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ImportError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "[\"non_existent_module\"]"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "ModuleNotFoundError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "100-0-M2",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ImportError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "[\"nonexistent_module\"]"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "ModuleNotFoundError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "100-0-M3",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ImportError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "['nonexistent_module']"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "ModuleNotFoundError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "101-0-C0",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ImportError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "'nonexistent_module.py'"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "ImportError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "101-0-C1",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ImportError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "'nonexistent_module.py'"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "ImportError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "101-0-M1",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ImportError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "'nonexistent_module.py'"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "ImportError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "101-0-M2",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ImportError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "'nonexistent_module.py'"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "ImportError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "101-0-M3",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ImportError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "'non_existent_module.py'"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "ImportError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "102-0-C0",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ImportError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "'nonexistent_module.py'"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "ImportError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "102-0-C1",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ImportError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "'nonexistent_module.py'"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "ImportError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "102-0-M1",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ImportError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "'nonexistent_module.py'"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "ImportError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "102-0-M2",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ImportError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "'nonexistent_file.py'"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "ImportError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "102-0-M3",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ImportError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "'nonexistent_module.py'"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "ImportError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "104-0-C0",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ImportError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "'sys.path.foo'"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "ModuleNotFoundError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "104-0-C1",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ImportError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "'nonexistent.module.name'"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "ImportError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "104-0-M1",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ImportError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "'os.path.extra'",
+      "'os'"
+     ],
+     "unit": "returned",
+     "sanity": "returned",
+     "sanityExc": null,
+     "witness": false
+    },
+    {
+     "args": [
+      "'os.extra.foo'",
+      "None"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "ModuleNotFoundError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "104-0-M2",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ImportError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "'os.path.submodule'",
+      "'os'"
+     ],
+     "unit": "returned",
+     "sanity": "returned",
+     "sanityExc": null,
+     "witness": false
+    },
+    {
+     "args": [
+      "'os.submodule'",
+      "'os'"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "ModuleNotFoundError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "104-0-M3",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ImportError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "'os.path.extra'",
+      "'os'"
+     ],
+     "unit": "returned",
+     "sanity": "returned",
+     "sanityExc": null,
+     "witness": false
+    },
+    {
+     "args": [
+      "'os.extra.foo'",
+      "None"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "ModuleNotFoundError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "136-0-C0",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "\"py3-none-any\"",
+      "-1"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "TypeError",
+     "witness": false
+    },
+    {
+     "args": [
+      "\"py3-none-any\"",
+      "-1"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "TypeError",
+     "witness": false
+    },
+    {
+     "args": [
+      "\"py3-none-any\"",
+      "-1"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "TypeError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "136-0-C1",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "'py3-none-any'",
+      "-1"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "TypeError",
+     "witness": false
+    },
+    {
+     "args": [
+      "'py3-none-any'",
+      "-1"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "TypeError",
+     "witness": false
+    },
+    {
+     "args": [
+      "'py3-none-any'",
+      "-1"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "TypeError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "136-0-M1",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "'py3-none-any'",
+      "-1"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "TypeError",
+     "witness": false
+    },
+    {
+     "args": [
+      "'py3-none-any'",
+      "-1"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "TypeError",
+     "witness": false
+    },
+    {
+     "args": [
+      "'py3-none-any'",
+      "-1"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "TypeError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "136-0-M2",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "'py3-none-any'",
+      "-1"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "TypeError",
+     "witness": false
+    },
+    {
+     "args": [
+      "'py3-none-any'",
+      "-1"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "TypeError",
+     "witness": false
+    },
+    {
+     "args": [
+      "'py3-none-any'",
+      "-1"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "TypeError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "136-0-M3",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "'py3-none-any'",
+      "-1"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "TypeError",
+     "witness": false
+    },
+    {
+     "args": [
+      "'py3-none-any'",
+      "-1"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "TypeError",
+     "witness": false
+    },
+    {
+     "args": [
+      "'py3-none-any'",
+      "-1"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "TypeError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "136-1-C0",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "\"py3-none-any\"",
+      "-1"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "TypeError",
+     "witness": false
+    },
+    {
+     "args": [
+      "\"py3-none-any\"",
+      "-1"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "TypeError",
+     "witness": false
+    },
+    {
+     "args": [
+      "\"py3-none-any\"",
+      "-1"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "TypeError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "136-1-C1",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "'py3-none-any'",
+      "-1"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "TypeError",
+     "witness": false
+    },
+    {
+     "args": [
+      "'py3-none-any'",
+      "-1"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "TypeError",
+     "witness": false
+    },
+    {
+     "args": [
+      "'py3-none-any'",
+      "-1"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "TypeError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "136-1-M1",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "'py3-none-any'",
+      "-1"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "TypeError",
+     "witness": false
+    },
+    {
+     "args": [
+      "'py3-none-any'",
+      "-1"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "TypeError",
+     "witness": false
+    },
+    {
+     "args": [
+      "'py3-none-any'",
+      "-1"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "TypeError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "136-1-M2",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "'py3-none-any'",
+      "-1"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "TypeError",
+     "witness": false
+    },
+    {
+     "args": [
+      "'py3-none-any'",
+      "-1"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "TypeError",
+     "witness": false
+    },
+    {
+     "args": [
+      "'py3-none-any'",
+      "-1"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "TypeError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "136-1-M3",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "\"py3-none-any\"",
+      "-1"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "TypeError",
+     "witness": false
+    },
+    {
+     "args": [
+      "\"py3-none-any\"",
+      "-1"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "TypeError",
+     "witness": false
+    },
+    {
+     "args": [
+      "\"py3-none-any\"",
+      "-1"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "TypeError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "154-0-C0",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "PathAccessError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "{'a': {'b': {'c': [[1], [2], [3]]}}}",
+      "('a', 'b', 'c', 2, 1)"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "PathAccessError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "154-0-C1",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "PathAccessError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "{'a': {'b': {'c': [[1], [2], [3]]}}}",
+      "('a', 'b', 'c', 2, 1)"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "PathAccessError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "154-0-M1",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "PathAccessError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "{'a': {'b': {'c': [[1], [2], [3]]}}}",
+      "('a', 'b', 'c', 2, 1)"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "PathAccessError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "154-0-M2",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "PathAccessError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "{'a': 1}",
+      "('a', 'b')"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "PathAccessError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "154-0-M3",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "PathAccessError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "{'a': {'b': {'c': [[1], [2], [3]]}}}",
+      "('a', 'b', 'c', 2, 1)"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "PathAccessError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "158-0-C0",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "123"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "ValueError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "158-0-C1",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "123"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "ValueError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "158-0-M1",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "123"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "ValueError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "158-0-M2",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "123"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "ValueError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "158-0-M3",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "123"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "ValueError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "170-0-C0",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "TypeError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "123"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "TypeError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "170-0-C1",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "TypeError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "42"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "TypeError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "170-0-M1",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "TypeError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "123"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "TypeError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "170-0-M2",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "TypeError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "123"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "TypeError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "170-0-M3",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "TypeError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "123"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "TypeError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "183-0-C0",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "NotImplementedError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "'test'"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "NotImplementedError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "183-0-C1",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "NotImplementedError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "None"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "NotImplementedError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "183-0-M1",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "NotImplementedError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "None"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "NotImplementedError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "183-0-M2",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "NotImplementedError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "None"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "NotImplementedError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "183-0-M3",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "NotImplementedError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "\"test\""
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "NotImplementedError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "186-0-C0",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "\"-abc\""
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "IDNAError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "186-0-C1",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "'-'"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "IDNAError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "186-0-M1",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "\"-abc\""
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "IDNAError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "186-0-M2",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "\"-abc\""
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "IDNAError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "186-0-M3",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "\"-abc\""
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "IDNAError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "190-0-C0",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "''"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "IDNAError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "190-0-C1",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "''"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "IDNAError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "190-0-M1",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "''"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "IDNAError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "190-0-M2",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "''"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "IDNAError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "190-0-M3",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "''"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "IDNAError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "190-1-C0",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "''"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "IDNAError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "190-1-C1",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "''"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "IDNAError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "190-1-M1",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "''"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "IDNAError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "190-1-M2",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "''"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "IDNAError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "190-1-M3",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "''"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "IDNAError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "190-2-C0",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "''"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "IDNAError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "190-2-C1",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "''"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "IDNAError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "190-2-M1",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "''"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "IDNAError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "190-2-M2",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "''"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "IDNAError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "190-2-M3",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "''"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "IDNAError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "190-3-C0",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "''"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "IDNAError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "190-3-C1",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "''"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "IDNAError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "190-3-M1",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "''"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "IDNAError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "190-3-M2",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "''"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "IDNAError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "190-3-M3",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "''"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "IDNAError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "191-0-C0",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "'a' * 1000"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "'\\u00e9' * 100"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "'\\u00e9' * 50"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "191-0-C1",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "'a' * 1000"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "'a' * 64"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "'invalid label'"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "InvalidCodepoint",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "191-0-M1",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "'a' * 1000"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "'a' * 64"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "'a' * 64"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "191-0-M2",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "'a' * 1000"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "'a' * 64"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "'a' * 64"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "191-0-M3",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "'a' * 1000"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "'a' * 64"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "'a' * 64"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "192-0-C0",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "'a' * 10000"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "'a' * 10000"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "'a' * 10000"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "192-0-C1",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "'a' * 10000"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "'a' * 100000"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "'a' * 100000"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "192-0-M1",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "'xn--'"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "IDNAError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "192-0-M2",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "'xn--'"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "IDNAError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "192-0-M3",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "'xn--'"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "IDNAError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "192-1-C0",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "'a' * 10000"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "'a' * 10000"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "'a' * 10000"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "192-1-C1",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "'a' * 10000"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "'a' * 10000"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "'a' * 10000"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "192-1-M1",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "'a' * 10000"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "'a' * 100000"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "'a' * 100000"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "192-1-M2",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "'xn--'"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "IDNAError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "192-1-M3",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "'a' * 10000"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "'a' * 100"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "'a' * 1000"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "193-0-C0",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "\"a\" * 10000"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "'a' * 10000"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "'a' * 100000"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "193-0-C1",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "\"a\" * 10000"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "'a' * 10000"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "'a' * 100000"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "193-0-M1",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "\"a\" * 100000"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "'a' * 100000"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "'a' * 1000000"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "193-0-M2",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "\"a\" * 10000"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "'a' * 10000"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "'a' * 100000"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "193-0-M3",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "\"a\" * 10000"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "'a' * 10000"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "'a' * 100000"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "194-0-C0",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "''"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "IDNAError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "194-0-C1",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "''"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "IDNAError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "194-0-M1",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "''"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "IDNAError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "194-0-M2",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "''"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "IDNAError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "194-0-M3",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "''"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "IDNAError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "194-1-C0",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "''"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "IDNAError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "194-1-C1",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "''"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "IDNAError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "194-1-M1",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "''"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "IDNAError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "194-1-M2",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "''"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "IDNAError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "194-1-M3",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "''"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "IDNAError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "194-2-C0",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "''"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "IDNAError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "194-2-C1",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "''"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "IDNAError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "194-2-M1",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "''"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "IDNAError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "194-2-M2",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "''"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "IDNAError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "194-2-M3",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "''"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "IDNAError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "195-0-C0",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "\"\""
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "IDNAError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "195-0-C1",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "\"\""
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "IDNAError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "195-0-M1",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "''"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "IDNAError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "195-0-M2",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "''"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "IDNAError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "195-0-M3",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "\"\""
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "IDNAError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "195-1-C0",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "\"\""
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "IDNAError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "195-1-C1",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "\"\""
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "IDNAError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "195-1-M1",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "''"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "IDNAError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "195-1-M2",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "\"\""
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "IDNAError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "195-1-M3",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "\"\""
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "IDNAError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "195-2-C0",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "\"\""
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "IDNAError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "195-2-C1",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "\"\""
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "IDNAError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "195-2-M1",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "''"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "IDNAError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "195-2-M2",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "\"\""
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "IDNAError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "195-2-M3",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IDNAError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "\"\""
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "IDNAError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "198-0-C0",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "\"invalid\""
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "ValueError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "198-0-C1",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "'maybe'"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "ValueError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "198-0-M1",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "'maybe'"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "ValueError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "198-0-M2",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "'invalid'"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "ValueError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "198-0-M3",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "'maybe'"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "ValueError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "204-0-C0",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "None",
+      "None"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "ValueError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "204-0-C1",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "None",
+      "None",
+      "None"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "ValueError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "204-0-M1",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "None",
+      "None",
+      "None"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "ValueError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "204-0-M2",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "None",
+      "None",
+      "None"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "ValueError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "204-0-M3",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "None",
+      "None",
+      "None"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "ValueError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "204-1-C0",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "None",
+      "None"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "ValueError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "204-1-C1",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "None",
+      "None",
+      "None"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "ValueError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "204-1-M1",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "None",
+      "None",
+      "None"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "ValueError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "204-1-M2",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "None",
+      "None",
+      "None"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "ValueError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "204-1-M3",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "None",
+      "None",
+      "None"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "ValueError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "213-0-C0",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "None",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "TypeError",
+     "witness": false
+    },
+    {
+     "args": [
+      "[]",
+      "http://example.com"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "SyntaxError",
+     "witness": false
+    },
+    {
+     "args": [
+      "123",
+      "http://example.com"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "SyntaxError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "213-0-C1",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "MaxRetryError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "\"GET\"",
+      "\"http://localhost:99999\""
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "LocationParseError",
+     "witness": false
+    },
+    {
+     "args": [
+      "\"GET\"",
+      "\"http://localhost:12345\""
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "MaxRetryError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "213-0-M1",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "MaxRetryError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "'GET'",
+      "'http://invalid.invalid.invalid'",
+      "0"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "TypeError",
+     "witness": false
+    },
+    {
+     "args": [
+      "'GET'",
+      "'http://invalid.invalid.invalid'",
+      "None",
+      "None",
+      "None",
+      "True",
+      "True",
+      "True",
+      "0",
+      "1.0",
+      "None"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "TypeError",
+     "witness": false
+    },
+    {
+     "args": [
+      "'GET'",
+      "'http://invalid.invalid.invalid'",
+      "None",
+      "None",
+      "None",
+      "True",
+      "True",
+      "True",
+      "0",
+      "1.0",
+      "None"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "TypeError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "213-0-M2",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "MaxRetryError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "'GET'",
+      "'http://invalid.invalid.invalid'",
+      "0"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "TypeError",
+     "witness": false
+    },
+    {
+     "args": [
+      "'GET'",
+      "'http://invalid.invalid.invalid'",
+      "None",
+      "None",
+      "None",
+      "True",
+      "True",
+      "True",
+      "0",
+      "1.0",
+      "None"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "TypeError",
+     "witness": false
+    },
+    {
+     "args": [
+      "'GET'",
+      "'http://invalid.invalid.invalid'",
+      "None",
+      "None",
+      "None",
+      "True",
+      "True",
+      "True",
+      "0",
+      "1.0",
+      "None"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "TypeError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "213-0-M3",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "MaxRetryError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "\"GET\"",
+      "\"http://localhost:99999\""
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "LocationParseError",
+     "witness": false
+    },
+    {
+     "args": [
+      "'GET'",
+      "'http://localhost:12345'"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "MaxRetryError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "224-0-C0",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "GlomError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "{}",
+      "'missing_key'"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "PathAccessError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "224-0-C1",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "GlomError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "{}",
+      "'missing_key'"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "PathAccessError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "224-0-M1",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "GlomError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "{}",
+      "'missing_key'"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "PathAccessError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "224-0-M2",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "GlomError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "{}",
+      "'a'"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "PathAccessError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "224-0-M3",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "GlomError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "{}",
+      "'missing_key'"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "PathAccessError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "226-0-C0",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "PathDeleteError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "{}",
+      "'missing_key'"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "PathDeleteError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "226-0-C1",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "PathDeleteError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "{}",
+      "'nonexistent_key'"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "PathDeleteError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "226-0-M1",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "PathDeleteError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "{}",
+      "'missing_key'"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "PathDeleteError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "226-0-M2",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "PathDeleteError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "{}",
+      "'missing_key'"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "PathDeleteError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "226-0-M3",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "PathDeleteError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "{}",
+      "'missing_key'"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "PathDeleteError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "232-0-C0",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "TypeError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "len"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "'len'"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "TypeError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "232-0-C1",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "TypeError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "len"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "int"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "int"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "232-0-M1",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "TypeError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "len"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "'len'"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "TypeError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "232-0-M2",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "TypeError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "len"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "len"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "len"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "232-0-M3",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "TypeError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "len"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "'len'"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "TypeError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "233-0-C0",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "TypeError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "len"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "len"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "len"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "233-0-C1",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "TypeError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "len"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "len"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "len"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "233-0-M1",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "IOError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "sys"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "'sys'"
+     ],
+     "unit": "returned",
+     "sanity": "returned",
+     "sanityExc": null,
+     "witness": false
+    },
+    {
+     "args": [
+      "'sys'",
+      "''",
+      "False",
+      "False",
+      "False",
+      "False"
+     ],
+     "unit": "returned",
+     "sanity": "returned",
+     "sanityExc": null,
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "233-0-M2",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "TypeError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "len"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "len"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "len"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "233-0-M3",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "TypeError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "len"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "len"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    },
+    {
+     "args": [
+      "len"
+     ],
+     "unit": "bad_args",
+     "sanity": "bad_args",
+     "sanityExc": "ValueError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "234-0-C0",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "'invalid_string'"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "ValueError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "234-0-C1",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "'invalid_string'"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "ValueError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "234-0-M1",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "'abc'"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "ValueError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "234-0-M2",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": true,
+   "W-static": true,
+   "W-dynamic": true,
+   "W-LLM": true,
+   "attempts": [
+    {
+     "args": [
+      "'abc'"
+     ],
+     "unit": "returned",
+     "sanity": "raised",
+     "sanityExc": "ValueError",
+     "witness": true
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "234-0-M3",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "'invalid_string'"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "ValueError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "234-1-C0",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "'invalid_string'"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "ValueError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "234-1-C1",
+   "judge": false,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": false,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "'invalid_string'"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "ValueError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "234-1-M1",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "'invalid_string'"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "ValueError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "234-1-M2",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "'invalid_string'"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "ValueError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  },
+  {
+   "unit": "234-1-M3",
+   "judge": true,
+   "judgeParsed": true,
+   "oblParsed": true,
+   "E": "ValueError",
+   "W": false,
+   "W-static": false,
+   "W-dynamic": true,
+   "W-LLM": false,
+   "attempts": [
+    {
+     "args": [
+      "'invalid_string'"
+     ],
+     "unit": "raised",
+     "sanity": "raised",
+     "sanityExc": "ValueError",
+     "witness": false
+    }
+   ],
+   "finish": [
+    "stop",
+    "stop"
+   ]
+  }
+ ]
+}

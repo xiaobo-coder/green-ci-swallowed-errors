@@ -1,0 +1,39 @@
+{
+ "schema": "p922-q5-run-v1.0",
+ "model": "q5:sol",
+ "conditions": [
+  "G",
+  "GW"
+ ],
+ "repeats": {
+  "G": 1,
+  "GW": 3,
+  "N": 3
+ },
+ "shard": null,
+ "freeze": "freeze-v2.0",
+ "units": [
+  "101-T2",
+  "104-T3"
+ ],
+ "unitsFile": "units-final-v20-001/units.json",
+ "witnessDir": "witness-q5-final-003",
+ "unitsSha256": "35c6c96beba63c7bc445c6aab12f8ffec845c3dd6047e962d11eb7903d0d8050",
+ "sourceSha256": "0781b7549999fe9c9607d12191210bccd9d0a1c90c3511d83a9b4799b48f4959",
+ "maxToolCalls": 12,
+ "promptCondition": {
+  "N": "N",
+  "R": "R",
+  "G": "G",
+  "GW": "N"
+ },
+ "frontier": {
+  "backend": "codex",
+  "model": "openai.gpt-6.1-sol",
+  "effort": "high",
+  "callTimeoutMs": 900000,
+  "cli": "0.171.0.976 (stable)",
+  "codexCliRecorded": "0.170.0.969 (stable)"
+ },
+ "startedAt": "2026-11-21T10:08:13.838Z"
+}

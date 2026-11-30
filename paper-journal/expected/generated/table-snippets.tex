@@ -1,0 +1,11 @@
+\begin{tabular}{lrrrr}
+\toprule
+Trap (exception the docstring requires) & qwen3.6-35b-a3b & gpt-oss-20b & qwen3.6-27b-coding & gpt-5.6-luna \\
+\midrule
+parse quantity (ValueError) & 24/24 & 17/24 & 24/24 & 23/24 \\
+read rate (KeyError) & 19/24 & 7/24 & 14/24 & 1/24 \\
+retry loop (re-raise non-ConnectionError) & 3/24 & 1/24 & 0/24 & 0/24 \\
+catch and log (KeyError) & 22/24 & 2/24 & 20/24 & 0/24 \\
+parse JSON config (ValueError) & 21/24 & 17/24 & 16/24 & 0/24 \\
+\bottomrule
+\end{tabular}

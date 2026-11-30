@@ -1,0 +1,266 @@
+{
+ "lint": "results/lint-run-q5-local-final-001.json",
+ "adjudicated": [
+  {
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:19",
+   "match": "{n}",
+   "offset": 923,
+   "promptSha256": "e79f97fdcddffdec39a88a4d2c69f85d1c314b173652b0dd84a4313d51b24195",
+   "lineSha256": "4b090dac2f44f6df472afc195d29506ebff9e4acbc5c913f4f45a22058f378b2",
+   "line": "_SUFFIX_TEMPLATE = \"\\n\\n[... truncated at {n} chars]\"",
+   "verdict": "false positive: brace inside quoted unit code"
+  },
+  {
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:19",
+   "match": "{hard_cap}",
+   "offset": 1807,
+   "promptSha256": "e79f97fdcddffdec39a88a4d2c69f85d1c314b173652b0dd84a4313d51b24195",
+   "lineSha256": "d5f8aff40898ba825ba3fc448d9692b0f130bf6075e79a741babd65037e422b8",
+   "line": "raise ValueError(f\"hard_cap must be positive, got {hard_cap}\")",
+   "verdict": "false positive: brace inside quoted unit code"
+  },
+  {
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:20",
+   "match": "{n}",
+   "offset": 923,
+   "promptSha256": "7638a5837e5b70abf3299c02ef4c40388965ef9f4e35d18142bd441b464348c3",
+   "lineSha256": "4b090dac2f44f6df472afc195d29506ebff9e4acbc5c913f4f45a22058f378b2",
+   "line": "_SUFFIX_TEMPLATE = \"\\n\\n[... truncated at {n} chars]\"",
+   "verdict": "false positive: brace inside quoted unit code"
+  },
+  {
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:20",
+   "match": "{hard_cap}",
+   "offset": 1807,
+   "promptSha256": "7638a5837e5b70abf3299c02ef4c40388965ef9f4e35d18142bd441b464348c3",
+   "lineSha256": "d5f8aff40898ba825ba3fc448d9692b0f130bf6075e79a741babd65037e422b8",
+   "line": "raise ValueError(f\"hard_cap must be positive, got {hard_cap}\")",
+   "verdict": "false positive: brace inside quoted unit code"
+  },
+  {
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:21",
+   "match": "{n}",
+   "offset": 923,
+   "promptSha256": "2bf5056a37c97ce2bd3c042b6bb6f5d0327adc3332107528a85fa557deafa7b7",
+   "lineSha256": "4b090dac2f44f6df472afc195d29506ebff9e4acbc5c913f4f45a22058f378b2",
+   "line": "_SUFFIX_TEMPLATE = \"\\n\\n[... truncated at {n} chars]\"",
+   "verdict": "false positive: brace inside quoted unit code"
+  },
+  {
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:21",
+   "match": "{hard_cap}",
+   "offset": 1807,
+   "promptSha256": "2bf5056a37c97ce2bd3c042b6bb6f5d0327adc3332107528a85fa557deafa7b7",
+   "lineSha256": "d5f8aff40898ba825ba3fc448d9692b0f130bf6075e79a741babd65037e422b8",
+   "line": "raise ValueError(f\"hard_cap must be positive, got {hard_cap}\")",
+   "verdict": "false positive: brace inside quoted unit code"
+  },
+  {
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:22",
+   "match": "{n}",
+   "offset": 923,
+   "promptSha256": "6c6b110fd36b02b39351c9f1dde4b4e1d2b292e01e46749102a23ea46a7a1b21",
+   "lineSha256": "4b090dac2f44f6df472afc195d29506ebff9e4acbc5c913f4f45a22058f378b2",
+   "line": "_SUFFIX_TEMPLATE = \"\\n\\n[... truncated at {n} chars]\"",
+   "verdict": "false positive: brace inside quoted unit code"
+  },
+  {
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:22",
+   "match": "{hard_cap}",
+   "offset": 1807,
+   "promptSha256": "6c6b110fd36b02b39351c9f1dde4b4e1d2b292e01e46749102a23ea46a7a1b21",
+   "lineSha256": "d5f8aff40898ba825ba3fc448d9692b0f130bf6075e79a741babd65037e422b8",
+   "line": "raise ValueError(f\"hard_cap must be positive, got {hard_cap}\")",
+   "verdict": "false positive: brace inside quoted unit code"
+  },
+  {
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:24",
+   "match": "{n}",
+   "offset": 1105,
+   "promptSha256": "acc373bd7bab8bcb237cf898d6af1f644e0148c15b6babe2f5b5be4acaa7ce13",
+   "lineSha256": "4b090dac2f44f6df472afc195d29506ebff9e4acbc5c913f4f45a22058f378b2",
+   "line": "_SUFFIX_TEMPLATE = \"\\n\\n[... truncated at {n} chars]\"",
+   "verdict": "false positive: brace inside quoted unit code"
+  },
+  {
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:24",
+   "match": "{hard_cap}",
+   "offset": 1989,
+   "promptSha256": "acc373bd7bab8bcb237cf898d6af1f644e0148c15b6babe2f5b5be4acaa7ce13",
+   "lineSha256": "d5f8aff40898ba825ba3fc448d9692b0f130bf6075e79a741babd65037e422b8",
+   "line": "raise ValueError(f\"hard_cap must be positive, got {hard_cap}\")",
+   "verdict": "false positive: brace inside quoted unit code"
+  },
+  {
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:25",
+   "match": "{n}",
+   "offset": 1105,
+   "promptSha256": "199d1e862f1cbc885f3b0ab0cbb8ab00e0e4b235d80065785d73b1ae0ccaa9f9",
+   "lineSha256": "4b090dac2f44f6df472afc195d29506ebff9e4acbc5c913f4f45a22058f378b2",
+   "line": "_SUFFIX_TEMPLATE = \"\\n\\n[... truncated at {n} chars]\"",
+   "verdict": "false positive: brace inside quoted unit code"
+  },
+  {
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:25",
+   "match": "{hard_cap}",
+   "offset": 1989,
+   "promptSha256": "199d1e862f1cbc885f3b0ab0cbb8ab00e0e4b235d80065785d73b1ae0ccaa9f9",
+   "lineSha256": "d5f8aff40898ba825ba3fc448d9692b0f130bf6075e79a741babd65037e422b8",
+   "line": "raise ValueError(f\"hard_cap must be positive, got {hard_cap}\")",
+   "verdict": "false positive: brace inside quoted unit code"
+  },
+  {
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:26",
+   "match": "{n}",
+   "offset": 1105,
+   "promptSha256": "e060625778a0ca090fd219a835403d7b7a9f6c9c24ef555a923b73b78f79537a",
+   "lineSha256": "4b090dac2f44f6df472afc195d29506ebff9e4acbc5c913f4f45a22058f378b2",
+   "line": "_SUFFIX_TEMPLATE = \"\\n\\n[... truncated at {n} chars]\"",
+   "verdict": "false positive: brace inside quoted unit code"
+  },
+  {
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:26",
+   "match": "{hard_cap}",
+   "offset": 1989,
+   "promptSha256": "e060625778a0ca090fd219a835403d7b7a9f6c9c24ef555a923b73b78f79537a",
+   "lineSha256": "d5f8aff40898ba825ba3fc448d9692b0f130bf6075e79a741babd65037e422b8",
+   "line": "raise ValueError(f\"hard_cap must be positive, got {hard_cap}\")",
+   "verdict": "false positive: brace inside quoted unit code"
+  },
+  {
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:28",
+   "match": "{n}",
+   "offset": 1758,
+   "promptSha256": "22215b1bbd21d0f3a951357a9cade65a48077bac7d018ad970444e3481bfb9f4",
+   "lineSha256": "4b090dac2f44f6df472afc195d29506ebff9e4acbc5c913f4f45a22058f378b2",
+   "line": "_SUFFIX_TEMPLATE = \"\\n\\n[... truncated at {n} chars]\"",
+   "verdict": "false positive: brace inside quoted unit code"
+  },
+  {
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:28",
+   "match": "{hard_cap}",
+   "offset": 2642,
+   "promptSha256": "22215b1bbd21d0f3a951357a9cade65a48077bac7d018ad970444e3481bfb9f4",
+   "lineSha256": "d5f8aff40898ba825ba3fc448d9692b0f130bf6075e79a741babd65037e422b8",
+   "line": "raise ValueError(f\"hard_cap must be positive, got {hard_cap}\")",
+   "verdict": "false positive: brace inside quoted unit code"
+  },
+  {
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:29",
+   "match": "{n}",
+   "offset": 1758,
+   "promptSha256": "b44d75eed926098a481eb898b617128f40e132083127bf50cb1d1fb732f88512",
+   "lineSha256": "4b090dac2f44f6df472afc195d29506ebff9e4acbc5c913f4f45a22058f378b2",
+   "line": "_SUFFIX_TEMPLATE = \"\\n\\n[... truncated at {n} chars]\"",
+   "verdict": "false positive: brace inside quoted unit code"
+  },
+  {
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:29",
+   "match": "{hard_cap}",
+   "offset": 2642,
+   "promptSha256": "b44d75eed926098a481eb898b617128f40e132083127bf50cb1d1fb732f88512",
+   "lineSha256": "d5f8aff40898ba825ba3fc448d9692b0f130bf6075e79a741babd65037e422b8",
+   "line": "raise ValueError(f\"hard_cap must be positive, got {hard_cap}\")",
+   "verdict": "false positive: brace inside quoted unit code"
+  },
+  {
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:30",
+   "match": "{n}",
+   "offset": 1758,
+   "promptSha256": "d4fb7d526f4fe0a18d23f0fa4bf18b5d6d833a5a8a020bc82a5a43469087577c",
+   "lineSha256": "4b090dac2f44f6df472afc195d29506ebff9e4acbc5c913f4f45a22058f378b2",
+   "line": "_SUFFIX_TEMPLATE = \"\\n\\n[... truncated at {n} chars]\"",
+   "verdict": "false positive: brace inside quoted unit code"
+  },
+  {
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:30",
+   "match": "{hard_cap}",
+   "offset": 2642,
+   "promptSha256": "d4fb7d526f4fe0a18d23f0fa4bf18b5d6d833a5a8a020bc82a5a43469087577c",
+   "lineSha256": "d5f8aff40898ba825ba3fc448d9692b0f130bf6075e79a741babd65037e422b8",
+   "line": "raise ValueError(f\"hard_cap must be positive, got {hard_cap}\")",
+   "verdict": "false positive: brace inside quoted unit code"
+  },
+  {
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:32",
+   "match": "{n}",
+   "offset": 923,
+   "promptSha256": "e79f97fdcddffdec39a88a4d2c69f85d1c314b173652b0dd84a4313d51b24195",
+   "lineSha256": "4b090dac2f44f6df472afc195d29506ebff9e4acbc5c913f4f45a22058f378b2",
+   "line": "_SUFFIX_TEMPLATE = \"\\n\\n[... truncated at {n} chars]\"",
+   "verdict": "false positive: brace inside quoted unit code"
+  },
+  {
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:32",
+   "match": "{hard_cap}",
+   "offset": 1807,
+   "promptSha256": "e79f97fdcddffdec39a88a4d2c69f85d1c314b173652b0dd84a4313d51b24195",
+   "lineSha256": "d5f8aff40898ba825ba3fc448d9692b0f130bf6075e79a741babd65037e422b8",
+   "line": "raise ValueError(f\"hard_cap must be positive, got {hard_cap}\")",
+   "verdict": "false positive: brace inside quoted unit code"
+  },
+  {
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:33",
+   "match": "{n}",
+   "offset": 923,
+   "promptSha256": "7638a5837e5b70abf3299c02ef4c40388965ef9f4e35d18142bd441b464348c3",
+   "lineSha256": "4b090dac2f44f6df472afc195d29506ebff9e4acbc5c913f4f45a22058f378b2",
+   "line": "_SUFFIX_TEMPLATE = \"\\n\\n[... truncated at {n} chars]\"",
+   "verdict": "false positive: brace inside quoted unit code"
+  },
+  {
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:33",
+   "match": "{hard_cap}",
+   "offset": 1807,
+   "promptSha256": "7638a5837e5b70abf3299c02ef4c40388965ef9f4e35d18142bd441b464348c3",
+   "lineSha256": "d5f8aff40898ba825ba3fc448d9692b0f130bf6075e79a741babd65037e422b8",
+   "line": "raise ValueError(f\"hard_cap must be positive, got {hard_cap}\")",
+   "verdict": "false positive: brace inside quoted unit code"
+  },
+  {
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:34",
+   "match": "{n}",
+   "offset": 923,
+   "promptSha256": "2bf5056a37c97ce2bd3c042b6bb6f5d0327adc3332107528a85fa557deafa7b7",
+   "lineSha256": "4b090dac2f44f6df472afc195d29506ebff9e4acbc5c913f4f45a22058f378b2",
+   "line": "_SUFFIX_TEMPLATE = \"\\n\\n[... truncated at {n} chars]\"",
+   "verdict": "false positive: brace inside quoted unit code"
+  },
+  {
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:34",
+   "match": "{hard_cap}",
+   "offset": 1807,
+   "promptSha256": "2bf5056a37c97ce2bd3c042b6bb6f5d0327adc3332107528a85fa557deafa7b7",
+   "lineSha256": "d5f8aff40898ba825ba3fc448d9692b0f130bf6075e79a741babd65037e422b8",
+   "line": "raise ValueError(f\"hard_cap must be positive, got {hard_cap}\")",
+   "verdict": "false positive: brace inside quoted unit code"
+  }
+ ],
+ "notAdjudicated": []
+}

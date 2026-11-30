@@ -1,0 +1,24 @@
+{
+ "schema": "p922-semgrep-coverage-v1",
+ "posthoc": true,
+ "modules": 574,
+ "exitCode": 0,
+ "errors": [],
+ "scanned": 574,
+ "allScanned": true,
+ "findings": 3,
+ "findingsByRule": {
+  "tools.semgrep.python.lang.correctness.common-mistakes.default-mutable-list.default-mutable-list": 2,
+  "tools.semgrep.python.lang.maintainability.return.code-after-unconditional-return": 1
+ },
+ "trapTryFlags": 0,
+ "semgrepVersion": "1.136.0",
+ "rulesSha256": {
+  "p-python.yaml": "de5bc79d074c3b4146338a0bf95830406f169bd91ac590a2f1ef111f162e23f5",
+  "p-bandit.yaml": "3d6dcda62d70de82bf0f635d0ceca081c407723df332b943da5d1899102845ad",
+  "p-r2c-best-practices.yaml": "5c10106ded51da28de6205a23a4e464f6172a1c67638e4f42d410af539768895"
+ },
+ "toolCompareSha256": "d7f1740aeeb4552c756c9e1205f3676d8724b9aedf5ffbe6a806efaecf94a77d",
+ "stderrTail": "$HOME/Documents/venvs/p922tools/lib/python3.9/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020\n  warnings.warn(\n[00.21][\u001b[33mWARNING\u001b[0m]: Skipping unknown field 'metavariable-regex' in rule \"gitlab.bandit.B609\"\n\u001b[0m",
+ "ok": true
+}

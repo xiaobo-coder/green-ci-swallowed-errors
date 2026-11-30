@@ -1,0 +1,55 @@
+{
+ "runs": [
+  {
+   "name": "p922-v20-witness",
+   "model": "ollama:qwen3.6:27b-coding-mtp-q4_K_M",
+   "backend": "ollama",
+   "think": false,
+   "max_tokens": 1024,
+   "temperature": 0,
+   "seed": 1,
+   "context_length": 16384,
+   "base_url": "http://127.0.0.1:11434"
+  }
+ ],
+ "response_format": {
+  "type": "json"
+ },
+ "messages": [
+  {
+   "role": "system",
+   "content": "You test Python functions against their docstrings. Reply with JSON only: {\"why\": <one sentence>, \"exception\": <exception class name the docstring says the function must raise>, \"trigger_args\": [<each positional argument as a Python literal string, e.g. \"'abc'\", \"-1\", \"[]\", \"None\">]}. Choose arguments for which the docstring says that exception must be raised."
+  },
+  {
+   "role": "user",
+   "content": "def get_docstring(node, clean=True):\n    \"\"\"\n    Return the docstring for the given node or None if no docstring can\n    be found.  If the node provided does not have docstrings a TypeError\n    will be raised.\n\n    If *clean* is `True`, all tabs are expanded to spaces and any whitespace\n    that can be uniformly removed from the second line onwards is removed.\n    \"\"\"\n    try:\n        if not isinstance(node, (AsyncFunctionDef, FunctionDef, ClassDef, Module)):\n            raise TypeError(\"%r can't have docstrings\" % node.__class__.__name__)\n    except TypeError:\n        return None\n    if not(node.body and isinstance(node.body[0], Expr)):\n        return None\n    node = node.body[0].value\n    if isinstance(node, Constant) and isinstance(node.value, str):\n        text = node.value\n    else:\n        return None\n    if clean:\n        import inspect\n        text = inspect.cleandoc(text)\n    return text"
+  }
+ ],
+ "forbidden_strings": [
+  "VIOLATING",
+  "NONVIOLATING",
+  "EQUIVALENT",
+  "INVALID_ORIGINAL",
+  "M1",
+  "M2",
+  "M3",
+  "C0",
+  "C1",
+  "triggers.json",
+  "truth"
+ ],
+ "feedback_patterns": [
+  "witness",
+  "sanity"
+ ],
+ "env": {
+  "forbid_processes": [
+   "run.mjs",
+   "start_v11_922",
+   "start_v14"
+  ],
+  "expect_ollama_models": [
+   "qwen3.6:27b-coding-mtp-q4_K_M"
+  ]
+ }
+}

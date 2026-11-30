@@ -1,0 +1,1 @@
+downloaded 2026-11-17 from https://semgrep.dev/c/p/{python,bandit,r2c-best-practices}; semgrep 1.136.0; run offline with --metrics=off

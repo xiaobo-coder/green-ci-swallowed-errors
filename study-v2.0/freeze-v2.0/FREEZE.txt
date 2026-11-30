@@ -1,0 +1,9 @@
+frozen_at 2026-11-20T00:25:44-0700
+image python:3.12.15-slim sha256:a0f57064cbdcd6285fa45f51237ab0b35ea8ebaed06a1f5973e89e19dfb86704
+python3.12 Python 3.12.15
+node v24.21.0
+ruff ruff 0.17.5
+codex 0.170.0.969 (stable)
+claude claude 2.1.328.1782 (Claude Code, channel stable)
+ollama {"version":"0.40.16"}
+lint_run.py 59ca77135023c5f25ad7b33796819447e2c4a9880cfaada95de9d966ac8d79dc

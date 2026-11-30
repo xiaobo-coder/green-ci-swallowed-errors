@@ -1,0 +1,56 @@
+{
+ "source": "nuprl/AgentPack@3e8457c45652cd1b8333dcf20d040b974ee91a11",
+ "files": [
+  "codex-202505.jsonl.gz",
+  "cursor-202506.jsonl.gz",
+  "claude-202505.jsonl.gz"
+ ],
+ "postHoc": true,
+ "byAgent": {
+  "Codex": {
+   "events": 452,
+   "eventsPy": 135,
+   "handlersAdded": 0,
+   "broadAdded": 0,
+   "broadSwallowAdded": 0,
+   "specificAdded": 0,
+   "specificSwallowAdded": 0,
+   "eventsBroadSwallow": 0,
+   "suppAdded": 0,
+   "suppRemoved": 0,
+   "eventsSuppAdded": 0,
+   "narrowings": 0,
+   "eventsNarrowing": 0
+  },
+  "Cursor Agent": {
+   "events": 4922,
+   "eventsPy": 739,
+   "handlersAdded": 0,
+   "broadAdded": 0,
+   "broadSwallowAdded": 0,
+   "specificAdded": 0,
+   "specificSwallowAdded": 0,
+   "eventsBroadSwallow": 0,
+   "suppAdded": 0,
+   "suppRemoved": 0,
+   "eventsSuppAdded": 0,
+   "narrowings": 0,
+   "eventsNarrowing": 0
+  },
+  "Claude Code": {
+   "events": 19627,
+   "eventsPy": 3565,
+   "handlersAdded": 0,
+   "broadAdded": 0,
+   "broadSwallowAdded": 0,
+   "specificAdded": 0,
+   "specificSwallowAdded": 0,
+   "eventsBroadSwallow": 0,
+   "suppAdded": 0,
+   "suppRemoved": 0,
+   "eventsSuppAdded": 0,
+   "narrowings": 0,
+   "eventsNarrowing": 0
+  }
+ }
+}

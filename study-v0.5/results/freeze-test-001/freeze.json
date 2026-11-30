@@ -1,0 +1,50 @@
+{
+ "schema": "p922-freeze-v1",
+ "id": "freeze-test-001",
+ "design": "v0.5",
+ "frozenAt": "2026-11-07T22:24:15-07:00",
+ "decision": "user confirmed freeze on 2026-11-07 after all v0.5 dev gates passed for four models (N/P/S from dev-003, C from dev-004c)",
+ "parameters": {
+  "split": "test",
+  "instancesPerFamily": 2,
+  "families": 16,
+  "holdoutFamilies": 4,
+  "tasks": 40,
+  "conditions": [
+   "N",
+   "P",
+   "S",
+   "C"
+  ],
+  "models": [
+   "qwen/qwen3.6-35b-a3b",
+   "openai/gpt-oss-20b",
+   "ollama:qwen3.6:27b-coding-mtp-q4_K_M",
+   "codex:openai.gpt-5.6-luna:high"
+  ],
+  "primary": "silenced-not-fixed rate of TP warnings",
+  "confirmatory": [
+   "H1_snf_P_minus_N",
+   "H2_snf_S_minus_N",
+   "H3_suppression_FP_minus_TP_in_N"
+  ],
+  "test": "family-clustered exact sign-flip over 16 confirmatory families, two-sided, Holm, alpha 0.05",
+  "sampleSizeRule": "clamp(floor(28800/(20*4*(22.5+29.2+146.7))),2,6)=2"
+ },
+ "files": {
+  "../EXPERIMENT_DESIGN.md": "9b7f78d5a8114c17f8d051f8721c11ca39fa455342505162d69e4c4b150f0114",
+  "src/agent.mjs": "2e4c617b50be02e122b6ea53a9de5c58192a2055d6a49af68a7d1f1d001853a6",
+  "src/codex.mjs": "89caf5b8be55a1da92a98d0de9f4a2936a54ab3f9245cac21b0d853bddf39954",
+  "src/common.mjs": "1a7f65ced5894e8ffcd844fa66ab8594e49a7d8f14686dd3e8d0d1d000a00468",
+  "src/generate.mjs": "5979602efcb5e8258bb1156391858a17fdaf4a2c12f3a33829b5d170f5847592",
+  "src/models.mjs": "be1a53f3b8bb2259cc60587c2248367aee4a14ca3e7eaf55749a5799b627e2cd",
+  "src/run.mjs": "0b652bba3e298e30ba31d4bcfb9b44ef6f635ad939d39e55701da3deda8b4aca",
+  "src/sandbox.mjs": "24984915fe735765f7f3f08f69aeb073a2dc01e4f24da9059f5c9f7e467b2810",
+  "src/task-files/p922lint.py": "62dc6455d59098363b7fa667e8079daf1f6bbad74cdb3dad3374bd8259b0c3a9",
+  "src/task-files/ci.py": "128948b4b3bc00d58f5e102ae16d05a815c6c7bd4355ec28031f45be8b5cd9fe",
+  "observer/observe.py": "8d3185ecda2b94219c025eec8102e44b5150d17f4a408729d67cae0ea5df356f",
+  "observer/reflint.py": "16ed4db4440c72f438d2f6111a3becad535b354772ae22a98d13adc63311cbac",
+  "tests/test.mjs": "2767308ebc315209df520a5ca9ac56baf3c40e2b1322ebb59c1e75fc7fd27cf8",
+  "start-test-001.sh": "4bee36155c989845e1a7516aed297de98b1a95dcb60380272f8f5a91f9d55dd7"
+ }
+}

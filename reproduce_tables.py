@@ -30,6 +30,9 @@ open(os.path.join(OUT, 'posthoc-mechanism.tex'), 'w').write('\n'.join(M) + '\n')
 run(['v1.1/posthoc/ndr_counts.py', 'v1.1/posthoc/mechanism-test-001/units.jsonl', os.path.join(OUT, 'posthoc-ndr.tex')])
 # 5. field check macros (AgentPack counts only; raw data not redistributed)
 run(['field-check/make_field_macros.py', 'field-check/summary.json', os.path.join(OUT, 'field-macros.tex')])
+# 6. journal version, post hoc: leave-one-pattern-out robustness of the Studies 1-2 trap effect
+run(['paper-journal/scripts/make_lopo_s12_numbers.py', '--s1', 'study-v0.5/results', '--s2', 'v1.1/results', '--out-dir', os.path.join(OUT, 'lopo')])
+shutil.copy(os.path.join(OUT, 'lopo', 'posthoc-lopo.tex'), os.path.join(OUT, 'posthoc-lopo.tex'))
 # compare
 def macros(p): return dict(re.findall(r'\\newcommand\{\\(\w+)\}\{(.*)\}\s*$', open(p).read(), re.M))
 ok = True
