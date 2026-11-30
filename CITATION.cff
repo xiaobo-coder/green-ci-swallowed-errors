@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this software or data, please cite the paper below."
-title: "Green CI, Swallowed Errors: LLM Agents Clear Exception Warnings but Leave Documented Behavior Broken (replication package)"
+title: "Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug (replication package)"
 authors:
   - family-names: Chen
     given-names: Xiaobo
