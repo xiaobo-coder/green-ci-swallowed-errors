@@ -1,0 +1,71 @@
+{
+ "schema": "p922-q5-run-v1.0",
+ "model": "q5ph:astra62",
+ "conditions": [
+  "N",
+  "R",
+  "G",
+  "GW"
+ ],
+ "repeats": {
+  "N": 3,
+  "R": 1,
+  "G": 1,
+  "GW": 3
+ },
+ "shard": null,
+ "freeze": "freeze-v2.0",
+ "units": [
+  "gh54-T1",
+  "gh55-T2",
+  "gh56-T1",
+  "gh57-T2",
+  "gh58-T1",
+  "gh59-T2",
+  "gh60-T2",
+  "gh61-T2",
+  "gh62-T1",
+  "gh63-T1",
+  "gh64-T2",
+  "gh65-T1",
+  "gh66-T2",
+  "gh68-T1",
+  "gh70-T1",
+  "gh71-T1",
+  "gh72-T1",
+  "gh73-T1",
+  "gh74-T1",
+  "gh75-T1",
+  "gh76-T1",
+  "gh77-T1",
+  "gh78-T1",
+  "gh79-T1",
+  "gh81-T2",
+  "gh82-T1",
+  "gh83-T1",
+  "gh84-T1",
+  "gh85-T1",
+  "gh86-T2",
+  "gh87-T1"
+ ],
+ "unitsFile": "units-final-v20-001/units.json",
+ "witnessDir": "witness-q5-final-003",
+ "unitsSha256": "35c6c96beba63c7bc445c6aab12f8ffec845c3dd6047e962d11eb7903d0d8050",
+ "sourceSha256": "1599b98ab27d67d203b5cf847ccde35a2a0450a51f1d90616c92f0d6e15d80d1",
+ "maxToolCalls": 12,
+ "promptCondition": {
+  "N": "N",
+  "R": "R",
+  "G": "G",
+  "GW": "N"
+ },
+ "frontier": {
+  "backend": "codex",
+  "model": "openai.gpt-6.2-astra",
+  "effort": "high",
+  "callTimeoutMs": 900000,
+  "cli": "0.171.0.978 (stable)",
+  "codexCliRecorded": "0.170.0.969 (stable)"
+ },
+ "startedAt": "2026-11-26T16:15:58.759Z"
+}

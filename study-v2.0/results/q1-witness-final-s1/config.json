@@ -1,0 +1,11 @@
+{
+ "model": "ollama:qwen3.6:27b-coding-mtp-q4_K_M",
+ "seed": 1,
+ "fake": null,
+ "units": 280,
+ "temperature": 0,
+ "think": false,
+ "num_predict": 1024,
+ "num_ctx": 16384,
+ "started": "2026-11-20T10:33:36"
+}

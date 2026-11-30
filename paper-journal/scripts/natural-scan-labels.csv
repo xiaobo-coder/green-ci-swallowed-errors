@@ -1,0 +1,24 @@
+id,classification,reason
+broad:stdlib:stdlib-3.12.15/_pyio.py:open:249,intended,the handler guards a probe of the block size and falls back to the default; the documented errors come from opening the file outside this try
+broad:stdlib:stdlib-3.12.15/xml/dom/domreg.py:getDOMImplementation:73,intended,a failing candidate implementation is skipped; the documented ImportError is raised after the loop when none fits
+broad:pypi:pypkgs-p922tools-ext/joblib/parallel.py:BatchCompletionCallBack.get_result:761,scanner-fp,the handler stores the exception as the task outcome and the helper called next re-raises it
+broad:pypi:pypkgs-p922tools/astroid/modutils.py:file_info_from_modpath:365,scanner-fp,"the handler retries the plain lookup, which raises the documented ImportError again"
+broad:pypi:pypkgs-p922tools/astroid/nodes/node_classes.py:Dict.getitem:2412,intended,a failed lookup in an unpacked dict moves on to the next key; the documented AstroidIndexError is raised after the loop
+broad:pypi:pypkgs-p922tools/dill/source.py:findsource:116,intended,a probe for the module file falls back to None; the documented TypeError for builtins is still raised later on the same path
+broad:pypi:pypkgs-p922tools/pylint/lint/pylinter.py:PyLinter.get_ast:977,intended,astroid build errors are reported as lint messages by design; the documented AstroidBuildingError is raised by the last handler for unexpected errors
+broad:github:0xuser64bit/offtube/app.py:resolve_cookies:1095,intended,an optional URL that fails validation is ignored (inline comment); the documented ValueError covers the cookie input
+broad:github:AlanY1an/echovessel/src/echovessel/memory/episodic.py:update_episodic_state:87,intended,a non-numeric energy value falls back to the default (the docstring says the value is clamped); the documented errors are raised earlier
+broad:github:Arthur-Ficial/apfel-mcp/src/apfel_mcp/search_and_fetch_server.py:search_and_fetch:172,intended,the docstring says per-result fetch errors are caught and inlined; SearchError is raised when all fetches fail
+broad:github:FourBis/4bis.relay-showcase/mcp-server/src/relay/skills_browser.py:install_skill_from_clone:295,intended,best-effort cleanup in a finally block (commented); the documented errors propagate from the main try
+broad:github:FourBis/4bis.relay-showcase/mcp-server/src/relay/skills_store.py:write_skill_sync:212,intended,best-effort removal of an empty directory during cleanup; the enclosing handler re-raises
+broad:github:PassByYou888/LingoFuse-pasAgent-v3/src/llm_common/sse_client.py:OpenAIStreamClient.stream_chat:583,intended,optional socket tuning commented as non-fatal; the documented RuntimeError is raised for HTTP errors outside this try
+broad:github:Renforce-Dynamics/RoboRenForce/source/RoboRenForce/RoboRenForce/utils/argtool.py:dump_pickle:141,scanner-fp,"the docstring says pickle may raise PicklingError and that the function then logs and continues; it documents the swallow, not a raise"
+broad:github:aquacropos/geoaquacrop_preprocess/src/geoaquacrop_preprocess/preprocess_tools.py:get_with_retries:73,scanner-fp,the network error is kept and re-raised after the last retry
+broad:github:cloudbadal007/universal-agent-connector/ai_agent_connector/app/agents/ai_agent_manager.py:AIAgentManager.execute_query:239,intended,a failed failover falls back to the retry path (commented); the outer handler re-raises
+broad:github:cloudbadal007/universal-agent-connector/ai_agent_connector/app/utils/provider_failover.py:ProviderFailoverManager.execute_with_failover:318,intended,per-provider failures are collected; the documented RuntimeError is raised after all providers fail
+broad:github:cloudbadal007/universal-agent-connector/src/disambiguation/jaguar_resolver.py:DisambiguationService.disambiguate:243,violation,the documented TypeCompatibilityError is caught and recorded as a conflict; no path raises it and nothing in the code marks the docstring as outdated
+broad:github:gijzelaerr/s7commplus/s7commplus/tag_browser.py:datablocks_from_explore:162,intended,malformed block numbers are skipped; the documented ValueError for malformed XML is raised before the loop
+broad:github:kunalsuri/prompt-engineering-playbook/scripts/check-lab-sync.py:nb_string_constants:201,scanner-fp,"the docstring says cells that raise SyntaxError are ignored; it documents the swallow, not a raise"
+broad:github:lyonzin/knowledge-rag/mcp_server/server.py:DocumentWatcher.dispatch:1554,scanner-fp,"the docstring says the method keeps exceptions inside the watcher thread; it documents the swallow, not a raise"
+broad:github:qwwiwi/instagram-superpowers/reels-ffmpeg-montage/scripts/render_cut.py:render:249,intended,parsing an optional loudness report falls back to an empty mode; ffmpeg failures raise MontageError earlier
+broad:github:suonian/vidknot/src/vidknot/core/douyin_parser.py:parse:135,intended,per-client failures are collected; the documented ValueError is raised after all clients fail

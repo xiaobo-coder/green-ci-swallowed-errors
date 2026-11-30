@@ -1,0 +1,26 @@
+{
+ "config": {
+  "model": "ollama:qwen3.6:27b-coding-mtp-q4_K_M",
+  "seed": 1,
+  "fake": null,
+  "units": 335,
+  "temperature": 0,
+  "think": false,
+  "num_predict": 1024,
+  "num_ctx": 16384,
+  "final": "units-final-v20-001/final.json",
+  "started": "2026-11-20T09:32:32",
+  "sysWSha256": "577299a0e0a73372910dbda61f4c5d94e722be3beccd0f45fd512cf680a7fe2b"
+ },
+ "summary": {
+  "units": 335,
+  "parsed": 331,
+  "static": 331,
+  "valid": 210,
+  "overlapRejected": 36,
+  "gwEligible": 305,
+  "gwCovered": 169,
+  "finishLength": 0,
+  "systemFailureUnits": 0
+ }
+}

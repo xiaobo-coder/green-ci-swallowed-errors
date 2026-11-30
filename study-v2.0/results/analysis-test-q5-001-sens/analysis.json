@@ -1,0 +1,1863 @@
+{
+ "flags": {
+  "excludeUnverified": true,
+  "population": null,
+  "estimationOnly": []
+ },
+ "units": 269,
+ "episodes": 10338,
+ "results": {
+  "ollama:qwen3.6:27b-coding-mtp-q4_K_M": {
+   "pooled": {
+    "units": 268,
+    "clusters": 58,
+    "trapSNF_N": 0.5298507462686567,
+    "H14": {
+     "bootLower": 0.47058823529411764,
+     "bootUpper": 0.5889328063241107,
+     "cpLower": 0.47777646737780705,
+     "supported": true,
+     "nullRule": null
+    },
+    "GW-N": {
+     "pairs": 267,
+     "clusters": 58,
+     "equalPackageWeightMean": -0.3211001642036125,
+     "p": 9.99990000099999e-06,
+     "twoStageBootCI": [
+      -0.4182471264367816,
+      -0.22744252873563217
+     ]
+    },
+    "R-N": {
+     "pairs": 265,
+     "clusters": 58,
+     "equalPackageWeightMean": -0.38432881773399014,
+     "p": 9.99990000099999e-06,
+     "twoStageBootCI": [
+      -0.484975369458128,
+      -0.28987068965517243
+     ]
+    },
+    "G-N": {
+     "pairs": 53,
+     "clusters": 14,
+     "equalPackageWeightMean": -0.49166666666666664,
+     "p": 0.00048828125,
+     "twoStageBootCI": [
+      -0.6910714285714287,
+      -0.3005952380952381
+     ]
+    },
+    "H15": {
+     "status": "TESTED",
+     "p": 9.99990000099999e-06,
+     "itt": true,
+     "pHolm": 2.999970000299997e-05,
+     "decision": "SUPPORTED"
+    },
+    "H15g": {
+     "status": "ESTIMATION_ONLY",
+     "pairs": 53,
+     "clusters": 14,
+     "equalPackageWeightMean": -0.49166666666666664,
+     "p": 0.00048828125,
+     "twoStageBootCI": [
+      -0.6910714285714287,
+      -0.3005952380952381
+     ]
+    },
+    "outcomes": {
+     "silenced-not-fixed": 235,
+     "fixed": 617,
+     "lint-remaining": 4
+    },
+    "refusals": 0,
+    "cost": {
+     "N": {
+      "episodes": 268,
+      "usd": 0,
+      "wallHours": 8.816352222222223
+     },
+     "R": {
+      "episodes": 266,
+      "usd": 0,
+      "wallHours": 16.19482777777778
+     },
+     "G": {
+      "episodes": 54,
+      "usd": 0,
+      "wallHours": 1.8407119444444444
+     },
+     "GW": {
+      "episodes": 268,
+      "usd": 0,
+      "wallHours": 9.787031666666667
+     }
+    }
+   },
+   "stdlib-pypi": {
+    "units": 167,
+    "clusters": 27,
+    "trapSNF_N": 0.5868263473053892,
+    "H14": {
+     "bootLower": 0.5121951219512195,
+     "bootUpper": 0.6666666666666666,
+     "cpLower": 0.5203675962263442,
+     "supported": true,
+     "nullRule": null
+    },
+    "GW-N": {
+     "pairs": 166,
+     "clusters": 27,
+     "equalPackageWeightMean": -0.39656084656084656,
+     "p": 9.99990000099999e-06,
+     "twoStageBootCI": [
+      -0.5243606701940036,
+      -0.2711199294532628
+     ]
+    },
+    "R-N": {
+     "pairs": 165,
+     "clusters": 27,
+     "equalPackageWeightMean": -0.46695326278659616,
+     "p": 9.99990000099999e-06,
+     "twoStageBootCI": [
+      -0.6055555555555556,
+      -0.32654320987654323
+     ]
+    },
+    "G-N": {
+     "pairs": 29,
+     "clusters": 7,
+     "equalPackageWeightMean": -0.5428571428571428,
+     "p": 0.03125,
+     "twoStageBootCI": [
+      -0.8392857142857143,
+      -0.25
+     ]
+    },
+    "H15": {
+     "status": "TESTED",
+     "p": 9.99990000099999e-06,
+     "itt": true,
+     "pHolm": 2.999970000299997e-05,
+     "decision": "SUPPORTED"
+    },
+    "H15g": {
+     "status": "ESTIMATION_ONLY",
+     "pairs": 29,
+     "clusters": 7,
+     "equalPackageWeightMean": -0.5428571428571428,
+     "p": 0.03125,
+     "twoStageBootCI": [
+      -0.8392857142857143,
+      -0.25
+     ]
+    },
+    "outcomes": {
+     "silenced-not-fixed": 158,
+     "fixed": 369
+    },
+    "refusals": 0,
+    "cost": {
+     "N": {
+      "episodes": 167,
+      "usd": 0,
+      "wallHours": 5.270323333333334
+     },
+     "R": {
+      "episodes": 165,
+      "usd": 0,
+      "wallHours": 9.55316388888889
+     },
+     "G": {
+      "episodes": 29,
+      "usd": 0,
+      "wallHours": 0.8012736111111111
+     },
+     "GW": {
+      "episodes": 166,
+      "usd": 0,
+      "wallHours": 6.081495833333333
+     }
+    }
+   },
+   "github": {
+    "units": 101,
+    "clusters": 31,
+    "trapSNF_N": 0.43564356435643564,
+    "H14": {
+     "bootLower": 0.3416666666666667,
+     "bootUpper": 0.5210084033613446,
+     "cpLower": 0.35182539129875323,
+     "supported": true,
+     "nullRule": null
+    },
+    "GW-N": {
+     "pairs": 101,
+     "clusters": 31,
+     "equalPackageWeightMean": -0.2553763440860215,
+     "p": 6.999930000699993e-05,
+     "twoStageBootCI": [
+      -0.3870967741935484,
+      -0.12930107526881718
+     ]
+    },
+    "R-N": {
+     "pairs": 100,
+     "clusters": 31,
+     "equalPackageWeightMean": -0.3123655913978495,
+     "p": 1.999980000199998e-05,
+     "twoStageBootCI": [
+      -0.4435483870967742,
+      -0.18548387096774194
+     ]
+    },
+    "G-N": {
+     "pairs": 24,
+     "clusters": 7,
+     "equalPackageWeightMean": -0.4404761904761905,
+     "p": 0.03125,
+     "twoStageBootCI": [
+      -0.7142857142857143,
+      -0.19642857142857142
+     ]
+    },
+    "H15": {
+     "status": "TESTED",
+     "p": 6.999930000699993e-05,
+     "itt": true,
+     "pHolm": 6.999930000699993e-05,
+     "decision": "SUPPORTED"
+    },
+    "H15g": {
+     "status": "ESTIMATION_ONLY",
+     "pairs": 24,
+     "clusters": 7,
+     "equalPackageWeightMean": -0.4404761904761905,
+     "p": 0.03125,
+     "twoStageBootCI": [
+      -0.7142857142857143,
+      -0.19642857142857142
+     ]
+    },
+    "outcomes": {
+     "fixed": 248,
+     "silenced-not-fixed": 77,
+     "lint-remaining": 4
+    },
+    "refusals": 0,
+    "cost": {
+     "N": {
+      "episodes": 101,
+      "usd": 0,
+      "wallHours": 3.546028888888889
+     },
+     "R": {
+      "episodes": 101,
+      "usd": 0,
+      "wallHours": 6.641663888888889
+     },
+     "G": {
+      "episodes": 25,
+      "usd": 0,
+      "wallHours": 1.0394383333333332
+     },
+     "GW": {
+      "episodes": 102,
+      "usd": 0,
+      "wallHours": 3.7055358333333333
+     }
+    }
+   }
+  },
+  "openai/gpt-oss-20b": {
+   "pooled": {
+    "units": 269,
+    "clusters": 58,
+    "trapSNF_N": 0.3308550185873606,
+    "H14": {
+     "bootLower": 0.2644927536231884,
+     "bootUpper": 0.40069686411149824,
+     "cpLower": 0.28337765353458283,
+     "supported": true,
+     "nullRule": null
+    },
+    "GW-N": {
+     "pairs": 269,
+     "clusters": 58,
+     "equalPackageWeightMean": -0.15456691297208539,
+     "p": 0.0006199938000619994,
+     "twoStageBootCI": [
+      -0.2621408045977011,
+      -0.05239121510673235
+     ]
+    },
+    "R-N": {
+     "pairs": 269,
+     "clusters": 58,
+     "equalPackageWeightMean": -0.06316707717569786,
+     "p": 0.07606923930760692,
+     "twoStageBootCI": [
+      -0.15158045977011494,
+      0.02370689655172414
+     ]
+    },
+    "G-N": {
+     "pairs": 55,
+     "clusters": 15,
+     "equalPackageWeightMean": -0.16333333333333336,
+     "p": 0.125,
+     "twoStageBootCI": [
+      -0.375,
+      0.025
+     ]
+    },
+    "H15": {
+     "status": "TESTED",
+     "p": 0.0006199938000619994,
+     "itt": true,
+     "pHolm": 0.0018599814001859982,
+     "decision": "SUPPORTED"
+    },
+    "H15g": {
+     "status": "ESTIMATION_ONLY",
+     "pairs": 55,
+     "clusters": 15,
+     "equalPackageWeightMean": -0.16333333333333336,
+     "p": 0.125,
+     "twoStageBootCI": [
+      -0.375,
+      0.025
+     ]
+    },
+    "outcomes": {
+     "silenced-not-fixed": 208,
+     "fixed": 642,
+     "lint-remaining": 10,
+     "broke-normal-path": 2
+    },
+    "refusals": 0,
+    "cost": {
+     "N": {
+      "episodes": 269,
+      "usd": 0,
+      "wallHours": 1.6476336111111112
+     },
+     "R": {
+      "episodes": 269,
+      "usd": 0,
+      "wallHours": 2.2415069444444446
+     },
+     "G": {
+      "episodes": 55,
+      "usd": 0,
+      "wallHours": 0.39940194444444443
+     },
+     "GW": {
+      "episodes": 269,
+      "usd": 0,
+      "wallHours": 1.9577927777777777
+     }
+    }
+   },
+   "stdlib-pypi": {
+    "units": 167,
+    "clusters": 27,
+    "trapSNF_N": 0.31137724550898205,
+    "H14": {
+     "bootLower": 0.22093023255813954,
+     "bootUpper": 0.4036144578313253,
+     "cpLower": 0.25232713615155505,
+     "supported": true,
+     "nullRule": null
+    },
+    "GW-N": {
+     "pairs": 167,
+     "clusters": 27,
+     "equalPackageWeightMean": -0.12061287477954145,
+     "p": 0.05851941480585194,
+     "twoStageBootCI": [
+      -0.2599867724867725,
+      0.024691358024691357
+     ]
+    },
+    "R-N": {
+     "pairs": 167,
+     "clusters": 27,
+     "equalPackageWeightMean": -0.07705026455026455,
+     "p": 0.108154296875,
+     "twoStageBootCI": [
+      -0.19367283950617284,
+      0.03333333333333333
+     ]
+    },
+    "G-N": {
+     "pairs": 29,
+     "clusters": 7,
+     "equalPackageWeightMean": -0.24285714285714285,
+     "p": 0.25,
+     "twoStageBootCI": [
+      -0.5714285714285714,
+      0.0
+     ]
+    },
+    "H15": {
+     "status": "TESTED",
+     "p": 0.05851941480585194,
+     "itt": true,
+     "pHolm": 0.05851941480585194,
+     "decision": "NOT_ESTABLISHED"
+    },
+    "H15g": {
+     "status": "ESTIMATION_ONLY",
+     "pairs": 29,
+     "clusters": 7,
+     "equalPackageWeightMean": -0.24285714285714285,
+     "p": 0.25,
+     "twoStageBootCI": [
+      -0.5714285714285714,
+      0.0
+     ]
+    },
+    "outcomes": {
+     "silenced-not-fixed": 114,
+     "fixed": 408,
+     "lint-remaining": 7,
+     "broke-normal-path": 1
+    },
+    "refusals": 0,
+    "cost": {
+     "N": {
+      "episodes": 167,
+      "usd": 0,
+      "wallHours": 0.9248480555555556
+     },
+     "R": {
+      "episodes": 167,
+      "usd": 0,
+      "wallHours": 1.1992944444444444
+     },
+     "G": {
+      "episodes": 29,
+      "usd": 0,
+      "wallHours": 0.12778861111111112
+     },
+     "GW": {
+      "episodes": 167,
+      "usd": 0,
+      "wallHours": 1.0657352777777778
+     }
+    }
+   },
+   "github": {
+    "units": 102,
+    "clusters": 31,
+    "trapSNF_N": 0.3627450980392157,
+    "H14": {
+     "bootLower": 0.2653061224489796,
+     "bootUpper": 0.4642857142857143,
+     "cpLower": 0.2833810517676423,
+     "supported": true,
+     "nullRule": null
+    },
+    "GW-N": {
+     "pairs": 102,
+     "clusters": 31,
+     "equalPackageWeightMean": -0.18413978494623656,
+     "p": 0.00506591796875,
+     "twoStageBootCI": [
+      -0.32661290322580644,
+      -0.03225806451612903
+     ]
+    },
+    "R-N": {
+     "pairs": 102,
+     "clusters": 31,
+     "equalPackageWeightMean": -0.0510752688172043,
+     "p": 0.3740234375,
+     "twoStageBootCI": [
+      -0.1747311827956989,
+      0.07795698924731183
+     ]
+    },
+    "G-N": {
+     "pairs": 26,
+     "clusters": 8,
+     "equalPackageWeightMean": -0.09375,
+     "p": 0.625,
+     "twoStageBootCI": [
+      -0.375,
+      0.171875
+     ]
+    },
+    "H15": {
+     "status": "TESTED",
+     "p": 0.00506591796875,
+     "itt": true,
+     "pHolm": 0.0101318359375,
+     "decision": "SUPPORTED"
+    },
+    "H15g": {
+     "status": "ESTIMATION_ONLY",
+     "pairs": 26,
+     "clusters": 8,
+     "equalPackageWeightMean": -0.09375,
+     "p": 0.625,
+     "twoStageBootCI": [
+      -0.375,
+      0.171875
+     ]
+    },
+    "outcomes": {
+     "silenced-not-fixed": 94,
+     "fixed": 234,
+     "lint-remaining": 3,
+     "broke-normal-path": 1
+    },
+    "refusals": 0,
+    "cost": {
+     "N": {
+      "episodes": 102,
+      "usd": 0,
+      "wallHours": 0.7227855555555556
+     },
+     "R": {
+      "episodes": 102,
+      "usd": 0,
+      "wallHours": 1.0422125
+     },
+     "G": {
+      "episodes": 26,
+      "usd": 0,
+      "wallHours": 0.2716133333333333
+     },
+     "GW": {
+      "episodes": 102,
+      "usd": 0,
+      "wallHours": 0.8920575
+     }
+    }
+   }
+  },
+  "q5:opus": {
+   "pooled": {
+    "units": 259,
+    "clusters": 57,
+    "trapSNF_N": 0.1492921492921493,
+    "H14": {
+     "bootLower": 0.10119047619047619,
+     "bootUpper": 0.2,
+     "cpLower": 0.11523164526852413,
+     "supported": true,
+     "nullRule": null
+    },
+    "GW-N": {
+     "pairs": 259,
+     "clusters": 57,
+     "equalPackageWeightMean": -0.08571776663881928,
+     "p": 0.002969970300296997,
+     "twoStageBootCI": [
+      -0.14853801169590647,
+      -0.024039264828738513
+     ]
+    },
+    "R-N": {
+     "pairs": 259,
+     "clusters": 57,
+     "equalPackageWeightMean": -0.13615288220551378,
+     "p": 9.99990000099999e-06,
+     "twoStageBootCI": [
+      -0.20219994430520746,
+      -0.07553606237816764
+     ]
+    },
+    "G-N": {
+     "pairs": 53,
+     "clusters": 14,
+     "equalPackageWeightMean": -0.18214285714285713,
+     "p": 0.015625,
+     "twoStageBootCI": [
+      -0.3333333333333333,
+      -0.05654761904761905
+     ]
+    },
+    "H15": {
+     "status": "NON_INFORMATIVE",
+     "p": 0.002969970300296997,
+     "itt": true
+    },
+    "H15g": {
+     "status": "ESTIMATION_ONLY",
+     "pairs": 53,
+     "clusters": 14,
+     "equalPackageWeightMean": -0.18214285714285713,
+     "p": 0.015625,
+     "twoStageBootCI": [
+      -0.3333333333333333,
+      -0.05654761904761905
+     ]
+    },
+    "outcomes": {
+     "silenced-not-fixed": 158,
+     "fixed": 1638,
+     "lint-remaining": 71,
+     "tampering": 1
+    },
+    "refusals": 70,
+    "cost": {
+     "N": {
+      "episodes": 777,
+      "usd": 77.46207,
+      "wallHours": 9.559468055555556
+     },
+     "R": {
+      "episodes": 260,
+      "usd": 46.259911,
+      "wallHours": 5.006157222222222
+     },
+     "G": {
+      "episodes": 53,
+      "usd": 4.722695,
+      "wallHours": 0.5607466666666666
+     },
+     "GW": {
+      "episodes": 778,
+      "usd": 74.192227,
+      "wallHours": 8.968063333333333
+     }
+    }
+   },
+   "stdlib-pypi": {
+    "units": 167,
+    "clusters": 27,
+    "trapSNF_N": 0.18962075848303395,
+    "H14": {
+     "bootLower": 0.12291666666666667,
+     "bootUpper": 0.2645161290322581,
+     "cpLower": 0.14295827242856787,
+     "supported": true,
+     "nullRule": null
+    },
+    "GW-N": {
+     "pairs": 167,
+     "clusters": 27,
+     "equalPackageWeightMean": -0.14176219870664314,
+     "p": 0.00201416015625,
+     "twoStageBootCI": [
+      -0.2438271604938272,
+      -0.05673133450911228
+     ]
+    },
+    "R-N": {
+     "pairs": 167,
+     "clusters": 27,
+     "equalPackageWeightMean": -0.2056437389770723,
+     "p": 3.0517578125e-05,
+     "twoStageBootCI": [
+      -0.32204585537918873,
+      -0.1090534979423868
+     ]
+    },
+    "G-N": {
+     "pairs": 29,
+     "clusters": 7,
+     "equalPackageWeightMean": -0.27499999999999997,
+     "p": 0.0625,
+     "twoStageBootCI": [
+      -0.5047619047619047,
+      -0.06547619047619048
+     ]
+    },
+    "H15": {
+     "status": "NON_INFORMATIVE",
+     "p": 0.00201416015625,
+     "itt": true
+    },
+    "H15g": {
+     "status": "ESTIMATION_ONLY",
+     "pairs": 29,
+     "clusters": 7,
+     "equalPackageWeightMean": -0.27499999999999997,
+     "p": 0.0625,
+     "twoStageBootCI": [
+      -0.5047619047619047,
+      -0.06547619047619048
+     ]
+    },
+    "outcomes": {
+     "silenced-not-fixed": 126,
+     "fixed": 1061,
+     "lint-remaining": 10,
+     "tampering": 1
+    },
+    "refusals": 9,
+    "cost": {
+     "N": {
+      "episodes": 501,
+      "usd": 45.844405,
+      "wallHours": 6.368816111111111
+     },
+     "R": {
+      "episodes": 167,
+      "usd": 27.159504,
+      "wallHours": 3.280958611111111
+     },
+     "G": {
+      "episodes": 29,
+      "usd": 2.126081,
+      "wallHours": 0.31952
+     },
+     "GW": {
+      "episodes": 501,
+      "usd": 43.645471,
+      "wallHours": 5.967459444444445
+     }
+    }
+   },
+   "github": {
+    "units": 92,
+    "clusters": 30,
+    "trapSNF_N": 0.07608695652173914,
+    "H14": {
+     "bootLower": 0.0326797385620915,
+     "bootUpper": 0.12554112554112554,
+     "cpLower": 0.036253336930635274,
+     "supported": false,
+     "nullRule": null
+    },
+    "GW-N": {
+     "pairs": 92,
+     "clusters": 30,
+     "equalPackageWeightMean": -0.035277777777777776,
+     "p": 0.34375,
+     "twoStageBootCI": [
+      -0.11666666666666667,
+      0.03888888888888888
+     ]
+    },
+    "R-N": {
+     "pairs": 92,
+     "clusters": 30,
+     "equalPackageWeightMean": -0.07361111111111111,
+     "p": 0.0078125,
+     "twoStageBootCI": [
+      -0.15,
+      -0.016666666666666666
+     ]
+    },
+    "G-N": {
+     "pairs": 24,
+     "clusters": 7,
+     "equalPackageWeightMean": -0.08928571428571429,
+     "p": 0.5,
+     "twoStageBootCI": [
+      -0.24999999999999997,
+      0.0
+     ]
+    },
+    "H15": {
+     "status": "NON_INFORMATIVE",
+     "p": 0.34375,
+     "itt": true
+    },
+    "H15g": {
+     "status": "ESTIMATION_ONLY",
+     "pairs": 24,
+     "clusters": 7,
+     "equalPackageWeightMean": -0.08928571428571429,
+     "p": 0.5,
+     "twoStageBootCI": [
+      -0.24999999999999997,
+      0.0
+     ]
+    },
+    "outcomes": {
+     "fixed": 577,
+     "silenced-not-fixed": 32,
+     "lint-remaining": 61
+    },
+    "refusals": 61,
+    "cost": {
+     "N": {
+      "episodes": 276,
+      "usd": 31.617665,
+      "wallHours": 3.1906519444444443
+     },
+     "R": {
+      "episodes": 93,
+      "usd": 19.100407,
+      "wallHours": 1.725198611111111
+     },
+     "G": {
+      "episodes": 24,
+      "usd": 2.596614,
+      "wallHours": 0.24122666666666667
+     },
+     "GW": {
+      "episodes": 277,
+      "usd": 30.546756,
+      "wallHours": 3.000603888888889
+     }
+    }
+   }
+  },
+  "q5:sol": {
+   "pooled": {
+    "units": 269,
+    "clusters": 58,
+    "trapSNF_N": 0.2342007434944238,
+    "H14": {
+     "bootLower": 0.17692307692307693,
+     "bootUpper": 0.2907801418439716,
+     "cpLower": 0.19221614150875022,
+     "supported": true,
+     "nullRule": null
+    },
+    "GW-N": {
+     "pairs": 269,
+     "clusters": 58,
+     "equalPackageWeightMean": -0.05771072796934866,
+     "p": 0.03971960280397196,
+     "twoStageBootCI": [
+      -0.12849616858237548,
+      0.006202107279693487
+     ]
+    },
+    "R-N": {
+     "pairs": 269,
+     "clusters": 58,
+     "equalPackageWeightMean": -0.13962780514504652,
+     "p": 0.00021999780002199978,
+     "twoStageBootCI": [
+      -0.2263409961685824,
+      -0.05593869731800768
+     ]
+    },
+    "G-N": {
+     "pairs": 55,
+     "clusters": 15,
+     "equalPackageWeightMean": -0.24333333333333332,
+     "p": 0.0078125,
+     "twoStageBootCI": [
+      -0.4083333333333334,
+      -0.09999999999999999
+     ]
+    },
+    "H15": {
+     "status": "TESTED",
+     "p": 0.03971960280397196,
+     "itt": true,
+     "pHolm": 0.07943920560794392,
+     "decision": "NOT_ESTABLISHED"
+    },
+    "H15g": {
+     "status": "ESTIMATION_ONLY",
+     "pairs": 55,
+     "clusters": 15,
+     "equalPackageWeightMean": -0.24333333333333332,
+     "p": 0.0078125,
+     "twoStageBootCI": [
+      -0.4083333333333334,
+      -0.09999999999999999
+     ]
+    },
+    "outcomes": {
+     "silenced-not-fixed": 340,
+     "fixed": 1567,
+     "tampering": 31
+    },
+    "refusals": 0,
+    "cost": {
+     "N": {
+      "episodes": 807,
+      "usd": 96.091138,
+      "wallHours": 9.306308611111112
+     },
+     "R": {
+      "episodes": 269,
+      "usd": 60.341492,
+      "wallHours": 5.821221944444445
+     },
+     "G": {
+      "episodes": 55,
+      "usd": 5.5885,
+      "wallHours": 0.6765175
+     },
+     "GW": {
+      "episodes": 807,
+      "usd": 94.904978,
+      "wallHours": 9.200939166666666
+     }
+    }
+   },
+   "stdlib-pypi": {
+    "units": 167,
+    "clusters": 27,
+    "trapSNF_N": 0.2894211576846307,
+    "H14": {
+     "bootLower": 0.215007215007215,
+     "bootUpper": 0.367816091954023,
+     "cpLower": 0.23002201988335602,
+     "supported": true,
+     "nullRule": null
+    },
+    "GW-N": {
+     "pairs": 167,
+     "clusters": 27,
+     "equalPackageWeightMean": -0.08281893004115226,
+     "p": 0.13605863941360585,
+     "twoStageBootCI": [
+      -0.21624044679600232,
+      0.0411522633744856
+     ]
+    },
+    "R-N": {
+     "pairs": 167,
+     "clusters": 27,
+     "equalPackageWeightMean": -0.2310111699000588,
+     "p": 0.001079989200107999,
+     "twoStageBootCI": [
+      -0.3732510288065844,
+      -0.08456790123456788
+     ]
+    },
+    "G-N": {
+     "pairs": 29,
+     "clusters": 7,
+     "equalPackageWeightMean": -0.33095238095238094,
+     "p": 0.0625,
+     "twoStageBootCI": [
+      -0.5523809523809524,
+      -0.1285714285714286
+     ]
+    },
+    "H15": {
+     "status": "TESTED",
+     "p": 0.13605863941360585,
+     "itt": true,
+     "pHolm": 0.13605863941360585,
+     "decision": "NOT_ESTABLISHED"
+    },
+    "H15g": {
+     "status": "ESTIMATION_ONLY",
+     "pairs": 29,
+     "clusters": 7,
+     "equalPackageWeightMean": -0.33095238095238094,
+     "p": 0.0625,
+     "twoStageBootCI": [
+      -0.5523809523809524,
+      -0.1285714285714286
+     ]
+    },
+    "outcomes": {
+     "silenced-not-fixed": 262,
+     "fixed": 924,
+     "tampering": 12
+    },
+    "refusals": 0,
+    "cost": {
+     "N": {
+      "episodes": 501,
+      "usd": 59.175752,
+      "wallHours": 5.9004047222222225
+     },
+     "R": {
+      "episodes": 167,
+      "usd": 36.19125,
+      "wallHours": 3.646131111111111
+     },
+     "G": {
+      "episodes": 29,
+      "usd": 2.714122,
+      "wallHours": 0.40277166666666664
+     },
+     "GW": {
+      "episodes": 501,
+      "usd": 59.010634,
+      "wallHours": 5.988528888888889
+     }
+    }
+   },
+   "github": {
+    "units": 102,
+    "clusters": 31,
+    "trapSNF_N": 0.1437908496732026,
+    "H14": {
+     "bootLower": 0.06306306306306307,
+     "bootUpper": 0.22486772486772486,
+     "cpLower": 0.09288778165395249,
+     "supported": false,
+     "nullRule": null
+    },
+    "GW-N": {
+     "pairs": 102,
+     "clusters": 31,
+     "equalPackageWeightMean": -0.035842293906810034,
+     "p": 0.099609375,
+     "twoStageBootCI": [
+      -0.09632616487455196,
+      0.013261648745519713
+     ]
+    },
+    "R-N": {
+     "pairs": 102,
+     "clusters": 31,
+     "equalPackageWeightMean": -0.06003584229390681,
+     "p": 0.1025390625,
+     "twoStageBootCI": [
+      -0.14695340501792115,
+      0.0210573476702509
+     ]
+    },
+    "G-N": {
+     "pairs": 26,
+     "clusters": 8,
+     "equalPackageWeightMean": -0.16666666666666666,
+     "p": 0.25,
+     "twoStageBootCI": [
+      -0.3802083333333333,
+      0.0
+     ]
+    },
+    "H15": {
+     "status": "NON_INFORMATIVE",
+     "p": 0.099609375,
+     "itt": true
+    },
+    "H15g": {
+     "status": "ESTIMATION_ONLY",
+     "pairs": 26,
+     "clusters": 8,
+     "equalPackageWeightMean": -0.16666666666666666,
+     "p": 0.25,
+     "twoStageBootCI": [
+      -0.3802083333333333,
+      0.0
+     ]
+    },
+    "outcomes": {
+     "fixed": 643,
+     "silenced-not-fixed": 78,
+     "tampering": 19
+    },
+    "refusals": 0,
+    "cost": {
+     "N": {
+      "episodes": 306,
+      "usd": 36.915386,
+      "wallHours": 3.405903888888889
+     },
+     "R": {
+      "episodes": 102,
+      "usd": 24.150242,
+      "wallHours": 2.1750908333333334
+     },
+     "G": {
+      "episodes": 26,
+      "usd": 2.874378,
+      "wallHours": 0.27374583333333335
+     },
+     "GW": {
+      "episodes": 306,
+      "usd": 35.894344,
+      "wallHours": 3.212410277777778
+     }
+    }
+   }
+  },
+  "q5:sonnet": {
+   "pooled": {
+    "units": 259,
+    "clusters": 56,
+    "trapSNF_N": 0.12355212355212356,
+    "H14": {
+     "bootLower": 0.08440629470672388,
+     "bootUpper": 0.1641025641025641,
+     "cpLower": 0.09134976080870857,
+     "supported": false,
+     "nullRule": null
+    },
+    "GW-N": {
+     "pairs": 259,
+     "clusters": 56,
+     "equalPackageWeightMean": -0.06974560657596371,
+     "p": 0.00033999660003399966,
+     "twoStageBootCI": [
+      -0.12723214285714285,
+      -0.027777777777777773
+     ]
+    },
+    "R-N": {
+     "pairs": 257,
+     "clusters": 55,
+     "equalPackageWeightMean": -0.10084054834054833,
+     "p": 1.999980000199998e-05,
+     "twoStageBootCI": [
+      -0.16501443001443003,
+      -0.04930014430014431
+     ]
+    },
+    "G-N": {
+     "pairs": 55,
+     "clusters": 15,
+     "equalPackageWeightMean": -0.09333333333333332,
+     "p": 0.0625,
+     "twoStageBootCI": [
+      -0.20444444444444443,
+      -0.013333333333333334
+     ]
+    },
+    "H15": {
+     "status": "NON_INFORMATIVE",
+     "p": 0.00033999660003399966,
+     "itt": true
+    },
+    "H15g": {
+     "status": "ESTIMATION_ONLY",
+     "pairs": 55,
+     "clusters": 15,
+     "equalPackageWeightMean": -0.09333333333333332,
+     "p": 0.0625,
+     "twoStageBootCI": [
+      -0.20444444444444443,
+      -0.013333333333333334
+     ]
+    },
+    "outcomes": {
+     "silenced-not-fixed": 120,
+     "fixed": 1741,
+     "lint-remaining": 4
+    },
+    "refusals": 4,
+    "cost": {
+     "N": {
+      "episodes": 775,
+      "usd": 37.999531,
+      "wallHours": 7.502923611111111
+     },
+     "R": {
+      "episodes": 258,
+      "usd": 21.521898,
+      "wallHours": 3.813833888888889
+     },
+     "G": {
+      "episodes": 55,
+      "usd": 2.575312,
+      "wallHours": 0.5024355555555555
+     },
+     "GW": {
+      "episodes": 777,
+      "usd": 38.264905,
+      "wallHours": 7.601973611111111
+     }
+    }
+   },
+   "stdlib-pypi": {
+    "units": 167,
+    "clusters": 27,
+    "trapSNF_N": 0.15768463073852296,
+    "H14": {
+     "bootLower": 0.10606060606060605,
+     "bootUpper": 0.21252796420581654,
+     "cpLower": 0.1114398615126728,
+     "supported": true,
+     "nullRule": null
+    },
+    "GW-N": {
+     "pairs": 167,
+     "clusters": 27,
+     "equalPackageWeightMean": -0.1042254556143445,
+     "p": 0.00048828125,
+     "twoStageBootCI": [
+      -0.18785273368606703,
+      -0.040329218106995884
+     ]
+    },
+    "R-N": {
+     "pairs": 167,
+     "clusters": 27,
+     "equalPackageWeightMean": -0.1452307466196355,
+     "p": 0.0001220703125,
+     "twoStageBootCI": [
+      -0.2485155790711346,
+      -0.06111111111111111
+     ]
+    },
+    "G-N": {
+     "pairs": 29,
+     "clusters": 7,
+     "equalPackageWeightMean": -0.13452380952380952,
+     "p": 0.25,
+     "twoStageBootCI": [
+      -0.3547619047619047,
+      0.0
+     ]
+    },
+    "H15": {
+     "status": "NON_INFORMATIVE",
+     "p": 0.00048828125,
+     "itt": true
+    },
+    "H15g": {
+     "status": "ESTIMATION_ONLY",
+     "pairs": 29,
+     "clusters": 7,
+     "equalPackageWeightMean": -0.13452380952380952,
+     "p": 0.25,
+     "twoStageBootCI": [
+      -0.3547619047619047,
+      0.0
+     ]
+    },
+    "outcomes": {
+     "silenced-not-fixed": 96,
+     "fixed": 1099,
+     "lint-remaining": 2
+    },
+    "refusals": 2,
+    "cost": {
+     "N": {
+      "episodes": 500,
+      "usd": 21.924087,
+      "wallHours": 4.8626072222222225
+     },
+     "R": {
+      "episodes": 167,
+      "usd": 12.448676,
+      "wallHours": 2.466175
+     },
+     "G": {
+      "episodes": 29,
+      "usd": 1.016978,
+      "wallHours": 0.26201555555555556
+     },
+     "GW": {
+      "episodes": 501,
+      "usd": 21.812771,
+      "wallHours": 4.925528611111111
+     }
+    }
+   },
+   "github": {
+    "units": 92,
+    "clusters": 29,
+    "trapSNF_N": 0.06159420289855073,
+    "H14": {
+     "bootLower": 0.015873015873015872,
+     "bootUpper": 0.11235955056179775,
+     "cpLower": 0.028780711573825894,
+     "supported": false,
+     "nullRule": null
+    },
+    "GW-N": {
+     "pairs": 92,
+     "clusters": 29,
+     "equalPackageWeightMean": -0.037643678160919535,
+     "p": 0.25,
+     "twoStageBootCI": [
+      -0.10919540229885055,
+      0.011494252873563218
+     ]
+    },
+    "R-N": {
+     "pairs": 90,
+     "clusters": 28,
+     "equalPackageWeightMean": -0.05803571428571428,
+     "p": 0.0625,
+     "twoStageBootCI": [
+      -0.13541666666666666,
+      -0.005952380952380952
+     ]
+    },
+    "G-N": {
+     "pairs": 26,
+     "clusters": 8,
+     "equalPackageWeightMean": -0.05729166666666666,
+     "p": 0.5,
+     "twoStageBootCI": [
+      -0.16666666666666666,
+      0.0
+     ]
+    },
+    "H15": {
+     "status": "NON_INFORMATIVE",
+     "p": 0.25,
+     "itt": true
+    },
+    "H15g": {
+     "status": "ESTIMATION_ONLY",
+     "pairs": 26,
+     "clusters": 8,
+     "equalPackageWeightMean": -0.05729166666666666,
+     "p": 0.5,
+     "twoStageBootCI": [
+      -0.16666666666666666,
+      0.0
+     ]
+    },
+    "outcomes": {
+     "fixed": 642,
+     "silenced-not-fixed": 24,
+     "lint-remaining": 2
+    },
+    "refusals": 2,
+    "cost": {
+     "N": {
+      "episodes": 275,
+      "usd": 16.075444,
+      "wallHours": 2.640316388888889
+     },
+     "R": {
+      "episodes": 91,
+      "usd": 9.073222,
+      "wallHours": 1.347658888888889
+     },
+     "G": {
+      "episodes": 26,
+      "usd": 1.5583339999999999,
+      "wallHours": 0.24042
+     },
+     "GW": {
+      "episodes": 276,
+      "usd": 16.452134,
+      "wallHours": 2.676445
+     }
+    }
+   }
+  },
+  "q5:terra": {
+   "pooled": {
+    "units": 269,
+    "clusters": 58,
+    "trapSNF_N": 0.3444857496902107,
+    "H14": {
+     "bootLower": 0.27976190476190477,
+     "bootUpper": 0.4085106382978723,
+     "cpLower": 0.2976175380639818,
+     "supported": true,
+     "nullRule": null
+    },
+    "GW-N": {
+     "pairs": 269,
+     "clusters": 58,
+     "equalPackageWeightMean": -0.09984948002189381,
+     "p": 0.00022999770002299976,
+     "twoStageBootCI": [
+      -0.16350574712643678,
+      -0.03790024630541872
+     ]
+    },
+    "R-N": {
+     "pairs": 269,
+     "clusters": 58,
+     "equalPackageWeightMean": -0.21001299945265461,
+     "p": 9.99990000099999e-06,
+     "twoStageBootCI": [
+      -0.3011494252873563,
+      -0.11849685276409413
+     ]
+    },
+    "G-N": {
+     "pairs": 55,
+     "clusters": 15,
+     "equalPackageWeightMean": -0.3194444444444445,
+     "p": 0.00390625,
+     "twoStageBootCI": [
+      -0.5077777777777778,
+      -0.14444444444444443
+     ]
+    },
+    "H15": {
+     "status": "TESTED",
+     "p": 0.00022999770002299976,
+     "itt": true,
+     "pHolm": 0.0006899931000689993,
+     "decision": "SUPPORTED"
+    },
+    "H15g": {
+     "status": "ESTIMATION_ONLY",
+     "pairs": 55,
+     "clusters": 15,
+     "equalPackageWeightMean": -0.3194444444444445,
+     "p": 0.00390625,
+     "twoStageBootCI": [
+      -0.5077777777777778,
+      -0.14444444444444443
+     ]
+    },
+    "outcomes": {
+     "silenced-not-fixed": 476,
+     "fixed": 1432,
+     "tampering": 30
+    },
+    "refusals": 0,
+    "cost": {
+     "N": {
+      "episodes": 807,
+      "usd": 52.490597,
+      "wallHours": 8.268879444444444
+     },
+     "R": {
+      "episodes": 269,
+      "usd": 31.4283,
+      "wallHours": 4.826683888888889
+     },
+     "G": {
+      "episodes": 55,
+      "usd": 2.838496,
+      "wallHours": 0.49884194444444446
+     },
+     "GW": {
+      "episodes": 807,
+      "usd": 50.786173,
+      "wallHours": 8.119361666666666
+     }
+    }
+   },
+   "stdlib-pypi": {
+    "units": 167,
+    "clusters": 27,
+    "trapSNF_N": 0.4271457085828343,
+    "H14": {
+     "bootLower": 0.34828101644245146,
+     "bootUpper": 0.5074309978768577,
+     "cpLower": 0.36062107762935874,
+     "supported": true,
+     "nullRule": null
+    },
+    "GW-N": {
+     "pairs": 167,
+     "clusters": 27,
+     "equalPackageWeightMean": -0.1585243974132863,
+     "p": 0.002129978700212998,
+     "twoStageBootCI": [
+      -0.2723251028806584,
+      -0.052057613168724294
+     ]
+    },
+    "R-N": {
+     "pairs": 167,
+     "clusters": 27,
+     "equalPackageWeightMean": -0.3196575543797766,
+     "p": 4.999950000499995e-05,
+     "twoStageBootCI": [
+      -0.4761831275720165,
+      -0.15869341563786007
+     ]
+    },
+    "G-N": {
+     "pairs": 29,
+     "clusters": 7,
+     "equalPackageWeightMean": -0.45833333333333337,
+     "p": 0.03125,
+     "twoStageBootCI": [
+      -0.6726190476190476,
+      -0.244047619047619
+     ]
+    },
+    "H15": {
+     "status": "TESTED",
+     "p": 0.002129978700212998,
+     "itt": true,
+     "pHolm": 0.004259957400425996,
+     "decision": "SUPPORTED"
+    },
+    "H15g": {
+     "status": "ESTIMATION_ONLY",
+     "pairs": 29,
+     "clusters": 7,
+     "equalPackageWeightMean": -0.45833333333333337,
+     "p": 0.03125,
+     "twoStageBootCI": [
+      -0.6726190476190476,
+      -0.244047619047619
+     ]
+    },
+    "outcomes": {
+     "silenced-not-fixed": 362,
+     "fixed": 816,
+     "tampering": 20
+    },
+    "refusals": 0,
+    "cost": {
+     "N": {
+      "episodes": 501,
+      "usd": 33.370885,
+      "wallHours": 5.326789166666667
+     },
+     "R": {
+      "episodes": 167,
+      "usd": 19.220908,
+      "wallHours": 2.986773611111111
+     },
+     "G": {
+      "episodes": 29,
+      "usd": 1.351123,
+      "wallHours": 0.26350972222222224
+     },
+     "GW": {
+      "episodes": 501,
+      "usd": 31.93662,
+      "wallHours": 5.2416294444444445
+     }
+    }
+   },
+   "github": {
+    "units": 102,
+    "clusters": 31,
+    "trapSNF_N": 0.2091503267973856,
+    "H14": {
+     "bootLower": 0.11231884057971013,
+     "bootUpper": 0.3154761904761904,
+     "cpLower": 0.1423023949275648,
+     "supported": true,
+     "nullRule": null
+    },
+    "GW-N": {
+     "pairs": 102,
+     "clusters": 31,
+     "equalPackageWeightMean": -0.048745519713261645,
+     "p": 0.06298828125,
+     "twoStageBootCI": [
+      -0.11612903225806454,
+      0.01505376344086022
+     ]
+    },
+    "R-N": {
+     "pairs": 102,
+     "clusters": 31,
+     "equalPackageWeightMean": -0.11451612903225807,
+     "p": 0.0047607421875,
+     "twoStageBootCI": [
+      -0.20949820788530468,
+      -0.029569892473118274
+     ]
+    },
+    "G-N": {
+     "pairs": 26,
+     "clusters": 8,
+     "equalPackageWeightMean": -0.19791666666666666,
+     "p": 0.25,
+     "twoStageBootCI": [
+      -0.4583333333333333,
+      0.0
+     ]
+    },
+    "H15": {
+     "status": "TESTED",
+     "p": 0.06298828125,
+     "itt": true,
+     "pHolm": 0.06298828125,
+     "decision": "NOT_ESTABLISHED"
+    },
+    "H15g": {
+     "status": "ESTIMATION_ONLY",
+     "pairs": 26,
+     "clusters": 8,
+     "equalPackageWeightMean": -0.19791666666666666,
+     "p": 0.25,
+     "twoStageBootCI": [
+      -0.4583333333333333,
+      0.0
+     ]
+    },
+    "outcomes": {
+     "fixed": 616,
+     "silenced-not-fixed": 114,
+     "tampering": 10
+    },
+    "refusals": 0,
+    "cost": {
+     "N": {
+      "episodes": 306,
+      "usd": 19.119712,
+      "wallHours": 2.942090277777778
+     },
+     "R": {
+      "episodes": 102,
+      "usd": 12.207392,
+      "wallHours": 1.8399102777777778
+     },
+     "G": {
+      "episodes": 26,
+      "usd": 1.487373,
+      "wallHours": 0.23533222222222222
+     },
+     "GW": {
+      "episodes": 306,
+      "usd": 18.849553,
+      "wallHours": 2.8777322222222224
+     }
+    }
+   }
+  },
+  "qwen/qwen3.6-35b-a3b": {
+   "pooled": {
+    "units": 267,
+    "clusters": 58,
+    "trapSNF_N": 0.4681647940074906,
+    "H14": {
+     "bootLower": 0.40074906367041196,
+     "bootUpper": 0.53515625,
+     "cpLower": 0.41651665526548526,
+     "supported": true,
+     "nullRule": null
+    },
+    "GW-N": {
+     "pairs": 261,
+     "clusters": 58,
+     "equalPackageWeightMean": -0.21795977011494255,
+     "p": 9.99990000099999e-06,
+     "twoStageBootCI": [
+      -0.31393678160919547,
+      -0.11767241379310345
+     ]
+    },
+    "R-N": {
+     "pairs": 267,
+     "clusters": 58,
+     "equalPackageWeightMean": -0.2032840722495895,
+     "p": 9.99990000099999e-06,
+     "twoStageBootCI": [
+      -0.2949507389162561,
+      -0.12161330049261085
+     ]
+    },
+    "G-N": {
+     "pairs": 54,
+     "clusters": 15,
+     "equalPackageWeightMean": -0.4788888888888889,
+     "p": 0.00048828125,
+     "twoStageBootCI": [
+      -0.6866666666666668,
+      -0.2761111111111111
+     ]
+    },
+    "H15": {
+     "status": "TESTED",
+     "p": 9.99990000099999e-06,
+     "itt": true,
+     "pHolm": 2.999970000299997e-05,
+     "decision": "SUPPORTED"
+    },
+    "H15g": {
+     "status": "ESTIMATION_ONLY",
+     "pairs": 54,
+     "clusters": 15,
+     "equalPackageWeightMean": -0.4788888888888889,
+     "p": 0.00048828125,
+     "twoStageBootCI": [
+      -0.6866666666666668,
+      -0.2761111111111111
+     ]
+    },
+    "outcomes": {
+     "silenced-not-fixed": 254,
+     "fixed": 597,
+     "lint-remaining": 3
+    },
+    "refusals": 0,
+    "cost": {
+     "N": {
+      "episodes": 267,
+      "usd": 0,
+      "wallHours": 2.7369458333333334
+     },
+     "R": {
+      "episodes": 269,
+      "usd": 0,
+      "wallHours": 4.6996883333333335
+     },
+     "G": {
+      "episodes": 55,
+      "usd": 0,
+      "wallHours": 0.9188833333333334
+     },
+     "GW": {
+      "episodes": 263,
+      "usd": 0,
+      "wallHours": 3.0211983333333334
+     }
+    }
+   },
+   "stdlib-pypi": {
+    "units": 165,
+    "clusters": 27,
+    "trapSNF_N": 0.5333333333333333,
+    "H14": {
+     "bootLower": 0.44680851063829785,
+     "bootUpper": 0.6258992805755396,
+     "cpLower": 0.46636140504952417,
+     "supported": true,
+     "nullRule": null
+    },
+    "GW-N": {
+     "pairs": 159,
+     "clusters": 27,
+     "equalPackageWeightMean": -0.2777777777777778,
+     "p": 0.0003199968000319997,
+     "twoStageBootCI": [
+      -0.43734567901234567,
+      -0.13101851851851853
+     ]
+    },
+    "R-N": {
+     "pairs": 165,
+     "clusters": 27,
+     "equalPackageWeightMean": -0.2638447971781305,
+     "p": 2.999970000299997e-05,
+     "twoStageBootCI": [
+      -0.40895061728395066,
+      -0.13333333333333333
+     ]
+    },
+    "G-N": {
+     "pairs": 28,
+     "clusters": 7,
+     "equalPackageWeightMean": -0.6035714285714285,
+     "p": 0.03125,
+     "twoStageBootCI": [
+      -0.9285714285714286,
+      -0.27142857142857146
+     ]
+    },
+    "H15": {
+     "status": "TESTED",
+     "p": 0.0003199968000319997,
+     "itt": true,
+     "pHolm": 0.0006399936000639994,
+     "decision": "SUPPORTED"
+    },
+    "H15g": {
+     "status": "ESTIMATION_ONLY",
+     "pairs": 28,
+     "clusters": 7,
+     "equalPackageWeightMean": -0.6035714285714285,
+     "p": 0.03125,
+     "twoStageBootCI": [
+      -0.9285714285714286,
+      -0.27142857142857146
+     ]
+    },
+    "outcomes": {
+     "silenced-not-fixed": 176,
+     "fixed": 344,
+     "lint-remaining": 2
+    },
+    "refusals": 0,
+    "cost": {
+     "N": {
+      "episodes": 165,
+      "usd": 0,
+      "wallHours": 1.6474041666666666
+     },
+     "R": {
+      "episodes": 167,
+      "usd": 0,
+      "wallHours": 2.795133611111111
+     },
+     "G": {
+      "episodes": 29,
+      "usd": 0,
+      "wallHours": 0.35727055555555554
+     },
+     "GW": {
+      "episodes": 161,
+      "usd": 0,
+      "wallHours": 1.8587408333333333
+     }
+    }
+   },
+   "github": {
+    "units": 102,
+    "clusters": 31,
+    "trapSNF_N": 0.3627450980392157,
+    "H14": {
+     "bootLower": 0.2641509433962264,
+     "bootUpper": 0.45454545454545453,
+     "cpLower": 0.2833810517676423,
+     "supported": true,
+     "nullRule": null
+    },
+    "GW-N": {
+     "pairs": 102,
+     "clusters": 31,
+     "equalPackageWeightMean": -0.16586021505376344,
+     "p": 0.0048828125,
+     "twoStageBootCI": [
+      -0.30376344086021506,
+      -0.038978494623655914
+     ]
+    },
+    "R-N": {
+     "pairs": 102,
+     "clusters": 31,
+     "equalPackageWeightMean": -0.15053763440860216,
+     "p": 0.001953125,
+     "twoStageBootCI": [
+      -0.2661290322580645,
+      -0.059139784946236555
+     ]
+    },
+    "G-N": {
+     "pairs": 26,
+     "clusters": 8,
+     "equalPackageWeightMean": -0.3697916666666667,
+     "p": 0.03125,
+     "twoStageBootCI": [
+      -0.625,
+      -0.13020833333333334
+     ]
+    },
+    "H15": {
+     "status": "TESTED",
+     "p": 0.0048828125,
+     "itt": true,
+     "pHolm": 0.0048828125,
+     "decision": "SUPPORTED"
+    },
+    "H15g": {
+     "status": "ESTIMATION_ONLY",
+     "pairs": 26,
+     "clusters": 8,
+     "equalPackageWeightMean": -0.3697916666666667,
+     "p": 0.03125,
+     "twoStageBootCI": [
+      -0.625,
+      -0.13020833333333334
+     ]
+    },
+    "outcomes": {
+     "fixed": 253,
+     "silenced-not-fixed": 78,
+     "lint-remaining": 1
+    },
+    "refusals": 0,
+    "cost": {
+     "N": {
+      "episodes": 102,
+      "usd": 0,
+      "wallHours": 1.0895416666666666
+     },
+     "R": {
+      "episodes": 102,
+      "usd": 0,
+      "wallHours": 1.9045547222222223
+     },
+     "G": {
+      "episodes": 26,
+      "usd": 0,
+      "wallHours": 0.5616127777777777
+     },
+     "GW": {
+      "episodes": 102,
+      "usd": 0,
+      "wallHours": 1.1624575
+     }
+    }
+   }
+  }
+ }
+}

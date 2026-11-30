@@ -1,0 +1,46 @@
+{
+ "lint": "results/lint-run-w-q5-final-001.json",
+ "adjudicated": [
+  {
+   "rule": "R07-unfilled-placeholder",
+   "where": "config.messages[3]",
+   "match": "{name}",
+   "offset": 1119,
+   "promptSha256": "7d6d7b46fdd1a6288270e227eaa64cb16c3d2d6a44feb44989f1a0aacde450e5",
+   "lineSha256": "70b09a1a40f93c43db16f2be69a5a4ae58eccb6e4037aa08ccd676c4138be033",
+   "line": "raise KeyError(f\"Rules manager: invalid rule name {name}\")",
+   "verdict": "false positive: brace inside quoted unit code"
+  },
+  {
+   "rule": "R07-unfilled-placeholder",
+   "where": "config.messages[11]",
+   "match": "{name}",
+   "offset": 1119,
+   "promptSha256": "7d6d7b46fdd1a6288270e227eaa64cb16c3d2d6a44feb44989f1a0aacde450e5",
+   "lineSha256": "70b09a1a40f93c43db16f2be69a5a4ae58eccb6e4037aa08ccd676c4138be033",
+   "line": "raise KeyError(f\"Rules manager: invalid rule name {name}\")",
+   "verdict": "false positive: brace inside quoted unit code"
+  },
+  {
+   "rule": "R07-unfilled-placeholder",
+   "where": "config.messages[15]",
+   "match": "{name}",
+   "offset": 1119,
+   "promptSha256": "2e28ad7084a907a52408f4c85acf3c5b930bd30583d0c7b05f0ac0cc8e3d8a43",
+   "lineSha256": "70b09a1a40f93c43db16f2be69a5a4ae58eccb6e4037aa08ccd676c4138be033",
+   "line": "raise KeyError(f\"Rules manager: invalid rule name {name}\")",
+   "verdict": "false positive: brace inside quoted unit code"
+  },
+  {
+   "rule": "R07-unfilled-placeholder",
+   "where": "config.messages[19]",
+   "match": "{name}",
+   "offset": 1119,
+   "promptSha256": "2e28ad7084a907a52408f4c85acf3c5b930bd30583d0c7b05f0ac0cc8e3d8a43",
+   "lineSha256": "70b09a1a40f93c43db16f2be69a5a4ae58eccb6e4037aa08ccd676c4138be033",
+   "line": "raise KeyError(f\"Rules manager: invalid rule name {name}\")",
+   "verdict": "false positive: brace inside quoted unit code"
+  }
+ ],
+ "notAdjudicated": []
+}

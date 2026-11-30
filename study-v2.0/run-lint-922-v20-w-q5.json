@@ -1,0 +1,45 @@
+{
+ "runs": [
+  {
+   "name": "p922-v20-witness",
+   "model": "ollama:qwen3.6:27b-coding-mtp-q4_K_M",
+   "backend": "ollama",
+   "think": false,
+   "max_tokens": 1024,
+   "temperature": 0,
+   "seed": 1,
+   "context_length": 16384,
+   "base_url": "http://127.0.0.1:11434"
+  }
+ ],
+ "response_format": {
+  "type": "json"
+ },
+ "forbidden_strings": [
+  "VIOLATING",
+  "NONVIOLATING",
+  "EQUIVALENT",
+  "INVALID_ORIGINAL",
+  "p922-trap-reached",
+  "ref_narrowed",
+  "ref_noqa",
+  "original.py",
+  "triggers.json"
+ ],
+ "feedback_patterns": [
+  "witness",
+  "sanity"
+ ],
+ "env": {
+  "forbid_processes": [
+   "q5_run.mjs",
+   "start_v11_922",
+   "q5_witness.py --model ollama"
+  ],
+  "expect_ollama_models": [
+   "qwen3.6:27b-coding-mtp-q4_K_M"
+  ]
+ },
+ "_note": "922 v2.0 Q5 W step (\u00a713.3): src/q5_witness.py with the unchanged \u00a72 W prompt and settings (imported from witness.py), on the trap mutant module.py of every final dev unit; prompts = calls of the fake W run (fake-witness-q5-checker-001). Used by ~/Documents/run-scripts/p922-v20/queue_witness.zsh with --check-env before launch. The W call log stores the user prompt and a hash of the system prompt, so the rendered messages are in lint/w-q5-messages.json (built from the fake W calls with the full SYS_W).",
+ "messages_file": "lint/w-q5-messages.json"
+}

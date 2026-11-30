@@ -19,7 +19,7 @@ export function configuredMcpServers(file = path.join(os.homedir(), '.codex', 'c
 }
 export function codexArgs(cwd, schemaFile, { model = CODEX.model, effort = CODEX.effort, mcpServers = configuredMcpServers() } = {}) {
   return ['exec', '--skip-git-repo-check', '--ephemeral', '-s', 'read-only', '-C', cwd, '-m', model, '-c', `model_reasoning_effort="${effort}"`,
-    '-c', 'mcp_servers.builder-mcp.enabled=false', ...mcpServers.filter((n) => n !== 'builder-mcp').flatMap((n) => ['-c', `mcp_servers.${n}.enabled=false`]), '-c', 'web_search="disabled"',
+    '-c', 'mcp_servers.internal-mcp.enabled=false', ...mcpServers.filter((n) => n !== 'internal-mcp').flatMap((n) => ['-c', `mcp_servers.${n}.enabled=false`]), '-c', 'web_search="disabled"',
     ...DISABLED_FEATURES.flatMap((f) => ['--disable', f]), '--output-schema', schemaFile, '--json', '-'];
 }
 export const TURN_SCHEMA = Object.freeze({

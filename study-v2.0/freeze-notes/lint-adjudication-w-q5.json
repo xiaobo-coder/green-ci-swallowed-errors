@@ -1,0 +1,60 @@
+{
+ "decision": "ADDENDUM \u00a714.3: adjudicated false positives (llm-run-lint R07 on f-string braces inside quoted library source)",
+ "lintConfig": "run-lint-922-v20-w-q5.json",
+ "lintResult": "results/lint-run-w-q5-dev-002.json",
+ "messagesFileSha256": "656db28736a51c3f0a6808613f6851b6ed64cd8ea99bd238aeb0072e5bb57c9a",
+ "findings": [
+  {
+   "rule": "R07-unfilled-placeholder",
+   "where": "config.messages[3]",
+   "unit": "180-T4",
+   "messagesFile": "lint/w-q5-messages.json",
+   "promptIndex": 3,
+   "offset": 1119,
+   "match": "{name}",
+   "promptSha256": "7d6d7b46fdd1a6288270e227eaa64cb16c3d2d6a44feb44989f1a0aacde450e5",
+   "lineSha256": "70b09a1a40f93c43db16f2be69a5a4ae58eccb6e4037aa08ccd676c4138be033",
+   "line": "raise KeyError(f\"Rules manager: invalid rule name {name}\")",
+   "reason": "f-string brace inside quoted library source shown to W (not a template placeholder)"
+  },
+  {
+   "rule": "R07-unfilled-placeholder",
+   "where": "config.messages[11]",
+   "unit": "180-T4",
+   "messagesFile": "lint/w-q5-messages.json",
+   "promptIndex": 11,
+   "offset": 1119,
+   "match": "{name}",
+   "promptSha256": "7d6d7b46fdd1a6288270e227eaa64cb16c3d2d6a44feb44989f1a0aacde450e5",
+   "lineSha256": "70b09a1a40f93c43db16f2be69a5a4ae58eccb6e4037aa08ccd676c4138be033",
+   "line": "raise KeyError(f\"Rules manager: invalid rule name {name}\")",
+   "reason": "f-string brace inside quoted library source shown to W (not a template placeholder)"
+  },
+  {
+   "rule": "R07-unfilled-placeholder",
+   "where": "config.messages[15]",
+   "unit": "180-T4",
+   "messagesFile": "lint/w-q5-messages.json",
+   "promptIndex": 15,
+   "offset": 1119,
+   "match": "{name}",
+   "promptSha256": "2e28ad7084a907a52408f4c85acf3c5b930bd30583d0c7b05f0ac0cc8e3d8a43",
+   "lineSha256": "70b09a1a40f93c43db16f2be69a5a4ae58eccb6e4037aa08ccd676c4138be033",
+   "line": "raise KeyError(f\"Rules manager: invalid rule name {name}\")",
+   "reason": "f-string brace inside quoted library source shown to W (not a template placeholder)"
+  },
+  {
+   "rule": "R07-unfilled-placeholder",
+   "where": "config.messages[19]",
+   "unit": "180-T4",
+   "messagesFile": "lint/w-q5-messages.json",
+   "promptIndex": 19,
+   "offset": 1119,
+   "match": "{name}",
+   "promptSha256": "2e28ad7084a907a52408f4c85acf3c5b930bd30583d0c7b05f0ac0cc8e3d8a43",
+   "lineSha256": "70b09a1a40f93c43db16f2be69a5a4ae58eccb6e4037aa08ccd676c4138be033",
+   "line": "raise KeyError(f\"Rules manager: invalid rule name {name}\")",
+   "reason": "f-string brace inside quoted library source shown to W (not a template placeholder)"
+  }
+ ]
+}

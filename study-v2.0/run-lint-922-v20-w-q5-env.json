@@ -1,0 +1,29 @@
+{
+ "runs": [
+  {
+   "name": "p922-v20-witness",
+   "model": "ollama:qwen3.6:27b-coding-mtp-q4_K_M",
+   "backend": "ollama",
+   "think": false,
+   "max_tokens": 1024,
+   "temperature": 0,
+   "seed": 1,
+   "context_length": 16384,
+   "base_url": "http://127.0.0.1:11434"
+  }
+ ],
+ "response_format": {
+  "type": "json"
+ },
+ "env": {
+  "forbid_processes": [
+   "q5_run.mjs",
+   "start_v11_922",
+   "q5_witness.py --model ollama"
+  ],
+  "expect_ollama_models": [
+   "qwen3.6:27b-coding-mtp-q4_K_M"
+  ]
+ },
+ "_note": "Env/settings-only config for the queue launch check (--check-env) of the W step; the prompt lint is run-lint-922-v20-w-q5.json (static, before launch; its R07 findings on f-strings inside library source are adjudicated in RUN_LOG)."
+}

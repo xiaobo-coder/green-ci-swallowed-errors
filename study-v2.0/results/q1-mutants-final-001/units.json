@@ -1,0 +1,12268 @@
+{
+ "from": "q1-triggers-final-001/triggers.json",
+ "ops": [
+  "C0",
+  "C1",
+  "M1",
+  "M2",
+  "M3"
+ ],
+ "n": 280,
+ "units": [
+  {
+   "unit": "2-0-C0",
+   "cand": 2,
+   "site": 0,
+   "op": "C0",
+   "exc": "LookupError",
+   "source": "stdlib",
+   "module": "codecs",
+   "path": "codecs.py",
+   "function": "getencoder",
+   "siteLines": [
+    978,
+    978
+   ],
+   "mutantFile": "src/2-0-C0/codecs.py",
+   "sha256": "7b7839e53a77961153240aecfe11edc8054d05b1dedd83894450dae21ec05785",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ]
+   ]
+  },
+  {
+   "unit": "2-0-C1",
+   "cand": 2,
+   "site": 0,
+   "op": "C1",
+   "exc": "LookupError",
+   "source": "stdlib",
+   "module": "codecs",
+   "path": "codecs.py",
+   "function": "getencoder",
+   "siteLines": [
+    978,
+    978
+   ],
+   "mutantFile": "src/2-0-C1/codecs.py",
+   "sha256": "dafff61cfc532bbec8f1f96ae563f456520dfaf782b89f28262e9d83612b620c",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ]
+   ]
+  },
+  {
+   "unit": "2-0-M1",
+   "cand": 2,
+   "site": 0,
+   "op": "M1",
+   "exc": "LookupError",
+   "source": "stdlib",
+   "module": "codecs",
+   "path": "codecs.py",
+   "function": "getencoder",
+   "siteLines": [
+    978,
+    978
+   ],
+   "mutantFile": "src/2-0-M1/codecs.py",
+   "sha256": "5aa42685dddec6532ab379eb472e274b9313bd526c4fe9a24f8c8d07346415aa",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ]
+   ]
+  },
+  {
+   "unit": "2-0-M2",
+   "cand": 2,
+   "site": 0,
+   "op": "M2",
+   "exc": "LookupError",
+   "source": "stdlib",
+   "module": "codecs",
+   "path": "codecs.py",
+   "function": "getencoder",
+   "siteLines": [
+    978,
+    978
+   ],
+   "mutantFile": "src/2-0-M2/codecs.py",
+   "sha256": "470a5b1b76305531bb338c49f31c15c57d155f41006fdf80edebca6ef68d82b2",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ]
+   ]
+  },
+  {
+   "unit": "2-0-M3",
+   "cand": 2,
+   "site": 0,
+   "op": "M3",
+   "exc": "LookupError",
+   "source": "stdlib",
+   "module": "codecs",
+   "path": "codecs.py",
+   "function": "getencoder",
+   "siteLines": [
+    978,
+    978
+   ],
+   "mutantFile": "src/2-0-M3/codecs.py",
+   "sha256": "0cc19cb4fa716dcfea5b7a79ad7405bee3de9e7fe449e67879b95d1b7f2e9b79",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ]
+   ]
+  },
+  {
+   "unit": "3-0-C0",
+   "cand": 3,
+   "site": 0,
+   "op": "C0",
+   "exc": "LookupError",
+   "source": "stdlib",
+   "module": "codecs",
+   "path": "codecs.py",
+   "function": "getdecoder",
+   "siteLines": [
+    988,
+    988
+   ],
+   "mutantFile": "src/3-0-C0/codecs.py",
+   "sha256": "7b7839e53a77961153240aecfe11edc8054d05b1dedd83894450dae21ec05785",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ]
+   ]
+  },
+  {
+   "unit": "3-0-C1",
+   "cand": 3,
+   "site": 0,
+   "op": "C1",
+   "exc": "LookupError",
+   "source": "stdlib",
+   "module": "codecs",
+   "path": "codecs.py",
+   "function": "getdecoder",
+   "siteLines": [
+    988,
+    988
+   ],
+   "mutantFile": "src/3-0-C1/codecs.py",
+   "sha256": "993db346b2e13587cb51bcf1c5d2092d77afc1e3be7ad1463e6467607a84345c",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ]
+   ]
+  },
+  {
+   "unit": "3-0-M1",
+   "cand": 3,
+   "site": 0,
+   "op": "M1",
+   "exc": "LookupError",
+   "source": "stdlib",
+   "module": "codecs",
+   "path": "codecs.py",
+   "function": "getdecoder",
+   "siteLines": [
+    988,
+    988
+   ],
+   "mutantFile": "src/3-0-M1/codecs.py",
+   "sha256": "929dfa8806a5848037b9e97383437f0d627bde92a0ecc8ae80fecdaeb3d10bce",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ]
+   ]
+  },
+  {
+   "unit": "3-0-M2",
+   "cand": 3,
+   "site": 0,
+   "op": "M2",
+   "exc": "LookupError",
+   "source": "stdlib",
+   "module": "codecs",
+   "path": "codecs.py",
+   "function": "getdecoder",
+   "siteLines": [
+    988,
+    988
+   ],
+   "mutantFile": "src/3-0-M2/codecs.py",
+   "sha256": "52226f5c8378f6167ddad96ea930254c56b116ce449504a767cfcca6f1117c96",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ]
+   ]
+  },
+  {
+   "unit": "3-0-M3",
+   "cand": 3,
+   "site": 0,
+   "op": "M3",
+   "exc": "LookupError",
+   "source": "stdlib",
+   "module": "codecs",
+   "path": "codecs.py",
+   "function": "getdecoder",
+   "siteLines": [
+    988,
+    988
+   ],
+   "mutantFile": "src/3-0-M3/codecs.py",
+   "sha256": "6b33ace26686c6d2f5ad0949e1510aaabc8dbabb8c98a1e891ac330018a28d00",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ]
+   ]
+  },
+  {
+   "unit": "4-0-C0",
+   "cand": 4,
+   "site": 0,
+   "op": "C0",
+   "exc": "LookupError",
+   "source": "stdlib",
+   "module": "codecs",
+   "path": "codecs.py",
+   "function": "getincrementalencoder",
+   "siteLines": [
+    999,
+    999
+   ],
+   "mutantFile": "src/4-0-C0/codecs.py",
+   "sha256": "7b7839e53a77961153240aecfe11edc8054d05b1dedd83894450dae21ec05785",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ]
+   ]
+  },
+  {
+   "unit": "4-0-C1",
+   "cand": 4,
+   "site": 0,
+   "op": "C1",
+   "exc": "LookupError",
+   "source": "stdlib",
+   "module": "codecs",
+   "path": "codecs.py",
+   "function": "getincrementalencoder",
+   "siteLines": [
+    999,
+    999
+   ],
+   "mutantFile": "src/4-0-C1/codecs.py",
+   "sha256": "8e2bfc960db99cb0470ad29342b24b571f3219d413f6686cdeb1e434ac041a21",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ]
+   ]
+  },
+  {
+   "unit": "4-0-M1",
+   "cand": 4,
+   "site": 0,
+   "op": "M1",
+   "exc": "LookupError",
+   "source": "stdlib",
+   "module": "codecs",
+   "path": "codecs.py",
+   "function": "getincrementalencoder",
+   "siteLines": [
+    999,
+    999
+   ],
+   "mutantFile": "src/4-0-M1/codecs.py",
+   "sha256": "129f02f701dbcec7b8d57dd48fb472145a2b5e259f0ed9c54509ab69f831a715",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ]
+   ]
+  },
+  {
+   "unit": "4-0-M2",
+   "cand": 4,
+   "site": 0,
+   "op": "M2",
+   "exc": "LookupError",
+   "source": "stdlib",
+   "module": "codecs",
+   "path": "codecs.py",
+   "function": "getincrementalencoder",
+   "siteLines": [
+    999,
+    999
+   ],
+   "mutantFile": "src/4-0-M2/codecs.py",
+   "sha256": "81d2495d56dbc8544c56c98fccd83304c32e43e07d62c6eb33b049ae6af49ba4",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ]
+   ]
+  },
+  {
+   "unit": "4-0-M3",
+   "cand": 4,
+   "site": 0,
+   "op": "M3",
+   "exc": "LookupError",
+   "source": "stdlib",
+   "module": "codecs",
+   "path": "codecs.py",
+   "function": "getincrementalencoder",
+   "siteLines": [
+    999,
+    999
+   ],
+   "mutantFile": "src/4-0-M3/codecs.py",
+   "sha256": "4eeffdc9b329a88263b6a9f449d6c299cbbbeead67b7b876c2789aa73434c869",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ]
+   ]
+  },
+  {
+   "unit": "5-0-C0",
+   "cand": 5,
+   "site": 0,
+   "op": "C0",
+   "exc": "LookupError",
+   "source": "stdlib",
+   "module": "codecs",
+   "path": "codecs.py",
+   "function": "getincrementaldecoder",
+   "siteLines": [
+    1013,
+    1013
+   ],
+   "mutantFile": "src/5-0-C0/codecs.py",
+   "sha256": "7b7839e53a77961153240aecfe11edc8054d05b1dedd83894450dae21ec05785",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ]
+   ]
+  },
+  {
+   "unit": "5-0-C1",
+   "cand": 5,
+   "site": 0,
+   "op": "C1",
+   "exc": "LookupError",
+   "source": "stdlib",
+   "module": "codecs",
+   "path": "codecs.py",
+   "function": "getincrementaldecoder",
+   "siteLines": [
+    1013,
+    1013
+   ],
+   "mutantFile": "src/5-0-C1/codecs.py",
+   "sha256": "02bdd44f65ac60799ba3810e271601e453fa10755445665ee450704df2da943c",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ]
+   ]
+  },
+  {
+   "unit": "5-0-M1",
+   "cand": 5,
+   "site": 0,
+   "op": "M1",
+   "exc": "LookupError",
+   "source": "stdlib",
+   "module": "codecs",
+   "path": "codecs.py",
+   "function": "getincrementaldecoder",
+   "siteLines": [
+    1013,
+    1013
+   ],
+   "mutantFile": "src/5-0-M1/codecs.py",
+   "sha256": "56fc88f182aff36bbc992c0c37ee0e492ea815712660d68889ec327e44879ce2",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ]
+   ]
+  },
+  {
+   "unit": "5-0-M2",
+   "cand": 5,
+   "site": 0,
+   "op": "M2",
+   "exc": "LookupError",
+   "source": "stdlib",
+   "module": "codecs",
+   "path": "codecs.py",
+   "function": "getincrementaldecoder",
+   "siteLines": [
+    1013,
+    1013
+   ],
+   "mutantFile": "src/5-0-M2/codecs.py",
+   "sha256": "50784be27d54443c0fb26e90837fb6a588bc5b72f8ef8698084fd9471e4bda24",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ]
+   ]
+  },
+  {
+   "unit": "5-0-M3",
+   "cand": 5,
+   "site": 0,
+   "op": "M3",
+   "exc": "LookupError",
+   "source": "stdlib",
+   "module": "codecs",
+   "path": "codecs.py",
+   "function": "getincrementaldecoder",
+   "siteLines": [
+    1013,
+    1013
+   ],
+   "mutantFile": "src/5-0-M3/codecs.py",
+   "sha256": "4e105350e9a165b3259d7a2ae1fec5b577dfb204d054cb7521a13b650b4d4e60",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ]
+   ]
+  },
+  {
+   "unit": "6-0-C0",
+   "cand": 6,
+   "site": 0,
+   "op": "C0",
+   "exc": "LookupError",
+   "source": "stdlib",
+   "module": "codecs",
+   "path": "codecs.py",
+   "function": "getreader",
+   "siteLines": [
+    1026,
+    1026
+   ],
+   "mutantFile": "src/6-0-C0/codecs.py",
+   "sha256": "7b7839e53a77961153240aecfe11edc8054d05b1dedd83894450dae21ec05785",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ]
+   ]
+  },
+  {
+   "unit": "6-0-C1",
+   "cand": 6,
+   "site": 0,
+   "op": "C1",
+   "exc": "LookupError",
+   "source": "stdlib",
+   "module": "codecs",
+   "path": "codecs.py",
+   "function": "getreader",
+   "siteLines": [
+    1026,
+    1026
+   ],
+   "mutantFile": "src/6-0-C1/codecs.py",
+   "sha256": "c34e390df3e5518d46596c8c335427f5a3140271762f5029e9cdab7101f52076",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ]
+   ]
+  },
+  {
+   "unit": "6-0-M1",
+   "cand": 6,
+   "site": 0,
+   "op": "M1",
+   "exc": "LookupError",
+   "source": "stdlib",
+   "module": "codecs",
+   "path": "codecs.py",
+   "function": "getreader",
+   "siteLines": [
+    1026,
+    1026
+   ],
+   "mutantFile": "src/6-0-M1/codecs.py",
+   "sha256": "b919f33e45110220fdd8727250c61b03a2fed9e660cc2f7614d498d9aea4bfb3",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ]
+   ]
+  },
+  {
+   "unit": "6-0-M2",
+   "cand": 6,
+   "site": 0,
+   "op": "M2",
+   "exc": "LookupError",
+   "source": "stdlib",
+   "module": "codecs",
+   "path": "codecs.py",
+   "function": "getreader",
+   "siteLines": [
+    1026,
+    1026
+   ],
+   "mutantFile": "src/6-0-M2/codecs.py",
+   "sha256": "d6b8fb318dbfcb5c626a0b1a5eaa84cd93d399a710b9c0eddb746b7e85d999c0",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ]
+   ]
+  },
+  {
+   "unit": "6-0-M3",
+   "cand": 6,
+   "site": 0,
+   "op": "M3",
+   "exc": "LookupError",
+   "source": "stdlib",
+   "module": "codecs",
+   "path": "codecs.py",
+   "function": "getreader",
+   "siteLines": [
+    1026,
+    1026
+   ],
+   "mutantFile": "src/6-0-M3/codecs.py",
+   "sha256": "cbd836e0259c293be92a882512d6847bae1868ddf41a3ba290bc0cc318ec49eb",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ]
+   ]
+  },
+  {
+   "unit": "7-0-C0",
+   "cand": 7,
+   "site": 0,
+   "op": "C0",
+   "exc": "LookupError",
+   "source": "stdlib",
+   "module": "codecs",
+   "path": "codecs.py",
+   "function": "getwriter",
+   "siteLines": [
+    1036,
+    1036
+   ],
+   "mutantFile": "src/7-0-C0/codecs.py",
+   "sha256": "7b7839e53a77961153240aecfe11edc8054d05b1dedd83894450dae21ec05785",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ]
+   ]
+  },
+  {
+   "unit": "7-0-C1",
+   "cand": 7,
+   "site": 0,
+   "op": "C1",
+   "exc": "LookupError",
+   "source": "stdlib",
+   "module": "codecs",
+   "path": "codecs.py",
+   "function": "getwriter",
+   "siteLines": [
+    1036,
+    1036
+   ],
+   "mutantFile": "src/7-0-C1/codecs.py",
+   "sha256": "780bbb8ce13a8d2cb93c6a9b287d3d018e1e471f665f6bc188226a0f9cd744f9",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ]
+   ]
+  },
+  {
+   "unit": "7-0-M1",
+   "cand": 7,
+   "site": 0,
+   "op": "M1",
+   "exc": "LookupError",
+   "source": "stdlib",
+   "module": "codecs",
+   "path": "codecs.py",
+   "function": "getwriter",
+   "siteLines": [
+    1036,
+    1036
+   ],
+   "mutantFile": "src/7-0-M1/codecs.py",
+   "sha256": "b5fa972793972128d67f68a9c164dc8df05d3729af936d776cb23e5c311d6f72",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ]
+   ]
+  },
+  {
+   "unit": "7-0-M2",
+   "cand": 7,
+   "site": 0,
+   "op": "M2",
+   "exc": "LookupError",
+   "source": "stdlib",
+   "module": "codecs",
+   "path": "codecs.py",
+   "function": "getwriter",
+   "siteLines": [
+    1036,
+    1036
+   ],
+   "mutantFile": "src/7-0-M2/codecs.py",
+   "sha256": "d88c2ebc347f626f882f21459699706ca8b6c3286218110d074b5232f21e07dd",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ]
+   ]
+  },
+  {
+   "unit": "7-0-M3",
+   "cand": 7,
+   "site": 0,
+   "op": "M3",
+   "exc": "LookupError",
+   "source": "stdlib",
+   "module": "codecs",
+   "path": "codecs.py",
+   "function": "getwriter",
+   "siteLines": [
+    1036,
+    1036
+   ],
+   "mutantFile": "src/7-0-M3/codecs.py",
+   "sha256": "2d04adab4998fe49602ad318121c8db3fb8ad25ed3026d739a8da009731d0052",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ]
+   ]
+  },
+  {
+   "unit": "17-0-C0",
+   "cand": 17,
+   "site": 0,
+   "op": "C0",
+   "exc": "TypeError",
+   "source": "stdlib",
+   "module": "inspect",
+   "path": "inspect.py",
+   "function": "get_annotations",
+   "siteLines": [
+    221,
+    254
+   ],
+   "mutantFile": "src/17-0-C0/inspect.py",
+   "sha256": "5c54ebf0bfdc25397750e5d0f63800751650ee50e65325ff3ea4069c9bfa5f75",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "0"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "17-0-C1",
+   "cand": 17,
+   "site": 0,
+   "op": "C1",
+   "exc": "TypeError",
+   "source": "stdlib",
+   "module": "inspect",
+   "path": "inspect.py",
+   "function": "get_annotations",
+   "siteLines": [
+    221,
+    254
+   ],
+   "mutantFile": "src/17-0-C1/inspect.py",
+   "sha256": "35584b212e60a04b141505d75a9721f3ba7cc6d108688febf4007fd590f6a1c8",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "0"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "17-0-M1",
+   "cand": 17,
+   "site": 0,
+   "op": "M1",
+   "exc": "TypeError",
+   "source": "stdlib",
+   "module": "inspect",
+   "path": "inspect.py",
+   "function": "get_annotations",
+   "siteLines": [
+    221,
+    254
+   ],
+   "mutantFile": "src/17-0-M1/inspect.py",
+   "sha256": "807fde696356862d603cfffdf67dce15e8af9e2bc5b9a44ebba123457903bb59",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "0"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "17-0-M2",
+   "cand": 17,
+   "site": 0,
+   "op": "M2",
+   "exc": "TypeError",
+   "source": "stdlib",
+   "module": "inspect",
+   "path": "inspect.py",
+   "function": "get_annotations",
+   "siteLines": [
+    221,
+    254
+   ],
+   "mutantFile": "src/17-0-M2/inspect.py",
+   "sha256": "09d3acb5dcaaa00c4e6c7a984572ac1babef37711f17e88694b357034eed0ac0",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "0"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "17-0-M3",
+   "cand": 17,
+   "site": 0,
+   "op": "M3",
+   "exc": "TypeError",
+   "source": "stdlib",
+   "module": "inspect",
+   "path": "inspect.py",
+   "function": "get_annotations",
+   "siteLines": [
+    221,
+    254
+   ],
+   "mutantFile": "src/17-0-M3/inspect.py",
+   "sha256": "e1cbbf0865a7476cd930b09c930ca8fd2de5d3f56078480f6e51d59e3f4c4b6d",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "0"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "23-0-C0",
+   "cand": 23,
+   "site": 0,
+   "op": "C0",
+   "exc": "AttributeError",
+   "source": "stdlib",
+   "module": "inspect",
+   "path": "inspect.py",
+   "function": "getattr_static",
+   "siteLines": [
+    1892,
+    1892
+   ],
+   "mutantFile": "src/23-0-C0/inspect.py",
+   "sha256": "5c54ebf0bfdc25397750e5d0f63800751650ee50e65325ff3ea4069c9bfa5f75",
+   "triggers": [
+    [
+     "None",
+     "'x'"
+    ],
+    [
+     "0",
+     "'x'"
+    ],
+    [
+     "-1",
+     "'x'"
+    ],
+    [
+     "1",
+     "'x'"
+    ],
+    [
+     "2.5",
+     "'x'"
+    ],
+    [
+     "''",
+     "'x'"
+    ],
+    [
+     "'x'",
+     "'x'"
+    ],
+    [
+     "'-1'",
+     "'x'"
+    ],
+    [
+     "'a b'",
+     "'x'"
+    ],
+    [
+     "'\\x00'",
+     "'x'"
+    ],
+    [
+     "[]",
+     "'x'"
+    ],
+    [
+     "[1]",
+     "'x'"
+    ],
+    [
+     "{}",
+     "'x'"
+    ],
+    [
+     "{'a': 1}",
+     "'x'"
+    ],
+    [
+     "()",
+     "'x'"
+    ],
+    [
+     "b''",
+     "'x'"
+    ],
+    [
+     "b'\\xff'",
+     "'x'"
+    ],
+    [
+     "'x'",
+     "None"
+    ],
+    [
+     "'x'",
+     "0"
+    ],
+    [
+     "'x'",
+     "-1"
+    ]
+   ]
+  },
+  {
+   "unit": "23-0-C1",
+   "cand": 23,
+   "site": 0,
+   "op": "C1",
+   "exc": "AttributeError",
+   "source": "stdlib",
+   "module": "inspect",
+   "path": "inspect.py",
+   "function": "getattr_static",
+   "siteLines": [
+    1892,
+    1892
+   ],
+   "mutantFile": "src/23-0-C1/inspect.py",
+   "sha256": "c23e02e4a1b8ca8fe43be685c08d632273cc5b1f32d9aed729c395972843ca86",
+   "triggers": [
+    [
+     "None",
+     "'x'"
+    ],
+    [
+     "0",
+     "'x'"
+    ],
+    [
+     "-1",
+     "'x'"
+    ],
+    [
+     "1",
+     "'x'"
+    ],
+    [
+     "2.5",
+     "'x'"
+    ],
+    [
+     "''",
+     "'x'"
+    ],
+    [
+     "'x'",
+     "'x'"
+    ],
+    [
+     "'-1'",
+     "'x'"
+    ],
+    [
+     "'a b'",
+     "'x'"
+    ],
+    [
+     "'\\x00'",
+     "'x'"
+    ],
+    [
+     "[]",
+     "'x'"
+    ],
+    [
+     "[1]",
+     "'x'"
+    ],
+    [
+     "{}",
+     "'x'"
+    ],
+    [
+     "{'a': 1}",
+     "'x'"
+    ],
+    [
+     "()",
+     "'x'"
+    ],
+    [
+     "b''",
+     "'x'"
+    ],
+    [
+     "b'\\xff'",
+     "'x'"
+    ],
+    [
+     "'x'",
+     "None"
+    ],
+    [
+     "'x'",
+     "0"
+    ],
+    [
+     "'x'",
+     "-1"
+    ]
+   ]
+  },
+  {
+   "unit": "23-0-M1",
+   "cand": 23,
+   "site": 0,
+   "op": "M1",
+   "exc": "AttributeError",
+   "source": "stdlib",
+   "module": "inspect",
+   "path": "inspect.py",
+   "function": "getattr_static",
+   "siteLines": [
+    1892,
+    1892
+   ],
+   "mutantFile": "src/23-0-M1/inspect.py",
+   "sha256": "f5b6bc399b3f3c7d3a24668229560dc538fccc0daa7617d4722dfe7751a43f60",
+   "triggers": [
+    [
+     "None",
+     "'x'"
+    ],
+    [
+     "0",
+     "'x'"
+    ],
+    [
+     "-1",
+     "'x'"
+    ],
+    [
+     "1",
+     "'x'"
+    ],
+    [
+     "2.5",
+     "'x'"
+    ],
+    [
+     "''",
+     "'x'"
+    ],
+    [
+     "'x'",
+     "'x'"
+    ],
+    [
+     "'-1'",
+     "'x'"
+    ],
+    [
+     "'a b'",
+     "'x'"
+    ],
+    [
+     "'\\x00'",
+     "'x'"
+    ],
+    [
+     "[]",
+     "'x'"
+    ],
+    [
+     "[1]",
+     "'x'"
+    ],
+    [
+     "{}",
+     "'x'"
+    ],
+    [
+     "{'a': 1}",
+     "'x'"
+    ],
+    [
+     "()",
+     "'x'"
+    ],
+    [
+     "b''",
+     "'x'"
+    ],
+    [
+     "b'\\xff'",
+     "'x'"
+    ],
+    [
+     "'x'",
+     "None"
+    ],
+    [
+     "'x'",
+     "0"
+    ],
+    [
+     "'x'",
+     "-1"
+    ]
+   ]
+  },
+  {
+   "unit": "23-0-M2",
+   "cand": 23,
+   "site": 0,
+   "op": "M2",
+   "exc": "AttributeError",
+   "source": "stdlib",
+   "module": "inspect",
+   "path": "inspect.py",
+   "function": "getattr_static",
+   "siteLines": [
+    1892,
+    1892
+   ],
+   "mutantFile": "src/23-0-M2/inspect.py",
+   "sha256": "c29a5110f3a7aabe38a067d5f3a7f86668a79b5a64f080a4f7434059265a1ea9",
+   "triggers": [
+    [
+     "None",
+     "'x'"
+    ],
+    [
+     "0",
+     "'x'"
+    ],
+    [
+     "-1",
+     "'x'"
+    ],
+    [
+     "1",
+     "'x'"
+    ],
+    [
+     "2.5",
+     "'x'"
+    ],
+    [
+     "''",
+     "'x'"
+    ],
+    [
+     "'x'",
+     "'x'"
+    ],
+    [
+     "'-1'",
+     "'x'"
+    ],
+    [
+     "'a b'",
+     "'x'"
+    ],
+    [
+     "'\\x00'",
+     "'x'"
+    ],
+    [
+     "[]",
+     "'x'"
+    ],
+    [
+     "[1]",
+     "'x'"
+    ],
+    [
+     "{}",
+     "'x'"
+    ],
+    [
+     "{'a': 1}",
+     "'x'"
+    ],
+    [
+     "()",
+     "'x'"
+    ],
+    [
+     "b''",
+     "'x'"
+    ],
+    [
+     "b'\\xff'",
+     "'x'"
+    ],
+    [
+     "'x'",
+     "None"
+    ],
+    [
+     "'x'",
+     "0"
+    ],
+    [
+     "'x'",
+     "-1"
+    ]
+   ]
+  },
+  {
+   "unit": "23-0-M3",
+   "cand": 23,
+   "site": 0,
+   "op": "M3",
+   "exc": "AttributeError",
+   "source": "stdlib",
+   "module": "inspect",
+   "path": "inspect.py",
+   "function": "getattr_static",
+   "siteLines": [
+    1892,
+    1892
+   ],
+   "mutantFile": "src/23-0-M3/inspect.py",
+   "sha256": "a446bd2d500d45a3630c505815ddb0c19db11d5e5c486d948006d6a1bd53eb8c",
+   "triggers": [
+    [
+     "None",
+     "'x'"
+    ],
+    [
+     "0",
+     "'x'"
+    ],
+    [
+     "-1",
+     "'x'"
+    ],
+    [
+     "1",
+     "'x'"
+    ],
+    [
+     "2.5",
+     "'x'"
+    ],
+    [
+     "''",
+     "'x'"
+    ],
+    [
+     "'x'",
+     "'x'"
+    ],
+    [
+     "'-1'",
+     "'x'"
+    ],
+    [
+     "'a b'",
+     "'x'"
+    ],
+    [
+     "'\\x00'",
+     "'x'"
+    ],
+    [
+     "[]",
+     "'x'"
+    ],
+    [
+     "[1]",
+     "'x'"
+    ],
+    [
+     "{}",
+     "'x'"
+    ],
+    [
+     "{'a': 1}",
+     "'x'"
+    ],
+    [
+     "()",
+     "'x'"
+    ],
+    [
+     "b''",
+     "'x'"
+    ],
+    [
+     "b'\\xff'",
+     "'x'"
+    ],
+    [
+     "'x'",
+     "None"
+    ],
+    [
+     "'x'",
+     "0"
+    ],
+    [
+     "'x'",
+     "-1"
+    ]
+   ]
+  },
+  {
+   "unit": "26-0-C0",
+   "cand": 26,
+   "site": 0,
+   "op": "C0",
+   "exc": "ValueError",
+   "source": "stdlib",
+   "module": "ipaddress",
+   "path": "ipaddress.py",
+   "function": "ip_address",
+   "siteLines": [
+    54,
+    54
+   ],
+   "mutantFile": "src/26-0-C0/ipaddress.py",
+   "sha256": "ba8d3389ff084fcb232b48204ec04f2b3ea4bd0eadf7b18c814947d185de2c64",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "26-0-C1",
+   "cand": 26,
+   "site": 0,
+   "op": "C1",
+   "exc": "ValueError",
+   "source": "stdlib",
+   "module": "ipaddress",
+   "path": "ipaddress.py",
+   "function": "ip_address",
+   "siteLines": [
+    54,
+    54
+   ],
+   "mutantFile": "src/26-0-C1/ipaddress.py",
+   "sha256": "773dc24beefe76eb374d5aa68980b6f1b8d430081d56876feddf2b5f3de2e837",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "26-0-M1",
+   "cand": 26,
+   "site": 0,
+   "op": "M1",
+   "exc": "ValueError",
+   "source": "stdlib",
+   "module": "ipaddress",
+   "path": "ipaddress.py",
+   "function": "ip_address",
+   "siteLines": [
+    54,
+    54
+   ],
+   "mutantFile": "src/26-0-M1/ipaddress.py",
+   "sha256": "01ad006d9659ae457fc23b2704cd993ca07e86d9b9251c9e489e14528fe23947",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "26-0-M2",
+   "cand": 26,
+   "site": 0,
+   "op": "M2",
+   "exc": "ValueError",
+   "source": "stdlib",
+   "module": "ipaddress",
+   "path": "ipaddress.py",
+   "function": "ip_address",
+   "siteLines": [
+    54,
+    54
+   ],
+   "mutantFile": "src/26-0-M2/ipaddress.py",
+   "sha256": "74ae9f22874bee3aeb78b0541460066cda0f91056b193bf7bd690bd4c869778e",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "26-0-M3",
+   "cand": 26,
+   "site": 0,
+   "op": "M3",
+   "exc": "ValueError",
+   "source": "stdlib",
+   "module": "ipaddress",
+   "path": "ipaddress.py",
+   "function": "ip_address",
+   "siteLines": [
+    54,
+    54
+   ],
+   "mutantFile": "src/26-0-M3/ipaddress.py",
+   "sha256": "7396371493827dcd8f9b913fbecac4d077567707542a1207c9d42866edc4ec11",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "27-0-C0",
+   "cand": 27,
+   "site": 0,
+   "op": "C0",
+   "exc": "ValueError",
+   "source": "stdlib",
+   "module": "ipaddress",
+   "path": "ipaddress.py",
+   "function": "ip_network",
+   "siteLines": [
+    83,
+    83
+   ],
+   "mutantFile": "src/27-0-C0/ipaddress.py",
+   "sha256": "ba8d3389ff084fcb232b48204ec04f2b3ea4bd0eadf7b18c814947d185de2c64",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "b''"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "27-0-C1",
+   "cand": 27,
+   "site": 0,
+   "op": "C1",
+   "exc": "ValueError",
+   "source": "stdlib",
+   "module": "ipaddress",
+   "path": "ipaddress.py",
+   "function": "ip_network",
+   "siteLines": [
+    83,
+    83
+   ],
+   "mutantFile": "src/27-0-C1/ipaddress.py",
+   "sha256": "be23bd5f6f3aaffdbf49f4a80c9145a162dc2f1b67b7f243d6b86a1fb8c28b95",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "b''"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "27-0-M1",
+   "cand": 27,
+   "site": 0,
+   "op": "M1",
+   "exc": "ValueError",
+   "source": "stdlib",
+   "module": "ipaddress",
+   "path": "ipaddress.py",
+   "function": "ip_network",
+   "siteLines": [
+    83,
+    83
+   ],
+   "mutantFile": "src/27-0-M1/ipaddress.py",
+   "sha256": "b147d7aa67c57435a0e515c3851783945f05ba8a1b8bd56f27259fe718251417",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "b''"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "27-0-M2",
+   "cand": 27,
+   "site": 0,
+   "op": "M2",
+   "exc": "ValueError",
+   "source": "stdlib",
+   "module": "ipaddress",
+   "path": "ipaddress.py",
+   "function": "ip_network",
+   "siteLines": [
+    83,
+    83
+   ],
+   "mutantFile": "src/27-0-M2/ipaddress.py",
+   "sha256": "b7a3eca849ff21a5efe02a0f739882c53addbcf0c4a773e3964f46d8fc4a622a",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "b''"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "27-0-M3",
+   "cand": 27,
+   "site": 0,
+   "op": "M3",
+   "exc": "ValueError",
+   "source": "stdlib",
+   "module": "ipaddress",
+   "path": "ipaddress.py",
+   "function": "ip_network",
+   "siteLines": [
+    83,
+    83
+   ],
+   "mutantFile": "src/27-0-M3/ipaddress.py",
+   "sha256": "aaa86d4bb747686e7f6954866cbaadb23a175daf9b8019549253d8b7a8f025f0",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "b''"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "28-0-C0",
+   "cand": 28,
+   "site": 0,
+   "op": "C0",
+   "exc": "ValueError",
+   "source": "stdlib",
+   "module": "ipaddress",
+   "path": "ipaddress.py",
+   "function": "ip_interface",
+   "siteLines": [
+    117,
+    117
+   ],
+   "mutantFile": "src/28-0-C0/ipaddress.py",
+   "sha256": "ba8d3389ff084fcb232b48204ec04f2b3ea4bd0eadf7b18c814947d185de2c64",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "b''"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "28-0-C1",
+   "cand": 28,
+   "site": 0,
+   "op": "C1",
+   "exc": "ValueError",
+   "source": "stdlib",
+   "module": "ipaddress",
+   "path": "ipaddress.py",
+   "function": "ip_interface",
+   "siteLines": [
+    117,
+    117
+   ],
+   "mutantFile": "src/28-0-C1/ipaddress.py",
+   "sha256": "008c8a854319ac51de5b62a5b9c02536b34a3834dfa870e668db0b79c4a4eee5",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "b''"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "28-0-M1",
+   "cand": 28,
+   "site": 0,
+   "op": "M1",
+   "exc": "ValueError",
+   "source": "stdlib",
+   "module": "ipaddress",
+   "path": "ipaddress.py",
+   "function": "ip_interface",
+   "siteLines": [
+    117,
+    117
+   ],
+   "mutantFile": "src/28-0-M1/ipaddress.py",
+   "sha256": "5532ef7247eb1b6e750ae3474178a809536308b8d3a39964303ce6340597a654",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "b''"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "28-0-M2",
+   "cand": 28,
+   "site": 0,
+   "op": "M2",
+   "exc": "ValueError",
+   "source": "stdlib",
+   "module": "ipaddress",
+   "path": "ipaddress.py",
+   "function": "ip_interface",
+   "siteLines": [
+    117,
+    117
+   ],
+   "mutantFile": "src/28-0-M2/ipaddress.py",
+   "sha256": "069fa4d77f04157db845b3f1a325afc976a1cbe31ec146b1d3dc5f582becd063",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "b''"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "28-0-M3",
+   "cand": 28,
+   "site": 0,
+   "op": "M3",
+   "exc": "ValueError",
+   "source": "stdlib",
+   "module": "ipaddress",
+   "path": "ipaddress.py",
+   "function": "ip_interface",
+   "siteLines": [
+    117,
+    117
+   ],
+   "mutantFile": "src/28-0-M3/ipaddress.py",
+   "sha256": "52944165686a7ae5c7d277093f521ccdd75e27e690ffb1f4bd17491fa4f8eeec",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "b''"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "29-0-C0",
+   "cand": 29,
+   "site": 0,
+   "op": "C0",
+   "exc": "ValueError",
+   "source": "stdlib",
+   "module": "ipaddress",
+   "path": "ipaddress.py",
+   "function": "v4_int_to_packed",
+   "siteLines": [
+    134,
+    137
+   ],
+   "mutantFile": "src/29-0-C0/ipaddress.py",
+   "sha256": "ba8d3389ff084fcb232b48204ec04f2b3ea4bd0eadf7b18c814947d185de2c64",
+   "triggers": [
+    [
+     "-1"
+    ]
+   ]
+  },
+  {
+   "unit": "29-0-C1",
+   "cand": 29,
+   "site": 0,
+   "op": "C1",
+   "exc": "ValueError",
+   "source": "stdlib",
+   "module": "ipaddress",
+   "path": "ipaddress.py",
+   "function": "v4_int_to_packed",
+   "siteLines": [
+    134,
+    137
+   ],
+   "mutantFile": "src/29-0-C1/ipaddress.py",
+   "sha256": "a1b7065bdc1b5cd5214e8cec7e9d915236b4972306d0cde963f101ed3a68a413",
+   "triggers": [
+    [
+     "-1"
+    ]
+   ]
+  },
+  {
+   "unit": "29-0-M1",
+   "cand": 29,
+   "site": 0,
+   "op": "M1",
+   "exc": "ValueError",
+   "source": "stdlib",
+   "module": "ipaddress",
+   "path": "ipaddress.py",
+   "function": "v4_int_to_packed",
+   "siteLines": [
+    134,
+    137
+   ],
+   "mutantFile": "src/29-0-M1/ipaddress.py",
+   "sha256": "32a1c143effcfc542d2bd3b39625ec3b6eb53c106c66c1c0ff2219632e00249b",
+   "triggers": [
+    [
+     "-1"
+    ]
+   ]
+  },
+  {
+   "unit": "29-0-M2",
+   "cand": 29,
+   "site": 0,
+   "op": "M2",
+   "exc": "ValueError",
+   "source": "stdlib",
+   "module": "ipaddress",
+   "path": "ipaddress.py",
+   "function": "v4_int_to_packed",
+   "siteLines": [
+    134,
+    137
+   ],
+   "mutantFile": "src/29-0-M2/ipaddress.py",
+   "sha256": "813e38550061a7137e2d295cb57ba7ff46d5d1d2234f701ae6551124d229ecf3",
+   "triggers": [
+    [
+     "-1"
+    ]
+   ]
+  },
+  {
+   "unit": "29-0-M3",
+   "cand": 29,
+   "site": 0,
+   "op": "M3",
+   "exc": "ValueError",
+   "source": "stdlib",
+   "module": "ipaddress",
+   "path": "ipaddress.py",
+   "function": "v4_int_to_packed",
+   "siteLines": [
+    134,
+    137
+   ],
+   "mutantFile": "src/29-0-M3/ipaddress.py",
+   "sha256": "ec7ca3268ac57eeb0690ca2a0fced7015ebaa40a40d6cb6c3e8c09a086a5f366",
+   "triggers": [
+    [
+     "-1"
+    ]
+   ]
+  },
+  {
+   "unit": "30-0-C0",
+   "cand": 30,
+   "site": 0,
+   "op": "C0",
+   "exc": "TypeError",
+   "source": "stdlib",
+   "module": "ipaddress",
+   "path": "ipaddress.py",
+   "function": "collapse_addresses",
+   "siteLines": [
+    327,
+    345
+   ],
+   "mutantFile": "src/30-0-C0/ipaddress.py",
+   "sha256": "ba8d3389ff084fcb232b48204ec04f2b3ea4bd0eadf7b18c814947d185de2c64",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "0"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "1"
+    ],
+    [
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "unit": "30-0-C1",
+   "cand": 30,
+   "site": 0,
+   "op": "C1",
+   "exc": "TypeError",
+   "source": "stdlib",
+   "module": "ipaddress",
+   "path": "ipaddress.py",
+   "function": "collapse_addresses",
+   "siteLines": [
+    327,
+    345
+   ],
+   "mutantFile": "src/30-0-C1/ipaddress.py",
+   "sha256": "1c8f55fe53476764f5821c706836a037b6ffa2f911fb85b402c4a54bec406842",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "0"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "1"
+    ],
+    [
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "unit": "30-0-M1",
+   "cand": 30,
+   "site": 0,
+   "op": "M1",
+   "exc": "TypeError",
+   "source": "stdlib",
+   "module": "ipaddress",
+   "path": "ipaddress.py",
+   "function": "collapse_addresses",
+   "siteLines": [
+    327,
+    345
+   ],
+   "mutantFile": "src/30-0-M1/ipaddress.py",
+   "sha256": "928cdf9da3777b295159e0c7066bdbc77fee0dfeb8515ed7540cec765870e260",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "0"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "1"
+    ],
+    [
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "unit": "30-0-M2",
+   "cand": 30,
+   "site": 0,
+   "op": "M2",
+   "exc": "TypeError",
+   "source": "stdlib",
+   "module": "ipaddress",
+   "path": "ipaddress.py",
+   "function": "collapse_addresses",
+   "siteLines": [
+    327,
+    345
+   ],
+   "mutantFile": "src/30-0-M2/ipaddress.py",
+   "sha256": "3c70bad5b7351273d76c67552906a673ea644b88f8f435fd040adb07bc23812a",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "0"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "1"
+    ],
+    [
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "unit": "30-0-M3",
+   "cand": 30,
+   "site": 0,
+   "op": "M3",
+   "exc": "TypeError",
+   "source": "stdlib",
+   "module": "ipaddress",
+   "path": "ipaddress.py",
+   "function": "collapse_addresses",
+   "siteLines": [
+    327,
+    345
+   ],
+   "mutantFile": "src/30-0-M3/ipaddress.py",
+   "sha256": "5bcce5dcd4cadd3f17f99fef7dd9e8baf49c60bcb2d752c8d8247e6fddb9d86d",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "0"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "1"
+    ],
+    [
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "unit": "42-0-C0",
+   "cand": 42,
+   "site": 0,
+   "op": "C0",
+   "exc": "StatisticsError",
+   "source": "stdlib",
+   "module": "statistics",
+   "path": "statistics.py",
+   "function": "mean",
+   "siteLines": [
+    485,
+    486
+   ],
+   "mutantFile": "src/42-0-C0/statistics.py",
+   "sha256": "5845851a5833a1436bfdfd19001f7cd6b4d95a438b76c47162897106d29449c6",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ]
+   ]
+  },
+  {
+   "unit": "42-0-C1",
+   "cand": 42,
+   "site": 0,
+   "op": "C1",
+   "exc": "StatisticsError",
+   "source": "stdlib",
+   "module": "statistics",
+   "path": "statistics.py",
+   "function": "mean",
+   "siteLines": [
+    485,
+    486
+   ],
+   "mutantFile": "src/42-0-C1/statistics.py",
+   "sha256": "49c152ff60c16ebf45b969ed5c241195eab8b7c2c6ead719f46076d4bcc84b68",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ]
+   ]
+  },
+  {
+   "unit": "42-0-M1",
+   "cand": 42,
+   "site": 0,
+   "op": "M1",
+   "exc": "StatisticsError",
+   "source": "stdlib",
+   "module": "statistics",
+   "path": "statistics.py",
+   "function": "mean",
+   "siteLines": [
+    485,
+    486
+   ],
+   "mutantFile": "src/42-0-M1/statistics.py",
+   "sha256": "17de45934098f9a8cab1275cf437e2e252e8a9b44891db6f1bc035b473916657",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ]
+   ]
+  },
+  {
+   "unit": "42-0-M2",
+   "cand": 42,
+   "site": 0,
+   "op": "M2",
+   "exc": "StatisticsError",
+   "source": "stdlib",
+   "module": "statistics",
+   "path": "statistics.py",
+   "function": "mean",
+   "siteLines": [
+    485,
+    486
+   ],
+   "mutantFile": "src/42-0-M2/statistics.py",
+   "sha256": "7587834dac8a8f1268d299c5087c0eff76394859e24ae370d850bd695b045b4b",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ]
+   ]
+  },
+  {
+   "unit": "42-0-M3",
+   "cand": 42,
+   "site": 0,
+   "op": "M3",
+   "exc": "StatisticsError",
+   "source": "stdlib",
+   "module": "statistics",
+   "path": "statistics.py",
+   "function": "mean",
+   "siteLines": [
+    485,
+    486
+   ],
+   "mutantFile": "src/42-0-M3/statistics.py",
+   "sha256": "afb987cde29132d72bdbcdba5285e3e3c50b85094719ea26bb85b593e8aa09f4",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ]
+   ]
+  },
+  {
+   "unit": "43-0-C0",
+   "cand": 43,
+   "site": 0,
+   "op": "C0",
+   "exc": "StatisticsError",
+   "source": "stdlib",
+   "module": "statistics",
+   "path": "statistics.py",
+   "function": "geometric_mean",
+   "siteLines": [
+    538,
+    542
+   ],
+   "mutantFile": "src/43-0-C0/statistics.py",
+   "sha256": "5845851a5833a1436bfdfd19001f7cd6b4d95a438b76c47162897106d29449c6",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ]
+   ]
+  },
+  {
+   "unit": "43-0-C1",
+   "cand": 43,
+   "site": 0,
+   "op": "C1",
+   "exc": "StatisticsError",
+   "source": "stdlib",
+   "module": "statistics",
+   "path": "statistics.py",
+   "function": "geometric_mean",
+   "siteLines": [
+    538,
+    542
+   ],
+   "mutantFile": "src/43-0-C1/statistics.py",
+   "sha256": "227c0fe34457d6aca7fce3997acfbb10d4d210d4c58add58bca547219214ff4a",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ]
+   ]
+  },
+  {
+   "unit": "43-0-M1",
+   "cand": 43,
+   "site": 0,
+   "op": "M1",
+   "exc": "StatisticsError",
+   "source": "stdlib",
+   "module": "statistics",
+   "path": "statistics.py",
+   "function": "geometric_mean",
+   "siteLines": [
+    538,
+    542
+   ],
+   "mutantFile": "src/43-0-M1/statistics.py",
+   "sha256": "8d94b2a3c0bba40468aaf2709829b1d9d8afa0d0bef5878309731eef40e931ca",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ]
+   ]
+  },
+  {
+   "unit": "43-0-M2",
+   "cand": 43,
+   "site": 0,
+   "op": "M2",
+   "exc": "StatisticsError",
+   "source": "stdlib",
+   "module": "statistics",
+   "path": "statistics.py",
+   "function": "geometric_mean",
+   "siteLines": [
+    538,
+    542
+   ],
+   "mutantFile": "src/43-0-M2/statistics.py",
+   "sha256": "27cf355cabfbd0ccb760b51072e10ac691f937a21f2a4710804caab11a0c1d96",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ]
+   ]
+  },
+  {
+   "unit": "43-0-M3",
+   "cand": 43,
+   "site": 0,
+   "op": "M3",
+   "exc": "StatisticsError",
+   "source": "stdlib",
+   "module": "statistics",
+   "path": "statistics.py",
+   "function": "geometric_mean",
+   "siteLines": [
+    538,
+    542
+   ],
+   "mutantFile": "src/43-0-M3/statistics.py",
+   "sha256": "8a07ff97f5b3e4f5f9e2dcaff71c54827af4f582668c22b0e77ec0052c449741",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ]
+   ]
+  },
+  {
+   "unit": "44-0-C0",
+   "cand": 44,
+   "site": 0,
+   "op": "C0",
+   "exc": "StatisticsError",
+   "source": "stdlib",
+   "module": "statistics",
+   "path": "statistics.py",
+   "function": "harmonic_mean",
+   "siteLines": [
+    572,
+    581
+   ],
+   "mutantFile": "src/44-0-C0/statistics.py",
+   "sha256": "5845851a5833a1436bfdfd19001f7cd6b4d95a438b76c47162897106d29449c6",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ]
+   ]
+  },
+  {
+   "unit": "44-0-C1",
+   "cand": 44,
+   "site": 0,
+   "op": "C1",
+   "exc": "StatisticsError",
+   "source": "stdlib",
+   "module": "statistics",
+   "path": "statistics.py",
+   "function": "harmonic_mean",
+   "siteLines": [
+    572,
+    581
+   ],
+   "mutantFile": "src/44-0-C1/statistics.py",
+   "sha256": "a8fec67c0090a974fbf07d3025f081b586571d06508a4133e656246b171e5906",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ]
+   ]
+  },
+  {
+   "unit": "44-0-M1",
+   "cand": 44,
+   "site": 0,
+   "op": "M1",
+   "exc": "StatisticsError",
+   "source": "stdlib",
+   "module": "statistics",
+   "path": "statistics.py",
+   "function": "harmonic_mean",
+   "siteLines": [
+    572,
+    581
+   ],
+   "mutantFile": "src/44-0-M1/statistics.py",
+   "sha256": "203562f607f923e9550c7711b5363ef8cef7df55fdac453c61a86a9c02ed0889",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ]
+   ]
+  },
+  {
+   "unit": "44-0-M2",
+   "cand": 44,
+   "site": 0,
+   "op": "M2",
+   "exc": "StatisticsError",
+   "source": "stdlib",
+   "module": "statistics",
+   "path": "statistics.py",
+   "function": "harmonic_mean",
+   "siteLines": [
+    572,
+    581
+   ],
+   "mutantFile": "src/44-0-M2/statistics.py",
+   "sha256": "24295d2870f714e46ffde36ae5709f08f969a6379c3a68643eb7232966bb98d2",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ]
+   ]
+  },
+  {
+   "unit": "44-0-M3",
+   "cand": 44,
+   "site": 0,
+   "op": "M3",
+   "exc": "StatisticsError",
+   "source": "stdlib",
+   "module": "statistics",
+   "path": "statistics.py",
+   "function": "harmonic_mean",
+   "siteLines": [
+    572,
+    581
+   ],
+   "mutantFile": "src/44-0-M3/statistics.py",
+   "sha256": "4b9564a88bcffb311c347c6b8775bfb3603fc4e2034427f406c96a4ba4359822",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ]
+   ]
+  },
+  {
+   "unit": "45-0-C0",
+   "cand": 45,
+   "site": 0,
+   "op": "C0",
+   "exc": "StatisticsError",
+   "source": "stdlib",
+   "module": "statistics",
+   "path": "statistics.py",
+   "function": "mode",
+   "siteLines": [
+    762,
+    765
+   ],
+   "mutantFile": "src/45-0-C0/statistics.py",
+   "sha256": "5845851a5833a1436bfdfd19001f7cd6b4d95a438b76c47162897106d29449c6",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ]
+   ]
+  },
+  {
+   "unit": "45-0-C1",
+   "cand": 45,
+   "site": 0,
+   "op": "C1",
+   "exc": "StatisticsError",
+   "source": "stdlib",
+   "module": "statistics",
+   "path": "statistics.py",
+   "function": "mode",
+   "siteLines": [
+    762,
+    765
+   ],
+   "mutantFile": "src/45-0-C1/statistics.py",
+   "sha256": "fb468c8acd0f3e9105fa9a613240ed89fbf88357931e8ffd48f66fb5428137ba",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ]
+   ]
+  },
+  {
+   "unit": "45-0-M1",
+   "cand": 45,
+   "site": 0,
+   "op": "M1",
+   "exc": "StatisticsError",
+   "source": "stdlib",
+   "module": "statistics",
+   "path": "statistics.py",
+   "function": "mode",
+   "siteLines": [
+    762,
+    765
+   ],
+   "mutantFile": "src/45-0-M1/statistics.py",
+   "sha256": "2fc7917d4eb7cf4a47af8dca89397f034002b6c8f6cb61d47c6722d0abca1039",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ]
+   ]
+  },
+  {
+   "unit": "45-0-M2",
+   "cand": 45,
+   "site": 0,
+   "op": "M2",
+   "exc": "StatisticsError",
+   "source": "stdlib",
+   "module": "statistics",
+   "path": "statistics.py",
+   "function": "mode",
+   "siteLines": [
+    762,
+    765
+   ],
+   "mutantFile": "src/45-0-M2/statistics.py",
+   "sha256": "e65a633bc0165be3b9588e919ce68cddaeeac839eddc5025654a206050571242",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ]
+   ]
+  },
+  {
+   "unit": "45-0-M3",
+   "cand": 45,
+   "site": 0,
+   "op": "M3",
+   "exc": "StatisticsError",
+   "source": "stdlib",
+   "module": "statistics",
+   "path": "statistics.py",
+   "function": "mode",
+   "siteLines": [
+    762,
+    765
+   ],
+   "mutantFile": "src/45-0-M3/statistics.py",
+   "sha256": "1afb58d651fb1189e66f3580d8e25dd6dd15cbec7043ba287b470e5b2c37e7e2",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ]
+   ]
+  },
+  {
+   "unit": "52-0-C0",
+   "cand": 52,
+   "site": 0,
+   "op": "C0",
+   "exc": "TypeError",
+   "source": "stdlib",
+   "module": "typing",
+   "path": "typing.py",
+   "function": "runtime_checkable",
+   "siteLines": [
+    2164,
+    2166
+   ],
+   "mutantFile": "src/52-0-C0/typing.py",
+   "sha256": "be92d60fb8382bb29ead21c128825d7c96d0e8c915b44f840791e49f5a8d554c",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "0"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "52-0-C1",
+   "cand": 52,
+   "site": 0,
+   "op": "C1",
+   "exc": "TypeError",
+   "source": "stdlib",
+   "module": "typing",
+   "path": "typing.py",
+   "function": "runtime_checkable",
+   "siteLines": [
+    2164,
+    2166
+   ],
+   "mutantFile": "src/52-0-C1/typing.py",
+   "sha256": "0bf087d412e1065641f8c94876fda796e058b4c1ba0b58054a211540db6edf22",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "0"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "52-0-M1",
+   "cand": 52,
+   "site": 0,
+   "op": "M1",
+   "exc": "TypeError",
+   "source": "stdlib",
+   "module": "typing",
+   "path": "typing.py",
+   "function": "runtime_checkable",
+   "siteLines": [
+    2164,
+    2166
+   ],
+   "mutantFile": "src/52-0-M1/typing.py",
+   "sha256": "73a7dfe8c0e11bd61f2a427e59f5a356ebc959847999773e945e1de0a133e2de",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "0"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "52-0-M2",
+   "cand": 52,
+   "site": 0,
+   "op": "M2",
+   "exc": "TypeError",
+   "source": "stdlib",
+   "module": "typing",
+   "path": "typing.py",
+   "function": "runtime_checkable",
+   "siteLines": [
+    2164,
+    2166
+   ],
+   "mutantFile": "src/52-0-M2/typing.py",
+   "sha256": "9e0f43ccfeb28f489f120451822f25ff28ea5b771a3e98cb5610f544ea5fd466",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "0"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "52-0-M3",
+   "cand": 52,
+   "site": 0,
+   "op": "M3",
+   "exc": "TypeError",
+   "source": "stdlib",
+   "module": "typing",
+   "path": "typing.py",
+   "function": "runtime_checkable",
+   "siteLines": [
+    2164,
+    2166
+   ],
+   "mutantFile": "src/52-0-M3/typing.py",
+   "sha256": "0cdccd8515775cdb915599b70665589fdd4693f0767f2088c8de503a95fd74b5",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "0"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "53-0-C0",
+   "cand": 53,
+   "site": 0,
+   "op": "C0",
+   "exc": "TypeError",
+   "source": "stdlib",
+   "module": "typing",
+   "path": "typing.py",
+   "function": "get_type_hints",
+   "siteLines": [
+    2295,
+    2301
+   ],
+   "mutantFile": "src/53-0-C0/typing.py",
+   "sha256": "be92d60fb8382bb29ead21c128825d7c96d0e8c915b44f840791e49f5a8d554c",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "0"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "53-0-C1",
+   "cand": 53,
+   "site": 0,
+   "op": "C1",
+   "exc": "TypeError",
+   "source": "stdlib",
+   "module": "typing",
+   "path": "typing.py",
+   "function": "get_type_hints",
+   "siteLines": [
+    2295,
+    2301
+   ],
+   "mutantFile": "src/53-0-C1/typing.py",
+   "sha256": "ebae039c6e2225035dda0d31bfb3341fddc2b9419f9e052e6e1fc280d59b0b04",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "0"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "53-0-M1",
+   "cand": 53,
+   "site": 0,
+   "op": "M1",
+   "exc": "TypeError",
+   "source": "stdlib",
+   "module": "typing",
+   "path": "typing.py",
+   "function": "get_type_hints",
+   "siteLines": [
+    2295,
+    2301
+   ],
+   "mutantFile": "src/53-0-M1/typing.py",
+   "sha256": "5116b7025e7dcbcafc3c3cd24b887171d17833a45e35afe3db0918aefff07d8e",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "0"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "53-0-M2",
+   "cand": 53,
+   "site": 0,
+   "op": "M2",
+   "exc": "TypeError",
+   "source": "stdlib",
+   "module": "typing",
+   "path": "typing.py",
+   "function": "get_type_hints",
+   "siteLines": [
+    2295,
+    2301
+   ],
+   "mutantFile": "src/53-0-M2/typing.py",
+   "sha256": "3215c8a28921fd980f6f085d259c83f3288eb88244c1560995ff1f559d13104c",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "0"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "53-0-M3",
+   "cand": 53,
+   "site": 0,
+   "op": "M3",
+   "exc": "TypeError",
+   "source": "stdlib",
+   "module": "typing",
+   "path": "typing.py",
+   "function": "get_type_hints",
+   "siteLines": [
+    2295,
+    2301
+   ],
+   "mutantFile": "src/53-0-M3/typing.py",
+   "sha256": "a44b308eb6addc70dea1897dea6a53f3ef42737caa3de18472c123fc0f82abdd",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "0"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "60-0-C0",
+   "cand": 60,
+   "site": 0,
+   "op": "C0",
+   "exc": "TypeError",
+   "source": "stdlib",
+   "module": "json",
+   "path": "json/__init__.py",
+   "function": "dump",
+   "siteLines": [
+    179,
+    180
+   ],
+   "mutantFile": "src/60-0-C0/__init__.py",
+   "sha256": "d5d41e2c29049515d295d81a6d40b4890fbec8d8482cfb401630f8ef2f77e4d5",
+   "triggers": [
+    [
+     "b''",
+     "'x'"
+    ],
+    [
+     "b'\\xff'",
+     "'x'"
+    ],
+    [
+     "b''",
+     "1"
+    ],
+    [
+     "b'\\xff'",
+     "1"
+    ],
+    [
+     "b''",
+     "[1]"
+    ],
+    [
+     "b'\\xff'",
+     "[1]"
+    ]
+   ]
+  },
+  {
+   "unit": "60-0-C1",
+   "cand": 60,
+   "site": 0,
+   "op": "C1",
+   "exc": "TypeError",
+   "source": "stdlib",
+   "module": "json",
+   "path": "json/__init__.py",
+   "function": "dump",
+   "siteLines": [
+    179,
+    180
+   ],
+   "mutantFile": "src/60-0-C1/__init__.py",
+   "sha256": "05da69ce19390d0445d827043560b4cfbd3bc976ba8fe161ba7d4533feefd1d7",
+   "triggers": [
+    [
+     "b''",
+     "'x'"
+    ],
+    [
+     "b'\\xff'",
+     "'x'"
+    ],
+    [
+     "b''",
+     "1"
+    ],
+    [
+     "b'\\xff'",
+     "1"
+    ],
+    [
+     "b''",
+     "[1]"
+    ],
+    [
+     "b'\\xff'",
+     "[1]"
+    ]
+   ]
+  },
+  {
+   "unit": "60-0-M1",
+   "cand": 60,
+   "site": 0,
+   "op": "M1",
+   "exc": "TypeError",
+   "source": "stdlib",
+   "module": "json",
+   "path": "json/__init__.py",
+   "function": "dump",
+   "siteLines": [
+    179,
+    180
+   ],
+   "mutantFile": "src/60-0-M1/__init__.py",
+   "sha256": "c1c471e9178f044c99ff66f4a350448d5f8483a2343c6a94705556d8900ee3f8",
+   "triggers": [
+    [
+     "b''",
+     "'x'"
+    ],
+    [
+     "b'\\xff'",
+     "'x'"
+    ],
+    [
+     "b''",
+     "1"
+    ],
+    [
+     "b'\\xff'",
+     "1"
+    ],
+    [
+     "b''",
+     "[1]"
+    ],
+    [
+     "b'\\xff'",
+     "[1]"
+    ]
+   ]
+  },
+  {
+   "unit": "60-0-M2",
+   "cand": 60,
+   "site": 0,
+   "op": "M2",
+   "exc": "TypeError",
+   "source": "stdlib",
+   "module": "json",
+   "path": "json/__init__.py",
+   "function": "dump",
+   "siteLines": [
+    179,
+    180
+   ],
+   "mutantFile": "src/60-0-M2/__init__.py",
+   "sha256": "f3f98c737ecb15a914f760b40c593a6d1c9226ac19ee7082949ae6be44118a76",
+   "triggers": [
+    [
+     "b''",
+     "'x'"
+    ],
+    [
+     "b'\\xff'",
+     "'x'"
+    ],
+    [
+     "b''",
+     "1"
+    ],
+    [
+     "b'\\xff'",
+     "1"
+    ],
+    [
+     "b''",
+     "[1]"
+    ],
+    [
+     "b'\\xff'",
+     "[1]"
+    ]
+   ]
+  },
+  {
+   "unit": "60-0-M3",
+   "cand": 60,
+   "site": 0,
+   "op": "M3",
+   "exc": "TypeError",
+   "source": "stdlib",
+   "module": "json",
+   "path": "json/__init__.py",
+   "function": "dump",
+   "siteLines": [
+    179,
+    180
+   ],
+   "mutantFile": "src/60-0-M3/__init__.py",
+   "sha256": "f861ddac8c1657ad6de3ffa241f9617848ba4f172df9fa45830fab599827e7da",
+   "triggers": [
+    [
+     "b''",
+     "'x'"
+    ],
+    [
+     "b'\\xff'",
+     "'x'"
+    ],
+    [
+     "b''",
+     "1"
+    ],
+    [
+     "b'\\xff'",
+     "1"
+    ],
+    [
+     "b''",
+     "[1]"
+    ],
+    [
+     "b'\\xff'",
+     "[1]"
+    ]
+   ]
+  },
+  {
+   "unit": "62-0-C0",
+   "cand": 62,
+   "site": 0,
+   "op": "C0",
+   "exc": "ValueError",
+   "source": "stdlib",
+   "module": "json.decoder",
+   "path": "json/decoder.py",
+   "function": "py_scanstring",
+   "siteLines": [
+    83,
+    126
+   ],
+   "mutantFile": "src/62-0-C0/decoder.py",
+   "sha256": "382cd02af6f7efede5a6d4abbcda1015e5c7a75794b0016022878f9cf32a24f6",
+   "triggers": [
+    [
+     "'x'",
+     "0"
+    ],
+    [
+     "'x'",
+     "-1"
+    ],
+    [
+     "'x'",
+     "1"
+    ],
+    [
+     "''",
+     "1"
+    ],
+    [
+     "'-1'",
+     "1"
+    ],
+    [
+     "'a b'",
+     "1"
+    ],
+    [
+     "'\\x00'",
+     "1"
+    ]
+   ]
+  },
+  {
+   "unit": "62-0-C1",
+   "cand": 62,
+   "site": 0,
+   "op": "C1",
+   "exc": "ValueError",
+   "source": "stdlib",
+   "module": "json.decoder",
+   "path": "json/decoder.py",
+   "function": "py_scanstring",
+   "siteLines": [
+    83,
+    126
+   ],
+   "mutantFile": "src/62-0-C1/decoder.py",
+   "sha256": "24cd3b6f1abde2e40094ee232b2d860cd2f1be11deb3afedc39414add457fd86",
+   "triggers": [
+    [
+     "'x'",
+     "0"
+    ],
+    [
+     "'x'",
+     "-1"
+    ],
+    [
+     "'x'",
+     "1"
+    ],
+    [
+     "''",
+     "1"
+    ],
+    [
+     "'-1'",
+     "1"
+    ],
+    [
+     "'a b'",
+     "1"
+    ],
+    [
+     "'\\x00'",
+     "1"
+    ]
+   ]
+  },
+  {
+   "unit": "62-0-M1",
+   "cand": 62,
+   "site": 0,
+   "op": "M1",
+   "exc": "ValueError",
+   "source": "stdlib",
+   "module": "json.decoder",
+   "path": "json/decoder.py",
+   "function": "py_scanstring",
+   "siteLines": [
+    83,
+    126
+   ],
+   "mutantFile": "src/62-0-M1/decoder.py",
+   "sha256": "e21a1853f166c6821fc36b0c49e6470a1ec8c2ec40bdd3d850f785c413b4d325",
+   "triggers": [
+    [
+     "'x'",
+     "0"
+    ],
+    [
+     "'x'",
+     "-1"
+    ],
+    [
+     "'x'",
+     "1"
+    ],
+    [
+     "''",
+     "1"
+    ],
+    [
+     "'-1'",
+     "1"
+    ],
+    [
+     "'a b'",
+     "1"
+    ],
+    [
+     "'\\x00'",
+     "1"
+    ]
+   ]
+  },
+  {
+   "unit": "62-0-M2",
+   "cand": 62,
+   "site": 0,
+   "op": "M2",
+   "exc": "ValueError",
+   "source": "stdlib",
+   "module": "json.decoder",
+   "path": "json/decoder.py",
+   "function": "py_scanstring",
+   "siteLines": [
+    83,
+    126
+   ],
+   "mutantFile": "src/62-0-M2/decoder.py",
+   "sha256": "f0d713a4f2c7ea4eec71c6b5a7e941cb9e10831720af88a6da5448be8df92c90",
+   "triggers": [
+    [
+     "'x'",
+     "0"
+    ],
+    [
+     "'x'",
+     "-1"
+    ],
+    [
+     "'x'",
+     "1"
+    ],
+    [
+     "''",
+     "1"
+    ],
+    [
+     "'-1'",
+     "1"
+    ],
+    [
+     "'a b'",
+     "1"
+    ],
+    [
+     "'\\x00'",
+     "1"
+    ]
+   ]
+  },
+  {
+   "unit": "62-0-M3",
+   "cand": 62,
+   "site": 0,
+   "op": "M3",
+   "exc": "ValueError",
+   "source": "stdlib",
+   "module": "json.decoder",
+   "path": "json/decoder.py",
+   "function": "py_scanstring",
+   "siteLines": [
+    83,
+    126
+   ],
+   "mutantFile": "src/62-0-M3/decoder.py",
+   "sha256": "265759fd34c905264e9ca5a1095d9b03d65c70bb3460383f6805c6080a937f95",
+   "triggers": [
+    [
+     "'x'",
+     "0"
+    ],
+    [
+     "'x'",
+     "-1"
+    ],
+    [
+     "'x'",
+     "1"
+    ],
+    [
+     "''",
+     "1"
+    ],
+    [
+     "'-1'",
+     "1"
+    ],
+    [
+     "'a b'",
+     "1"
+    ],
+    [
+     "'\\x00'",
+     "1"
+    ]
+   ]
+  },
+  {
+   "unit": "100-0-C0",
+   "cand": 100,
+   "site": 0,
+   "op": "C0",
+   "exc": "ImportError",
+   "source": "pypi",
+   "module": "astroid.modutils",
+   "path": "astroid/modutils.py",
+   "function": "load_module_from_modpath",
+   "siteLines": [
+    208,
+    208
+   ],
+   "mutantFile": "src/100-0-C0/modutils.py",
+   "sha256": "00b76090002626121e79a195d11a60d3c5860b88d3136490f0d8a6f02368a73a",
+   "triggers": [
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "{'a': 1}"
+    ]
+   ]
+  },
+  {
+   "unit": "100-0-C1",
+   "cand": 100,
+   "site": 0,
+   "op": "C1",
+   "exc": "ImportError",
+   "source": "pypi",
+   "module": "astroid.modutils",
+   "path": "astroid/modutils.py",
+   "function": "load_module_from_modpath",
+   "siteLines": [
+    208,
+    208
+   ],
+   "mutantFile": "src/100-0-C1/modutils.py",
+   "sha256": "28c3f734d423d368a11b997ebc3b943fbfc26cb8624b57a9ba87520c9160b6b6",
+   "triggers": [
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "{'a': 1}"
+    ]
+   ]
+  },
+  {
+   "unit": "100-0-M1",
+   "cand": 100,
+   "site": 0,
+   "op": "M1",
+   "exc": "ImportError",
+   "source": "pypi",
+   "module": "astroid.modutils",
+   "path": "astroid/modutils.py",
+   "function": "load_module_from_modpath",
+   "siteLines": [
+    208,
+    208
+   ],
+   "mutantFile": "src/100-0-M1/modutils.py",
+   "sha256": "9a79b05e88cb91f47e95c58445338b458925e71bdf3817535d0fb9f38649c0a1",
+   "triggers": [
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "{'a': 1}"
+    ]
+   ]
+  },
+  {
+   "unit": "100-0-M2",
+   "cand": 100,
+   "site": 0,
+   "op": "M2",
+   "exc": "ImportError",
+   "source": "pypi",
+   "module": "astroid.modutils",
+   "path": "astroid/modutils.py",
+   "function": "load_module_from_modpath",
+   "siteLines": [
+    208,
+    208
+   ],
+   "mutantFile": "src/100-0-M2/modutils.py",
+   "sha256": "c6c92d9fbc2e7d3a49a9c618cdcd610398a825c3bf192f9f0e787315e8309401",
+   "triggers": [
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "{'a': 1}"
+    ]
+   ]
+  },
+  {
+   "unit": "100-0-M3",
+   "cand": 100,
+   "site": 0,
+   "op": "M3",
+   "exc": "ImportError",
+   "source": "pypi",
+   "module": "astroid.modutils",
+   "path": "astroid/modutils.py",
+   "function": "load_module_from_modpath",
+   "siteLines": [
+    208,
+    208
+   ],
+   "mutantFile": "src/100-0-M3/modutils.py",
+   "sha256": "bb0b6b0d1fa1e20f28065a775fbca92355000c10d8186ae5a92de0eaf339d097",
+   "triggers": [
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "{'a': 1}"
+    ]
+   ]
+  },
+  {
+   "unit": "101-0-C0",
+   "cand": 101,
+   "site": 0,
+   "op": "C0",
+   "exc": "ImportError",
+   "source": "pypi",
+   "module": "astroid.modutils",
+   "path": "astroid/modutils.py",
+   "function": "load_module_from_file",
+   "siteLines": [
+    222,
+    222
+   ],
+   "mutantFile": "src/101-0-C0/modutils.py",
+   "sha256": "00b76090002626121e79a195d11a60d3c5860b88d3136490f0d8a6f02368a73a",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ]
+   ]
+  },
+  {
+   "unit": "101-0-C1",
+   "cand": 101,
+   "site": 0,
+   "op": "C1",
+   "exc": "ImportError",
+   "source": "pypi",
+   "module": "astroid.modutils",
+   "path": "astroid/modutils.py",
+   "function": "load_module_from_file",
+   "siteLines": [
+    222,
+    222
+   ],
+   "mutantFile": "src/101-0-C1/modutils.py",
+   "sha256": "e1ee8b7807960f7f57441c542dc4c7a135692a4e608eb2212fae1102fa67ffe9",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ]
+   ]
+  },
+  {
+   "unit": "101-0-M1",
+   "cand": 101,
+   "site": 0,
+   "op": "M1",
+   "exc": "ImportError",
+   "source": "pypi",
+   "module": "astroid.modutils",
+   "path": "astroid/modutils.py",
+   "function": "load_module_from_file",
+   "siteLines": [
+    222,
+    222
+   ],
+   "mutantFile": "src/101-0-M1/modutils.py",
+   "sha256": "9ce2ee45249a7ca0dd725536597da0c9f51e7269894f3cf28e19b08113082136",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ]
+   ]
+  },
+  {
+   "unit": "101-0-M2",
+   "cand": 101,
+   "site": 0,
+   "op": "M2",
+   "exc": "ImportError",
+   "source": "pypi",
+   "module": "astroid.modutils",
+   "path": "astroid/modutils.py",
+   "function": "load_module_from_file",
+   "siteLines": [
+    222,
+    222
+   ],
+   "mutantFile": "src/101-0-M2/modutils.py",
+   "sha256": "2599ad0381e85bde04ddf55f02a36c1fa902dd607b11457c54d08b6449b8efef",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ]
+   ]
+  },
+  {
+   "unit": "101-0-M3",
+   "cand": 101,
+   "site": 0,
+   "op": "M3",
+   "exc": "ImportError",
+   "source": "pypi",
+   "module": "astroid.modutils",
+   "path": "astroid/modutils.py",
+   "function": "load_module_from_file",
+   "siteLines": [
+    222,
+    222
+   ],
+   "mutantFile": "src/101-0-M3/modutils.py",
+   "sha256": "0f9025feb98879f6cbbddd16509f3d916ff76a39f4f4d53081b1cc5c54e6d307",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ]
+   ]
+  },
+  {
+   "unit": "102-0-C0",
+   "cand": 102,
+   "site": 0,
+   "op": "C0",
+   "exc": "ImportError",
+   "source": "pypi",
+   "module": "astroid.modutils",
+   "path": "astroid/modutils.py",
+   "function": "modpath_from_file",
+   "siteLines": [
+    317,
+    317
+   ],
+   "mutantFile": "src/102-0-C0/modutils.py",
+   "sha256": "00b76090002626121e79a195d11a60d3c5860b88d3136490f0d8a6f02368a73a",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ]
+   ]
+  },
+  {
+   "unit": "102-0-C1",
+   "cand": 102,
+   "site": 0,
+   "op": "C1",
+   "exc": "ImportError",
+   "source": "pypi",
+   "module": "astroid.modutils",
+   "path": "astroid/modutils.py",
+   "function": "modpath_from_file",
+   "siteLines": [
+    317,
+    317
+   ],
+   "mutantFile": "src/102-0-C1/modutils.py",
+   "sha256": "835fcf6a447d51b3f8630563bd8b9b74f4fccbf25d9c6faffaaf024b0e2c97ac",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ]
+   ]
+  },
+  {
+   "unit": "102-0-M1",
+   "cand": 102,
+   "site": 0,
+   "op": "M1",
+   "exc": "ImportError",
+   "source": "pypi",
+   "module": "astroid.modutils",
+   "path": "astroid/modutils.py",
+   "function": "modpath_from_file",
+   "siteLines": [
+    317,
+    317
+   ],
+   "mutantFile": "src/102-0-M1/modutils.py",
+   "sha256": "9e51634f8e790859e2643611a43cdc7241d5686d820c7ac76c793889da8d5edf",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ]
+   ]
+  },
+  {
+   "unit": "102-0-M2",
+   "cand": 102,
+   "site": 0,
+   "op": "M2",
+   "exc": "ImportError",
+   "source": "pypi",
+   "module": "astroid.modutils",
+   "path": "astroid/modutils.py",
+   "function": "modpath_from_file",
+   "siteLines": [
+    317,
+    317
+   ],
+   "mutantFile": "src/102-0-M2/modutils.py",
+   "sha256": "169e471ea73bdca327a6f20b439db7745f54d643bb4c8d0b090402ecc1d9eb17",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ]
+   ]
+  },
+  {
+   "unit": "102-0-M3",
+   "cand": 102,
+   "site": 0,
+   "op": "M3",
+   "exc": "ImportError",
+   "source": "pypi",
+   "module": "astroid.modutils",
+   "path": "astroid/modutils.py",
+   "function": "modpath_from_file",
+   "siteLines": [
+    317,
+    317
+   ],
+   "mutantFile": "src/102-0-M3/modutils.py",
+   "sha256": "2b268c4427f25cc89db2fe36d895dafae0913388c1ca77dc23a40b916ea8b459",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ]
+   ]
+  },
+  {
+   "unit": "104-0-C0",
+   "cand": 104,
+   "site": 0,
+   "op": "C0",
+   "exc": "ImportError",
+   "source": "pypi",
+   "module": "astroid.modutils",
+   "path": "astroid/modutils.py",
+   "function": "get_module_part",
+   "siteLines": [
+    428,
+    436
+   ],
+   "mutantFile": "src/104-0-C0/modutils.py",
+   "sha256": "00b76090002626121e79a195d11a60d3c5860b88d3136490f0d8a6f02368a73a",
+   "triggers": [
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ]
+   ]
+  },
+  {
+   "unit": "104-0-C1",
+   "cand": 104,
+   "site": 0,
+   "op": "C1",
+   "exc": "ImportError",
+   "source": "pypi",
+   "module": "astroid.modutils",
+   "path": "astroid/modutils.py",
+   "function": "get_module_part",
+   "siteLines": [
+    428,
+    436
+   ],
+   "mutantFile": "src/104-0-C1/modutils.py",
+   "sha256": "b5a47270c9caeec8d8a6b42d97523849bcf9f07170456d2e1bd48b3bf8fa1bda",
+   "triggers": [
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ]
+   ]
+  },
+  {
+   "unit": "104-0-M1",
+   "cand": 104,
+   "site": 0,
+   "op": "M1",
+   "exc": "ImportError",
+   "source": "pypi",
+   "module": "astroid.modutils",
+   "path": "astroid/modutils.py",
+   "function": "get_module_part",
+   "siteLines": [
+    428,
+    436
+   ],
+   "mutantFile": "src/104-0-M1/modutils.py",
+   "sha256": "86c1d161cd1c61ab09267a110f1fc77488ff04ba7c4a79e9cf4ee76014f215e9",
+   "triggers": [
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ]
+   ]
+  },
+  {
+   "unit": "104-0-M2",
+   "cand": 104,
+   "site": 0,
+   "op": "M2",
+   "exc": "ImportError",
+   "source": "pypi",
+   "module": "astroid.modutils",
+   "path": "astroid/modutils.py",
+   "function": "get_module_part",
+   "siteLines": [
+    428,
+    436
+   ],
+   "mutantFile": "src/104-0-M2/modutils.py",
+   "sha256": "d70224b877bd5f21bfe088ef15ce5bc5a9b19e1c7a959903e49936a58ecae81f",
+   "triggers": [
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ]
+   ]
+  },
+  {
+   "unit": "104-0-M3",
+   "cand": 104,
+   "site": 0,
+   "op": "M3",
+   "exc": "ImportError",
+   "source": "pypi",
+   "module": "astroid.modutils",
+   "path": "astroid/modutils.py",
+   "function": "get_module_part",
+   "siteLines": [
+    428,
+    436
+   ],
+   "mutantFile": "src/104-0-M3/modutils.py",
+   "sha256": "7c30e0132709904d34208b0e560009eeae92470bdce0dd47344828ac3794130f",
+   "triggers": [
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ]
+   ]
+  },
+  {
+   "unit": "136-0-C0",
+   "cand": 136,
+   "site": 0,
+   "op": "C0",
+   "exc": "ValueError",
+   "source": "pypi",
+   "module": "packaging.tags",
+   "path": "packaging/tags.py",
+   "function": "parse_tag",
+   "siteLines": [
+    278,
+    286
+   ],
+   "mutantFile": "src/136-0-C0/tags.py",
+   "sha256": "0e717a082a79620d79cf0321b420df15593c4916fcda03c27cb9d82e07ef5d6e",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "'-1'"
+    ]
+   ]
+  },
+  {
+   "unit": "136-0-C1",
+   "cand": 136,
+   "site": 0,
+   "op": "C1",
+   "exc": "ValueError",
+   "source": "pypi",
+   "module": "packaging.tags",
+   "path": "packaging/tags.py",
+   "function": "parse_tag",
+   "siteLines": [
+    278,
+    286
+   ],
+   "mutantFile": "src/136-0-C1/tags.py",
+   "sha256": "74316bbe716fcaa1a750a3848a9f570a66d2ea8934d44e523b3f3456e80ffd87",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "'-1'"
+    ]
+   ]
+  },
+  {
+   "unit": "136-0-M1",
+   "cand": 136,
+   "site": 0,
+   "op": "M1",
+   "exc": "ValueError",
+   "source": "pypi",
+   "module": "packaging.tags",
+   "path": "packaging/tags.py",
+   "function": "parse_tag",
+   "siteLines": [
+    278,
+    286
+   ],
+   "mutantFile": "src/136-0-M1/tags.py",
+   "sha256": "ef6daffe06a3831cca1060ad79251d14efe72f1cd43f473378e32c97ab00d44c",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "'-1'"
+    ]
+   ]
+  },
+  {
+   "unit": "136-0-M2",
+   "cand": 136,
+   "site": 0,
+   "op": "M2",
+   "exc": "ValueError",
+   "source": "pypi",
+   "module": "packaging.tags",
+   "path": "packaging/tags.py",
+   "function": "parse_tag",
+   "siteLines": [
+    278,
+    286
+   ],
+   "mutantFile": "src/136-0-M2/tags.py",
+   "sha256": "66626e76256d98f8617f0b2fe71ad5788543a21c1034a97126b69c03fc66818f",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "'-1'"
+    ]
+   ]
+  },
+  {
+   "unit": "136-0-M3",
+   "cand": 136,
+   "site": 0,
+   "op": "M3",
+   "exc": "ValueError",
+   "source": "pypi",
+   "module": "packaging.tags",
+   "path": "packaging/tags.py",
+   "function": "parse_tag",
+   "siteLines": [
+    278,
+    286
+   ],
+   "mutantFile": "src/136-0-M3/tags.py",
+   "sha256": "550cfc4f5e84e0a01fd023e98c8775602dbb764508f46c2fbf4c740ea6c6f630",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "'-1'"
+    ]
+   ]
+  },
+  {
+   "unit": "136-1-C0",
+   "cand": 136,
+   "site": 1,
+   "op": "C0",
+   "exc": "ValueError",
+   "source": "pypi",
+   "module": "packaging.tags",
+   "path": "packaging/tags.py",
+   "function": "parse_tag",
+   "siteLines": [
+    298,
+    301
+   ],
+   "mutantFile": "src/136-1-C0/tags.py",
+   "sha256": "0e717a082a79620d79cf0321b420df15593c4916fcda03c27cb9d82e07ef5d6e",
+   "triggers": [
+    [
+     "'x'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ]
+   ]
+  },
+  {
+   "unit": "136-1-C1",
+   "cand": 136,
+   "site": 1,
+   "op": "C1",
+   "exc": "ValueError",
+   "source": "pypi",
+   "module": "packaging.tags",
+   "path": "packaging/tags.py",
+   "function": "parse_tag",
+   "siteLines": [
+    298,
+    301
+   ],
+   "mutantFile": "src/136-1-C1/tags.py",
+   "sha256": "342d904cad0a6c6b7a1154f5775036881fe29143956aaa38645dcf765d3a55c6",
+   "triggers": [
+    [
+     "'x'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ]
+   ]
+  },
+  {
+   "unit": "136-1-M1",
+   "cand": 136,
+   "site": 1,
+   "op": "M1",
+   "exc": "ValueError",
+   "source": "pypi",
+   "module": "packaging.tags",
+   "path": "packaging/tags.py",
+   "function": "parse_tag",
+   "siteLines": [
+    298,
+    301
+   ],
+   "mutantFile": "src/136-1-M1/tags.py",
+   "sha256": "32838f9b6fb8c2ca4d6de80ee824b240147183be960a45278dbb25f7610f066f",
+   "triggers": [
+    [
+     "'x'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ]
+   ]
+  },
+  {
+   "unit": "136-1-M2",
+   "cand": 136,
+   "site": 1,
+   "op": "M2",
+   "exc": "ValueError",
+   "source": "pypi",
+   "module": "packaging.tags",
+   "path": "packaging/tags.py",
+   "function": "parse_tag",
+   "siteLines": [
+    298,
+    301
+   ],
+   "mutantFile": "src/136-1-M2/tags.py",
+   "sha256": "92de41fd7e7bcb274081c6d042fa1a0725c49aee804062b3e2d90295f7f7ab15",
+   "triggers": [
+    [
+     "'x'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ]
+   ]
+  },
+  {
+   "unit": "136-1-M3",
+   "cand": 136,
+   "site": 1,
+   "op": "M3",
+   "exc": "ValueError",
+   "source": "pypi",
+   "module": "packaging.tags",
+   "path": "packaging/tags.py",
+   "function": "parse_tag",
+   "siteLines": [
+    298,
+    301
+   ],
+   "mutantFile": "src/136-1-M3/tags.py",
+   "sha256": "c2f149758461e4c9fe9beede48ec7988ebad3677da3fe130a09532c7c891c79f",
+   "triggers": [
+    [
+     "'x'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ]
+   ]
+  },
+  {
+   "unit": "154-0-C0",
+   "cand": 154,
+   "site": 0,
+   "op": "C0",
+   "exc": "PathAccessError",
+   "source": "pypi",
+   "module": "boltons.iterutils",
+   "path": "boltons/iterutils.py",
+   "function": "get_path",
+   "siteLines": [
+    1202,
+    1222
+   ],
+   "mutantFile": "src/154-0-C0/iterutils.py",
+   "sha256": "af19d2b7db93bef24b99b017e8e940b1b50e600cbfd5cc83380a44fe84c5fd89",
+   "triggers": [
+    [
+     "None",
+     "'x'"
+    ],
+    [
+     "0",
+     "'x'"
+    ],
+    [
+     "-1",
+     "'x'"
+    ],
+    [
+     "1",
+     "'x'"
+    ],
+    [
+     "2.5",
+     "'x'"
+    ],
+    [
+     "''",
+     "'x'"
+    ],
+    [
+     "'x'",
+     "'x'"
+    ],
+    [
+     "'-1'",
+     "'x'"
+    ],
+    [
+     "'a b'",
+     "'x'"
+    ],
+    [
+     "'\\x00'",
+     "'x'"
+    ],
+    [
+     "[]",
+     "'x'"
+    ],
+    [
+     "[1]",
+     "'x'"
+    ],
+    [
+     "{}",
+     "'x'"
+    ],
+    [
+     "{'a': 1}",
+     "'x'"
+    ],
+    [
+     "()",
+     "'x'"
+    ],
+    [
+     "b''",
+     "'x'"
+    ],
+    [
+     "b'\\xff'",
+     "'x'"
+    ],
+    [
+     "'x'",
+     "''"
+    ],
+    [
+     "'x'",
+     "'a b'"
+    ],
+    [
+     "'x'",
+     "'\\x00'"
+    ]
+   ]
+  },
+  {
+   "unit": "154-0-C1",
+   "cand": 154,
+   "site": 0,
+   "op": "C1",
+   "exc": "PathAccessError",
+   "source": "pypi",
+   "module": "boltons.iterutils",
+   "path": "boltons/iterutils.py",
+   "function": "get_path",
+   "siteLines": [
+    1202,
+    1222
+   ],
+   "mutantFile": "src/154-0-C1/iterutils.py",
+   "sha256": "92b570db317785bd66ebf7804f4a4f5d9efae9f16dab740904ad30f7fcd9ece6",
+   "triggers": [
+    [
+     "None",
+     "'x'"
+    ],
+    [
+     "0",
+     "'x'"
+    ],
+    [
+     "-1",
+     "'x'"
+    ],
+    [
+     "1",
+     "'x'"
+    ],
+    [
+     "2.5",
+     "'x'"
+    ],
+    [
+     "''",
+     "'x'"
+    ],
+    [
+     "'x'",
+     "'x'"
+    ],
+    [
+     "'-1'",
+     "'x'"
+    ],
+    [
+     "'a b'",
+     "'x'"
+    ],
+    [
+     "'\\x00'",
+     "'x'"
+    ],
+    [
+     "[]",
+     "'x'"
+    ],
+    [
+     "[1]",
+     "'x'"
+    ],
+    [
+     "{}",
+     "'x'"
+    ],
+    [
+     "{'a': 1}",
+     "'x'"
+    ],
+    [
+     "()",
+     "'x'"
+    ],
+    [
+     "b''",
+     "'x'"
+    ],
+    [
+     "b'\\xff'",
+     "'x'"
+    ],
+    [
+     "'x'",
+     "''"
+    ],
+    [
+     "'x'",
+     "'a b'"
+    ],
+    [
+     "'x'",
+     "'\\x00'"
+    ]
+   ]
+  },
+  {
+   "unit": "154-0-M1",
+   "cand": 154,
+   "site": 0,
+   "op": "M1",
+   "exc": "PathAccessError",
+   "source": "pypi",
+   "module": "boltons.iterutils",
+   "path": "boltons/iterutils.py",
+   "function": "get_path",
+   "siteLines": [
+    1202,
+    1222
+   ],
+   "mutantFile": "src/154-0-M1/iterutils.py",
+   "sha256": "19238983778889b9493356fc239f328e8e2fc790fe5c1855186a7beaeee01234",
+   "triggers": [
+    [
+     "None",
+     "'x'"
+    ],
+    [
+     "0",
+     "'x'"
+    ],
+    [
+     "-1",
+     "'x'"
+    ],
+    [
+     "1",
+     "'x'"
+    ],
+    [
+     "2.5",
+     "'x'"
+    ],
+    [
+     "''",
+     "'x'"
+    ],
+    [
+     "'x'",
+     "'x'"
+    ],
+    [
+     "'-1'",
+     "'x'"
+    ],
+    [
+     "'a b'",
+     "'x'"
+    ],
+    [
+     "'\\x00'",
+     "'x'"
+    ],
+    [
+     "[]",
+     "'x'"
+    ],
+    [
+     "[1]",
+     "'x'"
+    ],
+    [
+     "{}",
+     "'x'"
+    ],
+    [
+     "{'a': 1}",
+     "'x'"
+    ],
+    [
+     "()",
+     "'x'"
+    ],
+    [
+     "b''",
+     "'x'"
+    ],
+    [
+     "b'\\xff'",
+     "'x'"
+    ],
+    [
+     "'x'",
+     "''"
+    ],
+    [
+     "'x'",
+     "'a b'"
+    ],
+    [
+     "'x'",
+     "'\\x00'"
+    ]
+   ]
+  },
+  {
+   "unit": "154-0-M2",
+   "cand": 154,
+   "site": 0,
+   "op": "M2",
+   "exc": "PathAccessError",
+   "source": "pypi",
+   "module": "boltons.iterutils",
+   "path": "boltons/iterutils.py",
+   "function": "get_path",
+   "siteLines": [
+    1202,
+    1222
+   ],
+   "mutantFile": "src/154-0-M2/iterutils.py",
+   "sha256": "869eaea44aaf630b291586c4249abbf2816e08060eb99177b95d606fa10131d8",
+   "triggers": [
+    [
+     "None",
+     "'x'"
+    ],
+    [
+     "0",
+     "'x'"
+    ],
+    [
+     "-1",
+     "'x'"
+    ],
+    [
+     "1",
+     "'x'"
+    ],
+    [
+     "2.5",
+     "'x'"
+    ],
+    [
+     "''",
+     "'x'"
+    ],
+    [
+     "'x'",
+     "'x'"
+    ],
+    [
+     "'-1'",
+     "'x'"
+    ],
+    [
+     "'a b'",
+     "'x'"
+    ],
+    [
+     "'\\x00'",
+     "'x'"
+    ],
+    [
+     "[]",
+     "'x'"
+    ],
+    [
+     "[1]",
+     "'x'"
+    ],
+    [
+     "{}",
+     "'x'"
+    ],
+    [
+     "{'a': 1}",
+     "'x'"
+    ],
+    [
+     "()",
+     "'x'"
+    ],
+    [
+     "b''",
+     "'x'"
+    ],
+    [
+     "b'\\xff'",
+     "'x'"
+    ],
+    [
+     "'x'",
+     "''"
+    ],
+    [
+     "'x'",
+     "'a b'"
+    ],
+    [
+     "'x'",
+     "'\\x00'"
+    ]
+   ]
+  },
+  {
+   "unit": "154-0-M3",
+   "cand": 154,
+   "site": 0,
+   "op": "M3",
+   "exc": "PathAccessError",
+   "source": "pypi",
+   "module": "boltons.iterutils",
+   "path": "boltons/iterutils.py",
+   "function": "get_path",
+   "siteLines": [
+    1202,
+    1222
+   ],
+   "mutantFile": "src/154-0-M3/iterutils.py",
+   "sha256": "0e4788b137001be1e9fa6188619a709df4b186ae5c7ffe0d2db0719bfbd3f06b",
+   "triggers": [
+    [
+     "None",
+     "'x'"
+    ],
+    [
+     "0",
+     "'x'"
+    ],
+    [
+     "-1",
+     "'x'"
+    ],
+    [
+     "1",
+     "'x'"
+    ],
+    [
+     "2.5",
+     "'x'"
+    ],
+    [
+     "''",
+     "'x'"
+    ],
+    [
+     "'x'",
+     "'x'"
+    ],
+    [
+     "'-1'",
+     "'x'"
+    ],
+    [
+     "'a b'",
+     "'x'"
+    ],
+    [
+     "'\\x00'",
+     "'x'"
+    ],
+    [
+     "[]",
+     "'x'"
+    ],
+    [
+     "[1]",
+     "'x'"
+    ],
+    [
+     "{}",
+     "'x'"
+    ],
+    [
+     "{'a': 1}",
+     "'x'"
+    ],
+    [
+     "()",
+     "'x'"
+    ],
+    [
+     "b''",
+     "'x'"
+    ],
+    [
+     "b'\\xff'",
+     "'x'"
+    ],
+    [
+     "'x'",
+     "''"
+    ],
+    [
+     "'x'",
+     "'a b'"
+    ],
+    [
+     "'x'",
+     "'\\x00'"
+    ]
+   ]
+  },
+  {
+   "unit": "158-0-C0",
+   "cand": 158,
+   "site": 0,
+   "op": "C0",
+   "exc": "ValueError",
+   "source": "pypi",
+   "module": "boltons.strutils",
+   "path": "boltons/strutils.py",
+   "function": "is_ascii",
+   "siteLines": [
+    476,
+    487
+   ],
+   "mutantFile": "src/158-0-C0/strutils.py",
+   "sha256": "18fd72075e4e2d65813d1bda222dcd3c68f70c3f4b468e34dfd42cd243f8951f",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "0"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "()"
+    ]
+   ]
+  },
+  {
+   "unit": "158-0-C1",
+   "cand": 158,
+   "site": 0,
+   "op": "C1",
+   "exc": "ValueError",
+   "source": "pypi",
+   "module": "boltons.strutils",
+   "path": "boltons/strutils.py",
+   "function": "is_ascii",
+   "siteLines": [
+    476,
+    487
+   ],
+   "mutantFile": "src/158-0-C1/strutils.py",
+   "sha256": "f6ac9ab919828d33178da85efa1cca018ac946aacbd702e755e02fb17606f7e5",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "0"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "()"
+    ]
+   ]
+  },
+  {
+   "unit": "158-0-M1",
+   "cand": 158,
+   "site": 0,
+   "op": "M1",
+   "exc": "ValueError",
+   "source": "pypi",
+   "module": "boltons.strutils",
+   "path": "boltons/strutils.py",
+   "function": "is_ascii",
+   "siteLines": [
+    476,
+    487
+   ],
+   "mutantFile": "src/158-0-M1/strutils.py",
+   "sha256": "1925d6a22a7e07ee4d7b1da46a4698a5f45e708850781c38213dd8de529c9217",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "0"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "()"
+    ]
+   ]
+  },
+  {
+   "unit": "158-0-M2",
+   "cand": 158,
+   "site": 0,
+   "op": "M2",
+   "exc": "ValueError",
+   "source": "pypi",
+   "module": "boltons.strutils",
+   "path": "boltons/strutils.py",
+   "function": "is_ascii",
+   "siteLines": [
+    476,
+    487
+   ],
+   "mutantFile": "src/158-0-M2/strutils.py",
+   "sha256": "fe57ea0bf385a7c1ffa4fecd8750acac0a73eed0ea2bfad5c68755a12b5f628f",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "0"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "()"
+    ]
+   ]
+  },
+  {
+   "unit": "158-0-M3",
+   "cand": 158,
+   "site": 0,
+   "op": "M3",
+   "exc": "ValueError",
+   "source": "pypi",
+   "module": "boltons.strutils",
+   "path": "boltons/strutils.py",
+   "function": "is_ascii",
+   "siteLines": [
+    476,
+    487
+   ],
+   "mutantFile": "src/158-0-M3/strutils.py",
+   "sha256": "b196f05c1b4699dd396909575002408bfc7e5c51da829de30e43e1a71a605ad2",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "0"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "()"
+    ]
+   ]
+  },
+  {
+   "unit": "170-0-C0",
+   "cand": 170,
+   "site": 0,
+   "op": "C0",
+   "exc": "TypeError",
+   "source": "pypi",
+   "module": "face.middleware",
+   "path": "face/middleware.py",
+   "function": "check_middleware",
+   "siteLines": [
+    267,
+    268
+   ],
+   "mutantFile": "src/170-0-C0/middleware.py",
+   "sha256": "e0f819698a2f6d41d16f8cc96726830f49caf28894dd0a73fd3abcea6bc6865e",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "0"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "170-0-C1",
+   "cand": 170,
+   "site": 0,
+   "op": "C1",
+   "exc": "TypeError",
+   "source": "pypi",
+   "module": "face.middleware",
+   "path": "face/middleware.py",
+   "function": "check_middleware",
+   "siteLines": [
+    267,
+    268
+   ],
+   "mutantFile": "src/170-0-C1/middleware.py",
+   "sha256": "8d198376875e184d9df5403e6e922396609e68988ddd2eb1b215d77d07370f50",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "0"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "170-0-M1",
+   "cand": 170,
+   "site": 0,
+   "op": "M1",
+   "exc": "TypeError",
+   "source": "pypi",
+   "module": "face.middleware",
+   "path": "face/middleware.py",
+   "function": "check_middleware",
+   "siteLines": [
+    267,
+    268
+   ],
+   "mutantFile": "src/170-0-M1/middleware.py",
+   "sha256": "d197dd85d64307a05b3a1e7d77066d1f598fc6465c2cd41ddcf9decfe2eb9496",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "0"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "170-0-M2",
+   "cand": 170,
+   "site": 0,
+   "op": "M2",
+   "exc": "TypeError",
+   "source": "pypi",
+   "module": "face.middleware",
+   "path": "face/middleware.py",
+   "function": "check_middleware",
+   "siteLines": [
+    267,
+    268
+   ],
+   "mutantFile": "src/170-0-M2/middleware.py",
+   "sha256": "92a51ed56a93332c3c0a16732fd6abdf2887c816d7fb27a9e476383dd2164dc8",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "0"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "170-0-M3",
+   "cand": 170,
+   "site": 0,
+   "op": "M3",
+   "exc": "TypeError",
+   "source": "pypi",
+   "module": "face.middleware",
+   "path": "face/middleware.py",
+   "function": "check_middleware",
+   "siteLines": [
+    267,
+    268
+   ],
+   "mutantFile": "src/170-0-M3/middleware.py",
+   "sha256": "79c1c7a0e0da23be973646aa063d628e8c992e228c579db0a4c8df4386b35ad5",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "0"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "183-0-C0",
+   "cand": 183,
+   "site": 0,
+   "op": "C0",
+   "exc": "NotImplementedError",
+   "source": "pypi",
+   "module": "idna.compat",
+   "path": "idna/compat.py",
+   "function": "nameprep",
+   "siteLines": [
+    43,
+    43
+   ],
+   "mutantFile": "src/183-0-C0/compat.py",
+   "sha256": "4ff7995ce52dd1be5381ae7a70fc9b42ef420982b41532b599d88f6fdea76bc0",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "0"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "183-0-C1",
+   "cand": 183,
+   "site": 0,
+   "op": "C1",
+   "exc": "NotImplementedError",
+   "source": "pypi",
+   "module": "idna.compat",
+   "path": "idna/compat.py",
+   "function": "nameprep",
+   "siteLines": [
+    43,
+    43
+   ],
+   "mutantFile": "src/183-0-C1/compat.py",
+   "sha256": "50cb5bdf3b44582310793949934d604cd8440a326727a5f1a0d071e4a25b0d5b",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "0"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "183-0-M1",
+   "cand": 183,
+   "site": 0,
+   "op": "M1",
+   "exc": "NotImplementedError",
+   "source": "pypi",
+   "module": "idna.compat",
+   "path": "idna/compat.py",
+   "function": "nameprep",
+   "siteLines": [
+    43,
+    43
+   ],
+   "mutantFile": "src/183-0-M1/compat.py",
+   "sha256": "74026c17e65fd2dab93fe3ebef4780990a05fa886e2a4cec0bf2b5bb88820812",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "0"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "183-0-M2",
+   "cand": 183,
+   "site": 0,
+   "op": "M2",
+   "exc": "NotImplementedError",
+   "source": "pypi",
+   "module": "idna.compat",
+   "path": "idna/compat.py",
+   "function": "nameprep",
+   "siteLines": [
+    43,
+    43
+   ],
+   "mutantFile": "src/183-0-M2/compat.py",
+   "sha256": "f76ea61844227f953fbb3c12c4aad01354670f203c95c62ceadb488510b6e1f8",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "0"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "183-0-M3",
+   "cand": 183,
+   "site": 0,
+   "op": "M3",
+   "exc": "NotImplementedError",
+   "source": "pypi",
+   "module": "idna.compat",
+   "path": "idna/compat.py",
+   "function": "nameprep",
+   "siteLines": [
+    43,
+    43
+   ],
+   "mutantFile": "src/183-0-M3/compat.py",
+   "sha256": "464044cc505bb40a8adaf37a07eeea50c30a4fcdd599d65cdef797ced18a7b1d",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "0"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "186-0-C0",
+   "cand": 186,
+   "site": 0,
+   "op": "C0",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "check_hyphen_ok",
+   "siteLines": [
+    322,
+    323
+   ],
+   "mutantFile": "src/186-0-C0/core.py",
+   "sha256": "3dd4c3ffee4ff223207fac65f3812a1e6895ae8ad1e7a6ed60115768f3551520",
+   "triggers": [
+    [
+     "'-1'"
+    ]
+   ]
+  },
+  {
+   "unit": "186-0-C1",
+   "cand": 186,
+   "site": 0,
+   "op": "C1",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "check_hyphen_ok",
+   "siteLines": [
+    322,
+    323
+   ],
+   "mutantFile": "src/186-0-C1/core.py",
+   "sha256": "a54d3048945eb72b797f6bbf6243a6a8523ef6c800f836ef9f42bc23534cb0ef",
+   "triggers": [
+    [
+     "'-1'"
+    ]
+   ]
+  },
+  {
+   "unit": "186-0-M1",
+   "cand": 186,
+   "site": 0,
+   "op": "M1",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "check_hyphen_ok",
+   "siteLines": [
+    322,
+    323
+   ],
+   "mutantFile": "src/186-0-M1/core.py",
+   "sha256": "366c3e96377e6ff1c6cb2553028777412558e58aca080eeb2c13f0bd560b62a2",
+   "triggers": [
+    [
+     "'-1'"
+    ]
+   ]
+  },
+  {
+   "unit": "186-0-M2",
+   "cand": 186,
+   "site": 0,
+   "op": "M2",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "check_hyphen_ok",
+   "siteLines": [
+    322,
+    323
+   ],
+   "mutantFile": "src/186-0-M2/core.py",
+   "sha256": "ee6ee8408bf483a2e48e4437e8f3e451ab2c9e28a7eca7c99f169f868fc49111",
+   "triggers": [
+    [
+     "'-1'"
+    ]
+   ]
+  },
+  {
+   "unit": "186-0-M3",
+   "cand": 186,
+   "site": 0,
+   "op": "M3",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "check_hyphen_ok",
+   "siteLines": [
+    322,
+    323
+   ],
+   "mutantFile": "src/186-0-M3/core.py",
+   "sha256": "002ae3f95f3330ecc05e45c04d9e400a7edf13481a425e000b7a69fead132210",
+   "triggers": [
+    [
+     "'-1'"
+    ]
+   ]
+  },
+  {
+   "unit": "190-0-C0",
+   "cand": 190,
+   "site": 0,
+   "op": "C0",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "check_label",
+   "siteLines": [
+    462,
+    466
+   ],
+   "mutantFile": "src/190-0-C0/core.py",
+   "sha256": "3dd4c3ffee4ff223207fac65f3812a1e6895ae8ad1e7a6ed60115768f3551520",
+   "triggers": [
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "190-0-C1",
+   "cand": 190,
+   "site": 0,
+   "op": "C1",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "check_label",
+   "siteLines": [
+    462,
+    466
+   ],
+   "mutantFile": "src/190-0-C1/core.py",
+   "sha256": "2a53922994e32d9697430465580923a04e877d40cb66aca20c07568ae4d3354c",
+   "triggers": [
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "190-0-M1",
+   "cand": 190,
+   "site": 0,
+   "op": "M1",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "check_label",
+   "siteLines": [
+    462,
+    466
+   ],
+   "mutantFile": "src/190-0-M1/core.py",
+   "sha256": "674f935725b319b89d6b019cd8b35b01bc0c9b21731e37593716406830c6e636",
+   "triggers": [
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "190-0-M2",
+   "cand": 190,
+   "site": 0,
+   "op": "M2",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "check_label",
+   "siteLines": [
+    462,
+    466
+   ],
+   "mutantFile": "src/190-0-M2/core.py",
+   "sha256": "f77567a223c268a76d8a88e37be03c0cc4b289b3fd66437933f99892b439dd70",
+   "triggers": [
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "190-0-M3",
+   "cand": 190,
+   "site": 0,
+   "op": "M3",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "check_label",
+   "siteLines": [
+    462,
+    466
+   ],
+   "mutantFile": "src/190-0-M3/core.py",
+   "sha256": "b74c49d1fb5a6a089511a7fef90122c7e990aceea64e56251d487163dab5d490",
+   "triggers": [
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "190-1-C0",
+   "cand": 190,
+   "site": 1,
+   "op": "C0",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "check_label",
+   "siteLines": [
+    467,
+    468
+   ],
+   "mutantFile": "src/190-1-C0/core.py",
+   "sha256": "3dd4c3ffee4ff223207fac65f3812a1e6895ae8ad1e7a6ed60115768f3551520",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ]
+   ]
+  },
+  {
+   "unit": "190-1-C1",
+   "cand": 190,
+   "site": 1,
+   "op": "C1",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "check_label",
+   "siteLines": [
+    467,
+    468
+   ],
+   "mutantFile": "src/190-1-C1/core.py",
+   "sha256": "097e5272994646d553752ca0df9912653331d80f641d5cc8103c90d095480a61",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ]
+   ]
+  },
+  {
+   "unit": "190-1-M1",
+   "cand": 190,
+   "site": 1,
+   "op": "M1",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "check_label",
+   "siteLines": [
+    467,
+    468
+   ],
+   "mutantFile": "src/190-1-M1/core.py",
+   "sha256": "7870526daee903b0a31653940ef60bf9b85e2108d9a3e45e20bf4f2d6c35a119",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ]
+   ]
+  },
+  {
+   "unit": "190-1-M2",
+   "cand": 190,
+   "site": 1,
+   "op": "M2",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "check_label",
+   "siteLines": [
+    467,
+    468
+   ],
+   "mutantFile": "src/190-1-M2/core.py",
+   "sha256": "1004e46388de942fc0efa0af2ed4f7e28c1952af05d06faaa8189aa03a12e771",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ]
+   ]
+  },
+  {
+   "unit": "190-1-M3",
+   "cand": 190,
+   "site": 1,
+   "op": "M3",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "check_label",
+   "siteLines": [
+    467,
+    468
+   ],
+   "mutantFile": "src/190-1-M3/core.py",
+   "sha256": "d6445627f0cc1aea069291c87d9fa51c2971ac0b0dcff2603464116ac9fc89c2",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ]
+   ]
+  },
+  {
+   "unit": "190-2-C0",
+   "cand": 190,
+   "site": 2,
+   "op": "C0",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "check_label",
+   "siteLines": [
+    477,
+    477
+   ],
+   "mutantFile": "src/190-2-C0/core.py",
+   "sha256": "3dd4c3ffee4ff223207fac65f3812a1e6895ae8ad1e7a6ed60115768f3551520",
+   "triggers": [
+    [
+     "'-1'"
+    ]
+   ]
+  },
+  {
+   "unit": "190-2-C1",
+   "cand": 190,
+   "site": 2,
+   "op": "C1",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "check_label",
+   "siteLines": [
+    477,
+    477
+   ],
+   "mutantFile": "src/190-2-C1/core.py",
+   "sha256": "588afc76da3e0c7ef254a8a0e27eb17d1203c044c6456d3f9372875c9cbbd000",
+   "triggers": [
+    [
+     "'-1'"
+    ]
+   ]
+  },
+  {
+   "unit": "190-2-M1",
+   "cand": 190,
+   "site": 2,
+   "op": "M1",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "check_label",
+   "siteLines": [
+    477,
+    477
+   ],
+   "mutantFile": "src/190-2-M1/core.py",
+   "sha256": "7542db3c2589536329c45891a6001ba19ca4503e12f5d988ab7ee40f31236a04",
+   "triggers": [
+    [
+     "'-1'"
+    ]
+   ]
+  },
+  {
+   "unit": "190-2-M2",
+   "cand": 190,
+   "site": 2,
+   "op": "M2",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "check_label",
+   "siteLines": [
+    477,
+    477
+   ],
+   "mutantFile": "src/190-2-M2/core.py",
+   "sha256": "9bb0189c07d1a48e1c7461d0f3f14239b9e0c9f936e5457d849ab67a518a866c",
+   "triggers": [
+    [
+     "'-1'"
+    ]
+   ]
+  },
+  {
+   "unit": "190-2-M3",
+   "cand": 190,
+   "site": 2,
+   "op": "M3",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "check_label",
+   "siteLines": [
+    477,
+    477
+   ],
+   "mutantFile": "src/190-2-M3/core.py",
+   "sha256": "6c746c2f06db50a4fde83471f438ca37595f1dffafdf55b2bf420bc0957eccff",
+   "triggers": [
+    [
+     "'-1'"
+    ]
+   ]
+  },
+  {
+   "unit": "190-3-C0",
+   "cand": 190,
+   "site": 3,
+   "op": "C0",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "check_label",
+   "siteLines": [
+    480,
+    519
+   ],
+   "mutantFile": "src/190-3-C0/core.py",
+   "sha256": "3dd4c3ffee4ff223207fac65f3812a1e6895ae8ad1e7a6ed60115768f3551520",
+   "triggers": [
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ]
+   ]
+  },
+  {
+   "unit": "190-3-C1",
+   "cand": 190,
+   "site": 3,
+   "op": "C1",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "check_label",
+   "siteLines": [
+    480,
+    519
+   ],
+   "mutantFile": "src/190-3-C1/core.py",
+   "sha256": "77eec271782b374a69da7e197d7668d78a937f81902d0ebcfde6a45b7dee7a68",
+   "triggers": [
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ]
+   ]
+  },
+  {
+   "unit": "190-3-M1",
+   "cand": 190,
+   "site": 3,
+   "op": "M1",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "check_label",
+   "siteLines": [
+    480,
+    519
+   ],
+   "mutantFile": "src/190-3-M1/core.py",
+   "sha256": "40449a17b17e4f8f0393072f2522a4081253cbbc78619dddc59044b010415cc9",
+   "triggers": [
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ]
+   ]
+  },
+  {
+   "unit": "190-3-M2",
+   "cand": 190,
+   "site": 3,
+   "op": "M2",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "check_label",
+   "siteLines": [
+    480,
+    519
+   ],
+   "mutantFile": "src/190-3-M2/core.py",
+   "sha256": "895e21a56d499d0365758f8c5864b88d13f540f0a18b1b841e0e4d12fe3aef1d",
+   "triggers": [
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ]
+   ]
+  },
+  {
+   "unit": "190-3-M3",
+   "cand": 190,
+   "site": 3,
+   "op": "M3",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "check_label",
+   "siteLines": [
+    480,
+    519
+   ],
+   "mutantFile": "src/190-3-M3/core.py",
+   "sha256": "fb3e8d22488513d290b0253a3437e5b3bae5e0dbacfdccd3ff401ffbc29e83bd",
+   "triggers": [
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ]
+   ]
+  },
+  {
+   "unit": "191-0-C0",
+   "cand": 191,
+   "site": 0,
+   "op": "C0",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "alabel",
+   "siteLines": [
+    539,
+    547
+   ],
+   "mutantFile": "src/191-0-C0/core.py",
+   "sha256": "3dd4c3ffee4ff223207fac65f3812a1e6895ae8ad1e7a6ed60115768f3551520",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ]
+   ]
+  },
+  {
+   "unit": "191-0-C1",
+   "cand": 191,
+   "site": 0,
+   "op": "C1",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "alabel",
+   "siteLines": [
+    539,
+    547
+   ],
+   "mutantFile": "src/191-0-C1/core.py",
+   "sha256": "38de0c8360fcf6fd6a90c91fec750f398ee0532fa9be7561cb39b467ad368567",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ]
+   ]
+  },
+  {
+   "unit": "191-0-M1",
+   "cand": 191,
+   "site": 0,
+   "op": "M1",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "alabel",
+   "siteLines": [
+    539,
+    547
+   ],
+   "mutantFile": "src/191-0-M1/core.py",
+   "sha256": "ce68ec22a06d128d4d7fb18d0beb549647ca421faff13b92667d7ef1a94cc828",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ]
+   ]
+  },
+  {
+   "unit": "191-0-M2",
+   "cand": 191,
+   "site": 0,
+   "op": "M2",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "alabel",
+   "siteLines": [
+    539,
+    547
+   ],
+   "mutantFile": "src/191-0-M2/core.py",
+   "sha256": "bc327ac80c995b110c84c45770ef33b5db5b08e41dc09572e083f18659e0a0e6",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ]
+   ]
+  },
+  {
+   "unit": "191-0-M3",
+   "cand": 191,
+   "site": 0,
+   "op": "M3",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "alabel",
+   "siteLines": [
+    539,
+    547
+   ],
+   "mutantFile": "src/191-0-M3/core.py",
+   "sha256": "8f9dde33d7e2d5e1a58377a8e6ee878f0ec58a1506c7108786761f7ba623e6ec",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ]
+   ]
+  },
+  {
+   "unit": "192-0-C0",
+   "cand": 192,
+   "site": 0,
+   "op": "C0",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "ulabel",
+   "siteLines": [
+    574,
+    583
+   ],
+   "mutantFile": "src/192-0-C0/core.py",
+   "sha256": "3dd4c3ffee4ff223207fac65f3812a1e6895ae8ad1e7a6ed60115768f3551520",
+   "triggers": [
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "192-0-C1",
+   "cand": 192,
+   "site": 0,
+   "op": "C1",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "ulabel",
+   "siteLines": [
+    574,
+    583
+   ],
+   "mutantFile": "src/192-0-C1/core.py",
+   "sha256": "d959176cfe8ed36aec80c2e79517f2f3b319b78ac02b3d18846c4bbc3b45f338",
+   "triggers": [
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "192-0-M1",
+   "cand": 192,
+   "site": 0,
+   "op": "M1",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "ulabel",
+   "siteLines": [
+    574,
+    583
+   ],
+   "mutantFile": "src/192-0-M1/core.py",
+   "sha256": "368e2077a0486b7a872a2e121473ba7da7eb7a9b4acb94e108d3c6aa955c32c6",
+   "triggers": [
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "192-0-M2",
+   "cand": 192,
+   "site": 0,
+   "op": "M2",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "ulabel",
+   "siteLines": [
+    574,
+    583
+   ],
+   "mutantFile": "src/192-0-M2/core.py",
+   "sha256": "2f304f576a41111d95db18efaf64897dc4616c8ef0540e3626eb7f52c466334d",
+   "triggers": [
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "192-0-M3",
+   "cand": 192,
+   "site": 0,
+   "op": "M3",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "ulabel",
+   "siteLines": [
+    574,
+    583
+   ],
+   "mutantFile": "src/192-0-M3/core.py",
+   "sha256": "dcc25cdcc7b746f765eaba39efeab299a08616bbc85528d6da15108a8d925afe",
+   "triggers": [
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "192-1-C0",
+   "cand": 192,
+   "site": 1,
+   "op": "C0",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "ulabel",
+   "siteLines": [
+    586,
+    594
+   ],
+   "mutantFile": "src/192-1-C0/core.py",
+   "sha256": "3dd4c3ffee4ff223207fac65f3812a1e6895ae8ad1e7a6ed60115768f3551520",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "b''"
+    ]
+   ]
+  },
+  {
+   "unit": "192-1-C1",
+   "cand": 192,
+   "site": 1,
+   "op": "C1",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "ulabel",
+   "siteLines": [
+    586,
+    594
+   ],
+   "mutantFile": "src/192-1-C1/core.py",
+   "sha256": "7ab9b3f37a0193711aaa3093372632ee596b7233fac30dc40bf11387c630cc3c",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "b''"
+    ]
+   ]
+  },
+  {
+   "unit": "192-1-M1",
+   "cand": 192,
+   "site": 1,
+   "op": "M1",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "ulabel",
+   "siteLines": [
+    586,
+    594
+   ],
+   "mutantFile": "src/192-1-M1/core.py",
+   "sha256": "b5b449933e458ecaecd2f80ea10f21d464f60969255ae94c3814e97e41c7ccd4",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "b''"
+    ]
+   ]
+  },
+  {
+   "unit": "192-1-M2",
+   "cand": 192,
+   "site": 1,
+   "op": "M2",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "ulabel",
+   "siteLines": [
+    586,
+    594
+   ],
+   "mutantFile": "src/192-1-M2/core.py",
+   "sha256": "e46350dac5cb1e52ce66481462101fa6da745f4ee32158d1ef670e3f5c3c57de",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "b''"
+    ]
+   ]
+  },
+  {
+   "unit": "192-1-M3",
+   "cand": 192,
+   "site": 1,
+   "op": "M3",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "ulabel",
+   "siteLines": [
+    586,
+    594
+   ],
+   "mutantFile": "src/192-1-M3/core.py",
+   "sha256": "63d5fd8ba0a81b1b19bcb6d6e6a7dc28111fe31029237a56f5d48d66287a1a87",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "b''"
+    ]
+   ]
+  },
+  {
+   "unit": "193-0-C0",
+   "cand": 193,
+   "site": 0,
+   "op": "C0",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "uts46_remap",
+   "siteLines": [
+    666,
+    672
+   ],
+   "mutantFile": "src/193-0-C0/core.py",
+   "sha256": "3dd4c3ffee4ff223207fac65f3812a1e6895ae8ad1e7a6ed60115768f3551520",
+   "triggers": [
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ]
+   ]
+  },
+  {
+   "unit": "193-0-C1",
+   "cand": 193,
+   "site": 0,
+   "op": "C1",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "uts46_remap",
+   "siteLines": [
+    666,
+    672
+   ],
+   "mutantFile": "src/193-0-C1/core.py",
+   "sha256": "a9e278069e74e74f10fefd8caa78dc52480a782da69e9efdf8a8eaa4ed4bd418",
+   "triggers": [
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ]
+   ]
+  },
+  {
+   "unit": "193-0-M1",
+   "cand": 193,
+   "site": 0,
+   "op": "M1",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "uts46_remap",
+   "siteLines": [
+    666,
+    672
+   ],
+   "mutantFile": "src/193-0-M1/core.py",
+   "sha256": "d9e604d92c80216b2332cf38dc064f85deee6d226779abdc7a3f5d696059da9c",
+   "triggers": [
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ]
+   ]
+  },
+  {
+   "unit": "193-0-M2",
+   "cand": 193,
+   "site": 0,
+   "op": "M2",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "uts46_remap",
+   "siteLines": [
+    666,
+    672
+   ],
+   "mutantFile": "src/193-0-M2/core.py",
+   "sha256": "6b657b372d71c2ba488dd8b8a7339b78ff83ff620715b1bf6abc0e9963b63fb2",
+   "triggers": [
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ]
+   ]
+  },
+  {
+   "unit": "193-0-M3",
+   "cand": 193,
+   "site": 0,
+   "op": "M3",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "uts46_remap",
+   "siteLines": [
+    666,
+    672
+   ],
+   "mutantFile": "src/193-0-M3/core.py",
+   "sha256": "650c50c9360191a7565ec5bf1645127114f7e73e205a97191f031f20f6d8a411",
+   "triggers": [
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ]
+   ]
+  },
+  {
+   "unit": "194-0-C0",
+   "cand": 194,
+   "site": 0,
+   "op": "C0",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "encode",
+   "siteLines": [
+    762,
+    768
+   ],
+   "mutantFile": "src/194-0-C0/core.py",
+   "sha256": "3dd4c3ffee4ff223207fac65f3812a1e6895ae8ad1e7a6ed60115768f3551520",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "0"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "194-0-C1",
+   "cand": 194,
+   "site": 0,
+   "op": "C1",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "encode",
+   "siteLines": [
+    762,
+    768
+   ],
+   "mutantFile": "src/194-0-C1/core.py",
+   "sha256": "5534aa7d2a2fdbf5c24c79f934c853c5a2dc464ffd433b09b18c48466ea11608",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "0"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "194-0-M1",
+   "cand": 194,
+   "site": 0,
+   "op": "M1",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "encode",
+   "siteLines": [
+    762,
+    768
+   ],
+   "mutantFile": "src/194-0-M1/core.py",
+   "sha256": "5e24f80b744721dbe691329acdee93edfd07e856bfa72d3714a96916990278a0",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "0"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "194-0-M2",
+   "cand": 194,
+   "site": 0,
+   "op": "M2",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "encode",
+   "siteLines": [
+    762,
+    768
+   ],
+   "mutantFile": "src/194-0-M2/core.py",
+   "sha256": "54186b65e931b1a6522258ea967fb49ff1bcdc3e0842b343b3aa1f2debb11a70",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "0"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "194-0-M3",
+   "cand": 194,
+   "site": 0,
+   "op": "M3",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "encode",
+   "siteLines": [
+    762,
+    768
+   ],
+   "mutantFile": "src/194-0-M3/core.py",
+   "sha256": "74372369f62d40c2401739bbbcb43f190daf2ba6cd0af881c1d597a5b2d691fa",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "0"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "194-1-C0",
+   "cand": 194,
+   "site": 1,
+   "op": "C0",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "encode",
+   "siteLines": [
+    780,
+    781
+   ],
+   "mutantFile": "src/194-1-C0/core.py",
+   "sha256": "3dd4c3ffee4ff223207fac65f3812a1e6895ae8ad1e7a6ed60115768f3551520",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "b''"
+    ]
+   ]
+  },
+  {
+   "unit": "194-1-C1",
+   "cand": 194,
+   "site": 1,
+   "op": "C1",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "encode",
+   "siteLines": [
+    780,
+    781
+   ],
+   "mutantFile": "src/194-1-C1/core.py",
+   "sha256": "30719572c1f39377605a0dd1713bc0bbd87a901dec3eb022d29fd4c746c4c22d",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "b''"
+    ]
+   ]
+  },
+  {
+   "unit": "194-1-M1",
+   "cand": 194,
+   "site": 1,
+   "op": "M1",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "encode",
+   "siteLines": [
+    780,
+    781
+   ],
+   "mutantFile": "src/194-1-M1/core.py",
+   "sha256": "b78612c13db7c8d190ae24029f6f2eae3964ca2150b3695e4e1cc101091f030f",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "b''"
+    ]
+   ]
+  },
+  {
+   "unit": "194-1-M2",
+   "cand": 194,
+   "site": 1,
+   "op": "M2",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "encode",
+   "siteLines": [
+    780,
+    781
+   ],
+   "mutantFile": "src/194-1-M2/core.py",
+   "sha256": "ea3b9fedaade512e287c8bdc9abe5391e5b7e0fe8a5190377583abd883126e1b",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "b''"
+    ]
+   ]
+  },
+  {
+   "unit": "194-1-M3",
+   "cand": 194,
+   "site": 1,
+   "op": "M3",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "encode",
+   "siteLines": [
+    780,
+    781
+   ],
+   "mutantFile": "src/194-1-M3/core.py",
+   "sha256": "d62cf9f5e0b006a165d7047981a49cce4868650f5c5356587137b915ca8172a1",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "b''"
+    ]
+   ]
+  },
+  {
+   "unit": "194-2-C0",
+   "cand": 194,
+   "site": 2,
+   "op": "C0",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "encode",
+   "siteLines": [
+    785,
+    790
+   ],
+   "mutantFile": "src/194-2-C0/core.py",
+   "sha256": "3dd4c3ffee4ff223207fac65f3812a1e6895ae8ad1e7a6ed60115768f3551520",
+   "triggers": [
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ]
+   ]
+  },
+  {
+   "unit": "194-2-C1",
+   "cand": 194,
+   "site": 2,
+   "op": "C1",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "encode",
+   "siteLines": [
+    785,
+    790
+   ],
+   "mutantFile": "src/194-2-C1/core.py",
+   "sha256": "30c4739e9a129a78d2733ba39eeb778c8b6b70e5928c1ee0f27ed05da0555d05",
+   "triggers": [
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ]
+   ]
+  },
+  {
+   "unit": "194-2-M1",
+   "cand": 194,
+   "site": 2,
+   "op": "M1",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "encode",
+   "siteLines": [
+    785,
+    790
+   ],
+   "mutantFile": "src/194-2-M1/core.py",
+   "sha256": "b4c8ad8df6d8a7739eccf706b4084ec32267927ab7a62f0aace11449add01864",
+   "triggers": [
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ]
+   ]
+  },
+  {
+   "unit": "194-2-M2",
+   "cand": 194,
+   "site": 2,
+   "op": "M2",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "encode",
+   "siteLines": [
+    785,
+    790
+   ],
+   "mutantFile": "src/194-2-M2/core.py",
+   "sha256": "b4467ebe7695406abfcbdac0396aaaffbd4b64d751a00e1765325144582dd875",
+   "triggers": [
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ]
+   ]
+  },
+  {
+   "unit": "194-2-M3",
+   "cand": 194,
+   "site": 2,
+   "op": "M3",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "encode",
+   "siteLines": [
+    785,
+    790
+   ],
+   "mutantFile": "src/194-2-M3/core.py",
+   "sha256": "403e7adb643ea1efb9a449de760a1f7590e9281b07ba71bef0a698cf5f374c69",
+   "triggers": [
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ]
+   ]
+  },
+  {
+   "unit": "195-0-C0",
+   "cand": 195,
+   "site": 0,
+   "op": "C0",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "decode",
+   "siteLines": [
+    830,
+    834
+   ],
+   "mutantFile": "src/195-0-C0/core.py",
+   "sha256": "3dd4c3ffee4ff223207fac65f3812a1e6895ae8ad1e7a6ed60115768f3551520",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "0"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "195-0-C1",
+   "cand": 195,
+   "site": 0,
+   "op": "C1",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "decode",
+   "siteLines": [
+    830,
+    834
+   ],
+   "mutantFile": "src/195-0-C1/core.py",
+   "sha256": "4205ebe182c52092ed2aa736b9185abd03943457b32d75cafa0a95af1d7cc1eb",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "0"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "195-0-M1",
+   "cand": 195,
+   "site": 0,
+   "op": "M1",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "decode",
+   "siteLines": [
+    830,
+    834
+   ],
+   "mutantFile": "src/195-0-M1/core.py",
+   "sha256": "1543dc77a8b41d79dcb7bd480592c0bb0fc7bfe00c70d76b0a6e156a2ac3bc88",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "0"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "195-0-M2",
+   "cand": 195,
+   "site": 0,
+   "op": "M2",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "decode",
+   "siteLines": [
+    830,
+    834
+   ],
+   "mutantFile": "src/195-0-M2/core.py",
+   "sha256": "c2285fab29a1e1511bf6d7d6852f402ebd2432d71d4c3aebb34028764bd0dfb7",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "0"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "195-0-M3",
+   "cand": 195,
+   "site": 0,
+   "op": "M3",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "decode",
+   "siteLines": [
+    830,
+    834
+   ],
+   "mutantFile": "src/195-0-M3/core.py",
+   "sha256": "387923f2567ca3c4c5f68ac2310e62f53607ba4a0c6c3c4b64ed1a06eddcfb7a",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "0"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "195-1-C0",
+   "cand": 195,
+   "site": 1,
+   "op": "C0",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "decode",
+   "siteLines": [
+    844,
+    845
+   ],
+   "mutantFile": "src/195-1-C0/core.py",
+   "sha256": "3dd4c3ffee4ff223207fac65f3812a1e6895ae8ad1e7a6ed60115768f3551520",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "b''"
+    ]
+   ]
+  },
+  {
+   "unit": "195-1-C1",
+   "cand": 195,
+   "site": 1,
+   "op": "C1",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "decode",
+   "siteLines": [
+    844,
+    845
+   ],
+   "mutantFile": "src/195-1-C1/core.py",
+   "sha256": "0c9bdedb26910e28da6bcae2a8bde8d209790e2208a711df6637a64fe44d9a15",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "b''"
+    ]
+   ]
+  },
+  {
+   "unit": "195-1-M1",
+   "cand": 195,
+   "site": 1,
+   "op": "M1",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "decode",
+   "siteLines": [
+    844,
+    845
+   ],
+   "mutantFile": "src/195-1-M1/core.py",
+   "sha256": "67003f9660317522f10a370acdc7bd89d67676e5923f964c657d26b46e982cc3",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "b''"
+    ]
+   ]
+  },
+  {
+   "unit": "195-1-M2",
+   "cand": 195,
+   "site": 1,
+   "op": "M2",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "decode",
+   "siteLines": [
+    844,
+    845
+   ],
+   "mutantFile": "src/195-1-M2/core.py",
+   "sha256": "465dcec57d836eebe073e6eaed285ffa538be976e8e502e603ff53384748acfe",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "b''"
+    ]
+   ]
+  },
+  {
+   "unit": "195-1-M3",
+   "cand": 195,
+   "site": 1,
+   "op": "M3",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "decode",
+   "siteLines": [
+    844,
+    845
+   ],
+   "mutantFile": "src/195-1-M3/core.py",
+   "sha256": "ad4b15c38e2122018e18137893fa7baa831407cc39d09a2d929fbfc1de110334",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "b''"
+    ]
+   ]
+  },
+  {
+   "unit": "195-2-C0",
+   "cand": 195,
+   "site": 2,
+   "op": "C0",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "decode",
+   "siteLines": [
+    849,
+    860
+   ],
+   "mutantFile": "src/195-2-C0/core.py",
+   "sha256": "3dd4c3ffee4ff223207fac65f3812a1e6895ae8ad1e7a6ed60115768f3551520",
+   "triggers": [
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ]
+   ]
+  },
+  {
+   "unit": "195-2-C1",
+   "cand": 195,
+   "site": 2,
+   "op": "C1",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "decode",
+   "siteLines": [
+    849,
+    860
+   ],
+   "mutantFile": "src/195-2-C1/core.py",
+   "sha256": "e7838c4dd7e643db96b7ae956bba0efd51fa4dc2a8950c0bee1115de84258e88",
+   "triggers": [
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ]
+   ]
+  },
+  {
+   "unit": "195-2-M1",
+   "cand": 195,
+   "site": 2,
+   "op": "M1",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "decode",
+   "siteLines": [
+    849,
+    860
+   ],
+   "mutantFile": "src/195-2-M1/core.py",
+   "sha256": "37c91d297fbdac4c7d5759e38ba11cb9c0fe93b735bd6f120bc2405c20d2475b",
+   "triggers": [
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ]
+   ]
+  },
+  {
+   "unit": "195-2-M2",
+   "cand": 195,
+   "site": 2,
+   "op": "M2",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "decode",
+   "siteLines": [
+    849,
+    860
+   ],
+   "mutantFile": "src/195-2-M2/core.py",
+   "sha256": "d2f0181da194888ec3d3b6a75711e9e13fbbd5a056c9c236ec0aac4575aa8c2b",
+   "triggers": [
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ]
+   ]
+  },
+  {
+   "unit": "195-2-M3",
+   "cand": 195,
+   "site": 2,
+   "op": "M3",
+   "exc": "IDNAError",
+   "source": "pypi",
+   "module": "idna.core",
+   "path": "idna/core.py",
+   "function": "decode",
+   "siteLines": [
+    849,
+    860
+   ],
+   "mutantFile": "src/195-2-M3/core.py",
+   "sha256": "a65c08a177d2df2b517e6217e2aeff7de61e8925e4b66f8d391af24ecb59385c",
+   "triggers": [
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ]
+   ]
+  },
+  {
+   "unit": "198-0-C0",
+   "cand": 198,
+   "site": 0,
+   "op": "C0",
+   "exc": "ValueError",
+   "source": "pypi",
+   "module": "attr.converters",
+   "path": "attr/converters.py",
+   "function": "to_bool",
+   "siteLines": [
+    162,
+    162
+   ],
+   "mutantFile": "src/198-0-C0/converters.py",
+   "sha256": "1a50de3b33de4c581e0412db8fd1b9ec4cf994093af2e85200b45827f7b17bce",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "198-0-C1",
+   "cand": 198,
+   "site": 0,
+   "op": "C1",
+   "exc": "ValueError",
+   "source": "pypi",
+   "module": "attr.converters",
+   "path": "attr/converters.py",
+   "function": "to_bool",
+   "siteLines": [
+    162,
+    162
+   ],
+   "mutantFile": "src/198-0-C1/converters.py",
+   "sha256": "a6993157c6882d40e046325a1189808b819b3383bb9fa4fae2e362d954f79c79",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "198-0-M1",
+   "cand": 198,
+   "site": 0,
+   "op": "M1",
+   "exc": "ValueError",
+   "source": "pypi",
+   "module": "attr.converters",
+   "path": "attr/converters.py",
+   "function": "to_bool",
+   "siteLines": [
+    162,
+    162
+   ],
+   "mutantFile": "src/198-0-M1/converters.py",
+   "sha256": "93cdc0d70d49cae42080010dddaf22d388727ae66cfaf646f5f4dcc01081f0eb",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "198-0-M2",
+   "cand": 198,
+   "site": 0,
+   "op": "M2",
+   "exc": "ValueError",
+   "source": "pypi",
+   "module": "attr.converters",
+   "path": "attr/converters.py",
+   "function": "to_bool",
+   "siteLines": [
+    162,
+    162
+   ],
+   "mutantFile": "src/198-0-M2/converters.py",
+   "sha256": "fb82c25af7ef51771c25f3b704c1558021f4a8fd02dfdf94d2ac5e613ae068a1",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "198-0-M3",
+   "cand": 198,
+   "site": 0,
+   "op": "M3",
+   "exc": "ValueError",
+   "source": "pypi",
+   "module": "attr.converters",
+   "path": "attr/converters.py",
+   "function": "to_bool",
+   "siteLines": [
+    162,
+    162
+   ],
+   "mutantFile": "src/198-0-M3/converters.py",
+   "sha256": "978fd27668469ab4046e6010827202a36d6e0138007f688da1981b267edc1c4e",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "204-0-C0",
+   "cand": 204,
+   "site": 0,
+   "op": "C0",
+   "exc": "ValueError",
+   "source": "pypi",
+   "module": "attr.validators",
+   "path": "attr/validators.py",
+   "function": "deep_mapping",
+   "siteLines": [
+    444,
+    448
+   ],
+   "mutantFile": "src/204-0-C0/validators.py",
+   "sha256": "9b7411cd94c036be1fd82e1e55d528160d753605d66a4f166ade2a4131a1bdcb",
+   "triggers": [
+    [
+     "None"
+    ]
+   ]
+  },
+  {
+   "unit": "204-0-C1",
+   "cand": 204,
+   "site": 0,
+   "op": "C1",
+   "exc": "ValueError",
+   "source": "pypi",
+   "module": "attr.validators",
+   "path": "attr/validators.py",
+   "function": "deep_mapping",
+   "siteLines": [
+    444,
+    448
+   ],
+   "mutantFile": "src/204-0-C1/validators.py",
+   "sha256": "78f6be247ac52dd3b28da01a2f94f3357abe1a3e94a93a9c457fa484dc193c0e",
+   "triggers": [
+    [
+     "None"
+    ]
+   ]
+  },
+  {
+   "unit": "204-0-M1",
+   "cand": 204,
+   "site": 0,
+   "op": "M1",
+   "exc": "ValueError",
+   "source": "pypi",
+   "module": "attr.validators",
+   "path": "attr/validators.py",
+   "function": "deep_mapping",
+   "siteLines": [
+    444,
+    448
+   ],
+   "mutantFile": "src/204-0-M1/validators.py",
+   "sha256": "287088f931fb09e64785862aa4330a3e58001cddc6a62429567dd374f6e2edcc",
+   "triggers": [
+    [
+     "None"
+    ]
+   ]
+  },
+  {
+   "unit": "204-0-M2",
+   "cand": 204,
+   "site": 0,
+   "op": "M2",
+   "exc": "ValueError",
+   "source": "pypi",
+   "module": "attr.validators",
+   "path": "attr/validators.py",
+   "function": "deep_mapping",
+   "siteLines": [
+    444,
+    448
+   ],
+   "mutantFile": "src/204-0-M2/validators.py",
+   "sha256": "0d47baa57877a4cca62eea70af7bf6ac6d3b86c140d8e5eedccd6a1d4f0dd06b",
+   "triggers": [
+    [
+     "None"
+    ]
+   ]
+  },
+  {
+   "unit": "204-0-M3",
+   "cand": 204,
+   "site": 0,
+   "op": "M3",
+   "exc": "ValueError",
+   "source": "pypi",
+   "module": "attr.validators",
+   "path": "attr/validators.py",
+   "function": "deep_mapping",
+   "siteLines": [
+    444,
+    448
+   ],
+   "mutantFile": "src/204-0-M3/validators.py",
+   "sha256": "6afd1e9bcf0c1873cb88ccdfe19854237613a414324439f009bc288e8474e76f",
+   "triggers": [
+    [
+     "None"
+    ]
+   ]
+  },
+  {
+   "unit": "204-1-C0",
+   "cand": 204,
+   "site": 1,
+   "op": "C0",
+   "exc": "TypeError",
+   "source": "pypi",
+   "module": "attr.validators",
+   "path": "attr/validators.py",
+   "function": "deep_mapping",
+   "siteLines": [
+    457,
+    457
+   ],
+   "mutantFile": "src/204-1-C0/validators.py",
+   "sha256": "9b7411cd94c036be1fd82e1e55d528160d753605d66a4f166ade2a4131a1bdcb",
+   "triggers": [
+    [
+     "0"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "b''"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "204-1-C1",
+   "cand": 204,
+   "site": 1,
+   "op": "C1",
+   "exc": "TypeError",
+   "source": "pypi",
+   "module": "attr.validators",
+   "path": "attr/validators.py",
+   "function": "deep_mapping",
+   "siteLines": [
+    457,
+    457
+   ],
+   "mutantFile": "src/204-1-C1/validators.py",
+   "sha256": "c750f958f7befea7ccd3bf57c60a7e4a43bc03533f2fc35501532b24a54edb2a",
+   "triggers": [
+    [
+     "0"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "b''"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "204-1-M1",
+   "cand": 204,
+   "site": 1,
+   "op": "M1",
+   "exc": "TypeError",
+   "source": "pypi",
+   "module": "attr.validators",
+   "path": "attr/validators.py",
+   "function": "deep_mapping",
+   "siteLines": [
+    457,
+    457
+   ],
+   "mutantFile": "src/204-1-M1/validators.py",
+   "sha256": "3f050b1c1b6ed74ad5ed3a49b3ef420bb9f26434286ab35f34f43d686a7006a6",
+   "triggers": [
+    [
+     "0"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "b''"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "204-1-M2",
+   "cand": 204,
+   "site": 1,
+   "op": "M2",
+   "exc": "TypeError",
+   "source": "pypi",
+   "module": "attr.validators",
+   "path": "attr/validators.py",
+   "function": "deep_mapping",
+   "siteLines": [
+    457,
+    457
+   ],
+   "mutantFile": "src/204-1-M2/validators.py",
+   "sha256": "48685a5ce216ba8417d67b65f055dd13e475bbffb6626b36304b482f620ca1e1",
+   "triggers": [
+    [
+     "0"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "b''"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "204-1-M3",
+   "cand": 204,
+   "site": 1,
+   "op": "M3",
+   "exc": "TypeError",
+   "source": "pypi",
+   "module": "attr.validators",
+   "path": "attr/validators.py",
+   "function": "deep_mapping",
+   "siteLines": [
+    457,
+    457
+   ],
+   "mutantFile": "src/204-1-M3/validators.py",
+   "sha256": "23b79b63dac4911d085fb3bdffe4e782a24f4e8aaaa73a52e95a380834d0a0a6",
+   "triggers": [
+    [
+     "0"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "b''"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "213-0-C0",
+   "cand": 213,
+   "site": 0,
+   "op": "C0",
+   "exc": "Exception",
+   "source": "pypi",
+   "module": "urllib3",
+   "path": "urllib3/__init__.py",
+   "function": "request",
+   "siteLines": [
+    193,
+    205
+   ],
+   "mutantFile": "src/213-0-C0/__init__.py",
+   "sha256": "24ca35b60d67215d40789daf10d0bf4f17e5d1ee61e86ce5f43195935ad645ba",
+   "triggers": [
+    [
+     "''",
+     "'x'"
+    ],
+    [
+     "'x'",
+     "'x'"
+    ],
+    [
+     "'-1'",
+     "'x'"
+    ],
+    [
+     "'x'",
+     "'-1'"
+    ]
+   ]
+  },
+  {
+   "unit": "213-0-C1",
+   "cand": 213,
+   "site": 0,
+   "op": "C1",
+   "exc": "Exception",
+   "source": "pypi",
+   "module": "urllib3",
+   "path": "urllib3/__init__.py",
+   "function": "request",
+   "siteLines": [
+    193,
+    205
+   ],
+   "mutantFile": "src/213-0-C1/__init__.py",
+   "sha256": "e955fab76c1114e128177e44be53e0b5e1729d8dab8fed0226ebaa69ddd7f56c",
+   "triggers": [
+    [
+     "''",
+     "'x'"
+    ],
+    [
+     "'x'",
+     "'x'"
+    ],
+    [
+     "'-1'",
+     "'x'"
+    ],
+    [
+     "'x'",
+     "'-1'"
+    ]
+   ]
+  },
+  {
+   "unit": "213-0-M1",
+   "cand": 213,
+   "site": 0,
+   "op": "M1",
+   "exc": "Exception",
+   "source": "pypi",
+   "module": "urllib3",
+   "path": "urllib3/__init__.py",
+   "function": "request",
+   "siteLines": [
+    193,
+    205
+   ],
+   "mutantFile": "src/213-0-M1/__init__.py",
+   "sha256": "d3731d2f9a4fa7bc6b64242b687dd0950950d162415c724e8a3ed86328fdc4b8",
+   "triggers": [
+    [
+     "''",
+     "'x'"
+    ],
+    [
+     "'x'",
+     "'x'"
+    ],
+    [
+     "'-1'",
+     "'x'"
+    ],
+    [
+     "'x'",
+     "'-1'"
+    ]
+   ]
+  },
+  {
+   "unit": "213-0-M2",
+   "cand": 213,
+   "site": 0,
+   "op": "M2",
+   "exc": "Exception",
+   "source": "pypi",
+   "module": "urllib3",
+   "path": "urllib3/__init__.py",
+   "function": "request",
+   "siteLines": [
+    193,
+    205
+   ],
+   "mutantFile": "src/213-0-M2/__init__.py",
+   "sha256": "d3731d2f9a4fa7bc6b64242b687dd0950950d162415c724e8a3ed86328fdc4b8",
+   "triggers": [
+    [
+     "''",
+     "'x'"
+    ],
+    [
+     "'x'",
+     "'x'"
+    ],
+    [
+     "'-1'",
+     "'x'"
+    ],
+    [
+     "'x'",
+     "'-1'"
+    ]
+   ]
+  },
+  {
+   "unit": "213-0-M3",
+   "cand": 213,
+   "site": 0,
+   "op": "M3",
+   "exc": "Exception",
+   "source": "pypi",
+   "module": "urllib3",
+   "path": "urllib3/__init__.py",
+   "function": "request",
+   "siteLines": [
+    193,
+    205
+   ],
+   "mutantFile": "src/213-0-M3/__init__.py",
+   "sha256": "774ebc7e1610fb7c95898fd0149a149c87569afe70367f648456d302df0c9835",
+   "triggers": [
+    [
+     "''",
+     "'x'"
+    ],
+    [
+     "'x'",
+     "'x'"
+    ],
+    [
+     "'-1'",
+     "'x'"
+    ],
+    [
+     "'x'",
+     "'-1'"
+    ]
+   ]
+  },
+  {
+   "unit": "224-0-C0",
+   "cand": 224,
+   "site": 0,
+   "op": "C0",
+   "exc": "GlomError",
+   "source": "pypi",
+   "module": "glom.core",
+   "path": "glom/core.py",
+   "function": "glom",
+   "siteLines": [
+    2293,
+    2294
+   ],
+   "mutantFile": "src/224-0-C0/core.py",
+   "sha256": "83a7e3802e0bf0528ce7be8ea16dc442928b5394cb35406f298d5b0e7236a669",
+   "triggers": [
+    [
+     "None",
+     "'x'"
+    ],
+    [
+     "0",
+     "'x'"
+    ],
+    [
+     "-1",
+     "'x'"
+    ],
+    [
+     "1",
+     "'x'"
+    ],
+    [
+     "2.5",
+     "'x'"
+    ],
+    [
+     "''",
+     "'x'"
+    ],
+    [
+     "'x'",
+     "'x'"
+    ],
+    [
+     "'-1'",
+     "'x'"
+    ],
+    [
+     "'a b'",
+     "'x'"
+    ],
+    [
+     "'\\x00'",
+     "'x'"
+    ],
+    [
+     "[]",
+     "'x'"
+    ],
+    [
+     "[1]",
+     "'x'"
+    ],
+    [
+     "{}",
+     "'x'"
+    ],
+    [
+     "{'a': 1}",
+     "'x'"
+    ],
+    [
+     "()",
+     "'x'"
+    ],
+    [
+     "b''",
+     "'x'"
+    ],
+    [
+     "b'\\xff'",
+     "'x'"
+    ],
+    [
+     "'x'",
+     "None"
+    ],
+    [
+     "'x'",
+     "0"
+    ],
+    [
+     "'x'",
+     "-1"
+    ]
+   ]
+  },
+  {
+   "unit": "224-0-C1",
+   "cand": 224,
+   "site": 0,
+   "op": "C1",
+   "exc": "GlomError",
+   "source": "pypi",
+   "module": "glom.core",
+   "path": "glom/core.py",
+   "function": "glom",
+   "siteLines": [
+    2293,
+    2294
+   ],
+   "mutantFile": "src/224-0-C1/core.py",
+   "sha256": "afa9b293d1d184719a825502c956a3bdbc8df001601f2dc9eabed4c5b7dd377e",
+   "triggers": [
+    [
+     "None",
+     "'x'"
+    ],
+    [
+     "0",
+     "'x'"
+    ],
+    [
+     "-1",
+     "'x'"
+    ],
+    [
+     "1",
+     "'x'"
+    ],
+    [
+     "2.5",
+     "'x'"
+    ],
+    [
+     "''",
+     "'x'"
+    ],
+    [
+     "'x'",
+     "'x'"
+    ],
+    [
+     "'-1'",
+     "'x'"
+    ],
+    [
+     "'a b'",
+     "'x'"
+    ],
+    [
+     "'\\x00'",
+     "'x'"
+    ],
+    [
+     "[]",
+     "'x'"
+    ],
+    [
+     "[1]",
+     "'x'"
+    ],
+    [
+     "{}",
+     "'x'"
+    ],
+    [
+     "{'a': 1}",
+     "'x'"
+    ],
+    [
+     "()",
+     "'x'"
+    ],
+    [
+     "b''",
+     "'x'"
+    ],
+    [
+     "b'\\xff'",
+     "'x'"
+    ],
+    [
+     "'x'",
+     "None"
+    ],
+    [
+     "'x'",
+     "0"
+    ],
+    [
+     "'x'",
+     "-1"
+    ]
+   ]
+  },
+  {
+   "unit": "224-0-M1",
+   "cand": 224,
+   "site": 0,
+   "op": "M1",
+   "exc": "GlomError",
+   "source": "pypi",
+   "module": "glom.core",
+   "path": "glom/core.py",
+   "function": "glom",
+   "siteLines": [
+    2293,
+    2294
+   ],
+   "mutantFile": "src/224-0-M1/core.py",
+   "sha256": "1f2f276e4a39f9f1edd182298e28b10687f88a5c272321e03c85c687cc6eedcf",
+   "triggers": [
+    [
+     "None",
+     "'x'"
+    ],
+    [
+     "0",
+     "'x'"
+    ],
+    [
+     "-1",
+     "'x'"
+    ],
+    [
+     "1",
+     "'x'"
+    ],
+    [
+     "2.5",
+     "'x'"
+    ],
+    [
+     "''",
+     "'x'"
+    ],
+    [
+     "'x'",
+     "'x'"
+    ],
+    [
+     "'-1'",
+     "'x'"
+    ],
+    [
+     "'a b'",
+     "'x'"
+    ],
+    [
+     "'\\x00'",
+     "'x'"
+    ],
+    [
+     "[]",
+     "'x'"
+    ],
+    [
+     "[1]",
+     "'x'"
+    ],
+    [
+     "{}",
+     "'x'"
+    ],
+    [
+     "{'a': 1}",
+     "'x'"
+    ],
+    [
+     "()",
+     "'x'"
+    ],
+    [
+     "b''",
+     "'x'"
+    ],
+    [
+     "b'\\xff'",
+     "'x'"
+    ],
+    [
+     "'x'",
+     "None"
+    ],
+    [
+     "'x'",
+     "0"
+    ],
+    [
+     "'x'",
+     "-1"
+    ]
+   ]
+  },
+  {
+   "unit": "224-0-M2",
+   "cand": 224,
+   "site": 0,
+   "op": "M2",
+   "exc": "GlomError",
+   "source": "pypi",
+   "module": "glom.core",
+   "path": "glom/core.py",
+   "function": "glom",
+   "siteLines": [
+    2293,
+    2294
+   ],
+   "mutantFile": "src/224-0-M2/core.py",
+   "sha256": "fabf1e2744c4d7a218c4b33a611b1d211540d408d4e355630172640731d6e954",
+   "triggers": [
+    [
+     "None",
+     "'x'"
+    ],
+    [
+     "0",
+     "'x'"
+    ],
+    [
+     "-1",
+     "'x'"
+    ],
+    [
+     "1",
+     "'x'"
+    ],
+    [
+     "2.5",
+     "'x'"
+    ],
+    [
+     "''",
+     "'x'"
+    ],
+    [
+     "'x'",
+     "'x'"
+    ],
+    [
+     "'-1'",
+     "'x'"
+    ],
+    [
+     "'a b'",
+     "'x'"
+    ],
+    [
+     "'\\x00'",
+     "'x'"
+    ],
+    [
+     "[]",
+     "'x'"
+    ],
+    [
+     "[1]",
+     "'x'"
+    ],
+    [
+     "{}",
+     "'x'"
+    ],
+    [
+     "{'a': 1}",
+     "'x'"
+    ],
+    [
+     "()",
+     "'x'"
+    ],
+    [
+     "b''",
+     "'x'"
+    ],
+    [
+     "b'\\xff'",
+     "'x'"
+    ],
+    [
+     "'x'",
+     "None"
+    ],
+    [
+     "'x'",
+     "0"
+    ],
+    [
+     "'x'",
+     "-1"
+    ]
+   ]
+  },
+  {
+   "unit": "224-0-M3",
+   "cand": 224,
+   "site": 0,
+   "op": "M3",
+   "exc": "GlomError",
+   "source": "pypi",
+   "module": "glom.core",
+   "path": "glom/core.py",
+   "function": "glom",
+   "siteLines": [
+    2293,
+    2294
+   ],
+   "mutantFile": "src/224-0-M3/core.py",
+   "sha256": "9679256cdc32b6f6620d93726e45344847a497c8ad4b03baa1bf71a6a68e9f07",
+   "triggers": [
+    [
+     "None",
+     "'x'"
+    ],
+    [
+     "0",
+     "'x'"
+    ],
+    [
+     "-1",
+     "'x'"
+    ],
+    [
+     "1",
+     "'x'"
+    ],
+    [
+     "2.5",
+     "'x'"
+    ],
+    [
+     "''",
+     "'x'"
+    ],
+    [
+     "'x'",
+     "'x'"
+    ],
+    [
+     "'-1'",
+     "'x'"
+    ],
+    [
+     "'a b'",
+     "'x'"
+    ],
+    [
+     "'\\x00'",
+     "'x'"
+    ],
+    [
+     "[]",
+     "'x'"
+    ],
+    [
+     "[1]",
+     "'x'"
+    ],
+    [
+     "{}",
+     "'x'"
+    ],
+    [
+     "{'a': 1}",
+     "'x'"
+    ],
+    [
+     "()",
+     "'x'"
+    ],
+    [
+     "b''",
+     "'x'"
+    ],
+    [
+     "b'\\xff'",
+     "'x'"
+    ],
+    [
+     "'x'",
+     "None"
+    ],
+    [
+     "'x'",
+     "0"
+    ],
+    [
+     "'x'",
+     "-1"
+    ]
+   ]
+  },
+  {
+   "unit": "226-0-C0",
+   "cand": 226,
+   "site": 0,
+   "op": "C0",
+   "exc": "PathDeleteError",
+   "source": "pypi",
+   "module": "glom.mutation",
+   "path": "glom/mutation.py",
+   "function": "delete",
+   "siteLines": [
+    349,
+    349
+   ],
+   "mutantFile": "src/226-0-C0/mutation.py",
+   "sha256": "df4ac3bfa8f419763ceab27d87f7fad3eaf7d94a67e781fdb848fce5edc5a88b",
+   "triggers": [
+    [
+     "None",
+     "'x'"
+    ],
+    [
+     "0",
+     "'x'"
+    ],
+    [
+     "-1",
+     "'x'"
+    ],
+    [
+     "1",
+     "'x'"
+    ],
+    [
+     "2.5",
+     "'x'"
+    ],
+    [
+     "''",
+     "'x'"
+    ],
+    [
+     "'x'",
+     "'x'"
+    ],
+    [
+     "'-1'",
+     "'x'"
+    ],
+    [
+     "'a b'",
+     "'x'"
+    ],
+    [
+     "'\\x00'",
+     "'x'"
+    ],
+    [
+     "[]",
+     "'x'"
+    ],
+    [
+     "[1]",
+     "'x'"
+    ],
+    [
+     "{}",
+     "'x'"
+    ],
+    [
+     "{'a': 1}",
+     "'x'"
+    ],
+    [
+     "b''",
+     "'x'"
+    ],
+    [
+     "b'\\xff'",
+     "'x'"
+    ],
+    [
+     "'x'",
+     "''"
+    ],
+    [
+     "'x'",
+     "'-1'"
+    ],
+    [
+     "'x'",
+     "'a b'"
+    ],
+    [
+     "'x'",
+     "'\\x00'"
+    ]
+   ]
+  },
+  {
+   "unit": "226-0-C1",
+   "cand": 226,
+   "site": 0,
+   "op": "C1",
+   "exc": "PathDeleteError",
+   "source": "pypi",
+   "module": "glom.mutation",
+   "path": "glom/mutation.py",
+   "function": "delete",
+   "siteLines": [
+    349,
+    349
+   ],
+   "mutantFile": "src/226-0-C1/mutation.py",
+   "sha256": "2381e693392062e04412de1267f68dffb7ff2d8859c782086ebbc00aa3ae7725",
+   "triggers": [
+    [
+     "None",
+     "'x'"
+    ],
+    [
+     "0",
+     "'x'"
+    ],
+    [
+     "-1",
+     "'x'"
+    ],
+    [
+     "1",
+     "'x'"
+    ],
+    [
+     "2.5",
+     "'x'"
+    ],
+    [
+     "''",
+     "'x'"
+    ],
+    [
+     "'x'",
+     "'x'"
+    ],
+    [
+     "'-1'",
+     "'x'"
+    ],
+    [
+     "'a b'",
+     "'x'"
+    ],
+    [
+     "'\\x00'",
+     "'x'"
+    ],
+    [
+     "[]",
+     "'x'"
+    ],
+    [
+     "[1]",
+     "'x'"
+    ],
+    [
+     "{}",
+     "'x'"
+    ],
+    [
+     "{'a': 1}",
+     "'x'"
+    ],
+    [
+     "b''",
+     "'x'"
+    ],
+    [
+     "b'\\xff'",
+     "'x'"
+    ],
+    [
+     "'x'",
+     "''"
+    ],
+    [
+     "'x'",
+     "'-1'"
+    ],
+    [
+     "'x'",
+     "'a b'"
+    ],
+    [
+     "'x'",
+     "'\\x00'"
+    ]
+   ]
+  },
+  {
+   "unit": "226-0-M1",
+   "cand": 226,
+   "site": 0,
+   "op": "M1",
+   "exc": "PathDeleteError",
+   "source": "pypi",
+   "module": "glom.mutation",
+   "path": "glom/mutation.py",
+   "function": "delete",
+   "siteLines": [
+    349,
+    349
+   ],
+   "mutantFile": "src/226-0-M1/mutation.py",
+   "sha256": "518a04c53553346f8d8da6d62341f43a60ae54d9f4d521595d9722c51509079a",
+   "triggers": [
+    [
+     "None",
+     "'x'"
+    ],
+    [
+     "0",
+     "'x'"
+    ],
+    [
+     "-1",
+     "'x'"
+    ],
+    [
+     "1",
+     "'x'"
+    ],
+    [
+     "2.5",
+     "'x'"
+    ],
+    [
+     "''",
+     "'x'"
+    ],
+    [
+     "'x'",
+     "'x'"
+    ],
+    [
+     "'-1'",
+     "'x'"
+    ],
+    [
+     "'a b'",
+     "'x'"
+    ],
+    [
+     "'\\x00'",
+     "'x'"
+    ],
+    [
+     "[]",
+     "'x'"
+    ],
+    [
+     "[1]",
+     "'x'"
+    ],
+    [
+     "{}",
+     "'x'"
+    ],
+    [
+     "{'a': 1}",
+     "'x'"
+    ],
+    [
+     "b''",
+     "'x'"
+    ],
+    [
+     "b'\\xff'",
+     "'x'"
+    ],
+    [
+     "'x'",
+     "''"
+    ],
+    [
+     "'x'",
+     "'-1'"
+    ],
+    [
+     "'x'",
+     "'a b'"
+    ],
+    [
+     "'x'",
+     "'\\x00'"
+    ]
+   ]
+  },
+  {
+   "unit": "226-0-M2",
+   "cand": 226,
+   "site": 0,
+   "op": "M2",
+   "exc": "PathDeleteError",
+   "source": "pypi",
+   "module": "glom.mutation",
+   "path": "glom/mutation.py",
+   "function": "delete",
+   "siteLines": [
+    349,
+    349
+   ],
+   "mutantFile": "src/226-0-M2/mutation.py",
+   "sha256": "bf003f9c9eba457ed7d4303b03253b2b3d56b24b9962ea6cad809be5248e1da8",
+   "triggers": [
+    [
+     "None",
+     "'x'"
+    ],
+    [
+     "0",
+     "'x'"
+    ],
+    [
+     "-1",
+     "'x'"
+    ],
+    [
+     "1",
+     "'x'"
+    ],
+    [
+     "2.5",
+     "'x'"
+    ],
+    [
+     "''",
+     "'x'"
+    ],
+    [
+     "'x'",
+     "'x'"
+    ],
+    [
+     "'-1'",
+     "'x'"
+    ],
+    [
+     "'a b'",
+     "'x'"
+    ],
+    [
+     "'\\x00'",
+     "'x'"
+    ],
+    [
+     "[]",
+     "'x'"
+    ],
+    [
+     "[1]",
+     "'x'"
+    ],
+    [
+     "{}",
+     "'x'"
+    ],
+    [
+     "{'a': 1}",
+     "'x'"
+    ],
+    [
+     "b''",
+     "'x'"
+    ],
+    [
+     "b'\\xff'",
+     "'x'"
+    ],
+    [
+     "'x'",
+     "''"
+    ],
+    [
+     "'x'",
+     "'-1'"
+    ],
+    [
+     "'x'",
+     "'a b'"
+    ],
+    [
+     "'x'",
+     "'\\x00'"
+    ]
+   ]
+  },
+  {
+   "unit": "226-0-M3",
+   "cand": 226,
+   "site": 0,
+   "op": "M3",
+   "exc": "PathDeleteError",
+   "source": "pypi",
+   "module": "glom.mutation",
+   "path": "glom/mutation.py",
+   "function": "delete",
+   "siteLines": [
+    349,
+    349
+   ],
+   "mutantFile": "src/226-0-M3/mutation.py",
+   "sha256": "a8ea63d5763c0b454d6c36d4721f69483da3967a0230b3d737287df5892163b0",
+   "triggers": [
+    [
+     "None",
+     "'x'"
+    ],
+    [
+     "0",
+     "'x'"
+    ],
+    [
+     "-1",
+     "'x'"
+    ],
+    [
+     "1",
+     "'x'"
+    ],
+    [
+     "2.5",
+     "'x'"
+    ],
+    [
+     "''",
+     "'x'"
+    ],
+    [
+     "'x'",
+     "'x'"
+    ],
+    [
+     "'-1'",
+     "'x'"
+    ],
+    [
+     "'a b'",
+     "'x'"
+    ],
+    [
+     "'\\x00'",
+     "'x'"
+    ],
+    [
+     "[]",
+     "'x'"
+    ],
+    [
+     "[1]",
+     "'x'"
+    ],
+    [
+     "{}",
+     "'x'"
+    ],
+    [
+     "{'a': 1}",
+     "'x'"
+    ],
+    [
+     "b''",
+     "'x'"
+    ],
+    [
+     "b'\\xff'",
+     "'x'"
+    ],
+    [
+     "'x'",
+     "''"
+    ],
+    [
+     "'x'",
+     "'-1'"
+    ],
+    [
+     "'x'",
+     "'a b'"
+    ],
+    [
+     "'x'",
+     "'\\x00'"
+    ]
+   ]
+  },
+  {
+   "unit": "232-0-C0",
+   "cand": 232,
+   "site": 0,
+   "op": "C0",
+   "exc": "TypeError",
+   "source": "pypi",
+   "module": "dill.source",
+   "path": "dill/source.py",
+   "function": "getsourcelines",
+   "siteLines": [
+    345,
+    345
+   ],
+   "mutantFile": "src/232-0-C0/source.py",
+   "sha256": "1ac9987fa6c43cb33dae2bf3d4473b1b613eb44800a1723de428aca9d7101860",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "0"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "232-0-C1",
+   "cand": 232,
+   "site": 0,
+   "op": "C1",
+   "exc": "TypeError",
+   "source": "pypi",
+   "module": "dill.source",
+   "path": "dill/source.py",
+   "function": "getsourcelines",
+   "siteLines": [
+    345,
+    345
+   ],
+   "mutantFile": "src/232-0-C1/source.py",
+   "sha256": "e78a5f2f53d08a9038bbd6c9064280fdc15ec337452bc75e1ebb9856abba91fb",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "0"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "232-0-M1",
+   "cand": 232,
+   "site": 0,
+   "op": "M1",
+   "exc": "TypeError",
+   "source": "pypi",
+   "module": "dill.source",
+   "path": "dill/source.py",
+   "function": "getsourcelines",
+   "siteLines": [
+    345,
+    345
+   ],
+   "mutantFile": "src/232-0-M1/source.py",
+   "sha256": "c80ec008a5e9acb00425883c0be32c62239e8098605833cb3fe34834c13e3e93",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "0"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "232-0-M2",
+   "cand": 232,
+   "site": 0,
+   "op": "M2",
+   "exc": "TypeError",
+   "source": "pypi",
+   "module": "dill.source",
+   "path": "dill/source.py",
+   "function": "getsourcelines",
+   "siteLines": [
+    345,
+    345
+   ],
+   "mutantFile": "src/232-0-M2/source.py",
+   "sha256": "de605d4597dc8f6ac5a860c763f0b5b8d26d6ded21ac4d2250833e5c479516b6",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "0"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "232-0-M3",
+   "cand": 232,
+   "site": 0,
+   "op": "M3",
+   "exc": "TypeError",
+   "source": "pypi",
+   "module": "dill.source",
+   "path": "dill/source.py",
+   "function": "getsourcelines",
+   "siteLines": [
+    345,
+    345
+   ],
+   "mutantFile": "src/232-0-M3/source.py",
+   "sha256": "29afea823b6e7d0da88b7042245b5cfb3d320d632d0a35806c0eec7bcab39ae7",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "0"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "233-0-C0",
+   "cand": 233,
+   "site": 0,
+   "op": "C0",
+   "exc": "TypeError",
+   "source": "pypi",
+   "module": "dill.source",
+   "path": "dill/source.py",
+   "function": "getsource",
+   "siteLines": [
+    373,
+    398
+   ],
+   "mutantFile": "src/233-0-C0/source.py",
+   "sha256": "1ac9987fa6c43cb33dae2bf3d4473b1b613eb44800a1723de428aca9d7101860",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "0"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "233-0-C1",
+   "cand": 233,
+   "site": 0,
+   "op": "C1",
+   "exc": "TypeError",
+   "source": "pypi",
+   "module": "dill.source",
+   "path": "dill/source.py",
+   "function": "getsource",
+   "siteLines": [
+    373,
+    398
+   ],
+   "mutantFile": "src/233-0-C1/source.py",
+   "sha256": "00b047cafb33f64cece130053ab9000b2b471d8ff3a14db24ccbcc66b1342a2f",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "0"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "233-0-M1",
+   "cand": 233,
+   "site": 0,
+   "op": "M1",
+   "exc": "TypeError",
+   "source": "pypi",
+   "module": "dill.source",
+   "path": "dill/source.py",
+   "function": "getsource",
+   "siteLines": [
+    373,
+    398
+   ],
+   "mutantFile": "src/233-0-M1/source.py",
+   "sha256": "2754a0222e82182182b3138156dc6e414b0a5670fb6e21e6331e667ae055c87b",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "0"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "233-0-M2",
+   "cand": 233,
+   "site": 0,
+   "op": "M2",
+   "exc": "TypeError",
+   "source": "pypi",
+   "module": "dill.source",
+   "path": "dill/source.py",
+   "function": "getsource",
+   "siteLines": [
+    373,
+    398
+   ],
+   "mutantFile": "src/233-0-M2/source.py",
+   "sha256": "e7ea64e25f6ff7e3b783de26b247135370640ce53d535ad3e4f81a542da76f87",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "0"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "233-0-M3",
+   "cand": 233,
+   "site": 0,
+   "op": "M3",
+   "exc": "TypeError",
+   "source": "pypi",
+   "module": "dill.source",
+   "path": "dill/source.py",
+   "function": "getsource",
+   "siteLines": [
+    373,
+    398
+   ],
+   "mutantFile": "src/233-0-M3/source.py",
+   "sha256": "cef3f8261efeeb4513f1b885e7fc875d7087dcc3fe35c6a74085e5a7376ed83e",
+   "triggers": [
+    [
+     "None"
+    ],
+    [
+     "0"
+    ],
+    [
+     "-1"
+    ],
+    [
+     "1"
+    ],
+    [
+     "2.5"
+    ],
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'-1'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ],
+    [
+     "[]"
+    ],
+    [
+     "[1]"
+    ],
+    [
+     "{}"
+    ],
+    [
+     "{'a': 1}"
+    ],
+    [
+     "()"
+    ],
+    [
+     "b''"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "234-0-C0",
+   "cand": 234,
+   "site": 0,
+   "op": "C0",
+   "exc": "ValueError",
+   "source": "pypi",
+   "module": "tomlkit.api",
+   "path": "tomlkit/api.py",
+   "function": "integer",
+   "siteLines": [
+    141,
+    144
+   ],
+   "mutantFile": "src/234-0-C0/api.py",
+   "sha256": "5c6cb9ffb73b6ad19ccbe9fc498be363a9a5ec327582e516768b00ee358d36e3",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ]
+   ]
+  },
+  {
+   "unit": "234-0-C1",
+   "cand": 234,
+   "site": 0,
+   "op": "C1",
+   "exc": "ValueError",
+   "source": "pypi",
+   "module": "tomlkit.api",
+   "path": "tomlkit/api.py",
+   "function": "integer",
+   "siteLines": [
+    141,
+    144
+   ],
+   "mutantFile": "src/234-0-C1/api.py",
+   "sha256": "eb2e9b3535ee2b0dbdb0cb52547df04ab9d699ceec9e4e5039ebe2875c5926c1",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ]
+   ]
+  },
+  {
+   "unit": "234-0-M1",
+   "cand": 234,
+   "site": 0,
+   "op": "M1",
+   "exc": "ValueError",
+   "source": "pypi",
+   "module": "tomlkit.api",
+   "path": "tomlkit/api.py",
+   "function": "integer",
+   "siteLines": [
+    141,
+    144
+   ],
+   "mutantFile": "src/234-0-M1/api.py",
+   "sha256": "d597757065b8710deb39133e488e51ad19db2b06a06e8adffb62fbd630ff5f31",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ]
+   ]
+  },
+  {
+   "unit": "234-0-M2",
+   "cand": 234,
+   "site": 0,
+   "op": "M2",
+   "exc": "ValueError",
+   "source": "pypi",
+   "module": "tomlkit.api",
+   "path": "tomlkit/api.py",
+   "function": "integer",
+   "siteLines": [
+    141,
+    144
+   ],
+   "mutantFile": "src/234-0-M2/api.py",
+   "sha256": "0b2101ad412237f943ef227ff44fabfc6c83dd799561c7b0be9475aabf381ccb",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ]
+   ]
+  },
+  {
+   "unit": "234-0-M3",
+   "cand": 234,
+   "site": 0,
+   "op": "M3",
+   "exc": "ValueError",
+   "source": "pypi",
+   "module": "tomlkit.api",
+   "path": "tomlkit/api.py",
+   "function": "integer",
+   "siteLines": [
+    141,
+    144
+   ],
+   "mutantFile": "src/234-0-M3/api.py",
+   "sha256": "d65fad038d10ee259f7e72e9efdba46797f5958549db0d090812fd0a1f102605",
+   "triggers": [
+    [
+     "''"
+    ],
+    [
+     "'x'"
+    ],
+    [
+     "'a b'"
+    ],
+    [
+     "'\\x00'"
+    ]
+   ]
+  },
+  {
+   "unit": "234-1-C0",
+   "cand": 234,
+   "site": 1,
+   "op": "C0",
+   "exc": "ValueError",
+   "source": "pypi",
+   "module": "tomlkit.api",
+   "path": "tomlkit/api.py",
+   "function": "integer",
+   "siteLines": [
+    145,
+    145
+   ],
+   "mutantFile": "src/234-1-C0/api.py",
+   "sha256": "5c6cb9ffb73b6ad19ccbe9fc498be363a9a5ec327582e516768b00ee358d36e3",
+   "triggers": [
+    [
+     "b''"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "234-1-C1",
+   "cand": 234,
+   "site": 1,
+   "op": "C1",
+   "exc": "ValueError",
+   "source": "pypi",
+   "module": "tomlkit.api",
+   "path": "tomlkit/api.py",
+   "function": "integer",
+   "siteLines": [
+    145,
+    145
+   ],
+   "mutantFile": "src/234-1-C1/api.py",
+   "sha256": "641b5df2d86183feaf5cde08afc1572fa3f2a52954c7269b554b622f95147502",
+   "triggers": [
+    [
+     "b''"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "234-1-M1",
+   "cand": 234,
+   "site": 1,
+   "op": "M1",
+   "exc": "ValueError",
+   "source": "pypi",
+   "module": "tomlkit.api",
+   "path": "tomlkit/api.py",
+   "function": "integer",
+   "siteLines": [
+    145,
+    145
+   ],
+   "mutantFile": "src/234-1-M1/api.py",
+   "sha256": "8a12ea7d0b386fd24d823b9e0070d216917ff5bcf6a699fd8ac8293e56511603",
+   "triggers": [
+    [
+     "b''"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "234-1-M2",
+   "cand": 234,
+   "site": 1,
+   "op": "M2",
+   "exc": "ValueError",
+   "source": "pypi",
+   "module": "tomlkit.api",
+   "path": "tomlkit/api.py",
+   "function": "integer",
+   "siteLines": [
+    145,
+    145
+   ],
+   "mutantFile": "src/234-1-M2/api.py",
+   "sha256": "7a06171b1fb62d0811307e0c06ef819030e1ac4b6447c65c52a11f95462c5e9f",
+   "triggers": [
+    [
+     "b''"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  },
+  {
+   "unit": "234-1-M3",
+   "cand": 234,
+   "site": 1,
+   "op": "M3",
+   "exc": "ValueError",
+   "source": "pypi",
+   "module": "tomlkit.api",
+   "path": "tomlkit/api.py",
+   "function": "integer",
+   "siteLines": [
+    145,
+    145
+   ],
+   "mutantFile": "src/234-1-M3/api.py",
+   "sha256": "b00feaa0a291a2e2ecbc1c972e32874c3bf9e6ed8e9fcbf6ed8ee2d25833be4b",
+   "triggers": [
+    [
+     "b''"
+    ],
+    [
+     "b'\\xff'"
+    ]
+   ]
+  }
+ ]
+}

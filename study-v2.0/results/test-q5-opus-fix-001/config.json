@@ -1,0 +1,58 @@
+{
+ "schema": "p922-q5-run-v1.0",
+ "model": "q5:opus",
+ "conditions": [
+  "G",
+  "GW",
+  "N",
+  "R"
+ ],
+ "repeats": {
+  "G": 1,
+  "GW": 3,
+  "N": 3,
+  "R": 1
+ },
+ "shard": null,
+ "freeze": "freeze-v2.0",
+ "units": [
+  "101-T2",
+  "101-T3",
+  "gh18-T2",
+  "gh19-T1",
+  "gh20-T1",
+  "gh21-T1",
+  "gh22-T1",
+  "gh22-T3",
+  "gh23-T2",
+  "gh23-T3",
+  "gh24-T1",
+  "gh24-T2",
+  "gh25-T2",
+  "gh25-T3",
+  "gh26-T2",
+  "gh27-T3",
+  "gh28-T3",
+  "gh29-T2"
+ ],
+ "unitsFile": "units-final-v20-001/units.json",
+ "witnessDir": "witness-q5-final-003",
+ "unitsSha256": "35c6c96beba63c7bc445c6aab12f8ffec845c3dd6047e962d11eb7903d0d8050",
+ "sourceSha256": "41a371d6a4942e26f99253e3c54d248b36e4f57f55d2e96124c98a1c21518f74",
+ "maxToolCalls": 12,
+ "promptCondition": {
+  "N": "N",
+  "R": "R",
+  "G": "G",
+  "GW": "N"
+ },
+ "frontier": {
+  "backend": "claude",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "callTimeoutMs": 900000,
+  "cli": "2.1.329.1783 (Claude Code, channel stable)",
+  "codexCliRecorded": "0.170.0.969 (stable)"
+ },
+ "startedAt": "2026-11-21T10:17:35.825Z"
+}

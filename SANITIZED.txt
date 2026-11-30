@@ -1,0 +1,31 @@
+# Files in which the local home directory was replaced by $HOME or an internal sign-in term was generalized.
+# SHA-256 of the ORIGINAL file (e.g. study-v2.0/freeze-v2.0/SHA256SUMS: the freeze hash reported in the paper is of the original).
+082943a19dbcbb0e4d37409784b294d67b43e131ad4fbe7d188b9ee727bfae3c  v1.1/freeze-v1.1/SHA256SUMS
+7f9dd13b537a12f2399d0a63da69e0c429d5b3c2e7ea26c035ed3133de46a78c  v1.1/posthoc/semgrep-coverage-test-001/coverage.json
+89caf5b8be55a1da92a98d0de9f4a2936a54ab3f9245cac21b0d853bddf39954  v1.1/src/codex.mjs
+89caf5b8be55a1da92a98d0de9f4a2936a54ab3f9245cac21b0d853bddf39954  study-v0.5/src/codex.mjs
+d24d0cca03ff116764a69693979111117c9bbd1a174503f1f634f052270dede6  study-v2.0/ADDENDUM-v2.0-DRAFT-v0.4.md
+02f80182c35f98ca8d26d42b5c74a07523d1f1b81ee9f9e8876783265ab36abb  study-v2.0/ADDENDUM-v2.0-DRAFT.md
+807a8ae0695706b66e664d7013683c567e0ae75d357881192b063e8f9af1c9ed  study-v2.0/ADDENDUM-v2.0-DRAFT-v0.3.md
+d5154eb578c20021d5bb2e78e31c7d2328c9cd1e392c81b8d8bfe58a2e305ccb  study-v2.0/freeze-v2.0/FREEZE.txt
+13196b1a3c7c6e61237d804076a75a260f6fde087a3206a5eff4d3f498949a6a  study-v2.0/freeze-v2.0/SHA256SUMS
+532d1ed255bf6537ab29c8cbf1b460ca5d6392d7fef6ffc7ae02389fd325fadf  study-v2.0/tests/test_backends_q5.mjs
+4a895e609c0bacd5eb4037b68c7b055b0d05aa89514fffb3d54864255a430c06  study-v2.0/results/INFRA-CREDENTIALS-20261120.json
+fcb6f6d24ce580c7929740a6689ffae372fb4aa601eb5407b42235b25c7bc090  study-v2.0/results/test-q5-ollama_qwen3.6-27b-coding-001-STOPPED.md
+e960c37b11c7fa0086ede639d3ccec43379d6afd48224abb395e10bd595b2561  study-v2.0/results/test-q5-opus-fix-002/config.json
+7c7f9e3ff5e843bcf9a0ecd71ae9ea59b1c2ac69b6c93a19f11fee50c3d16f4d  study-v2.0/results/test-q5-sonnet-fix-003/config.json
+fddb54866b717913325d98bc2266d171df5b1c854016a733c4e5b47de290496d  study-v2.0/results/test-q5-opus-fix-003/config.json
+f775fb65099f346fe62b7ce39d33579cba1e034e09edd2707540e701b04b1e1e  study-v2.0/results/test-q5-sonnet-fix-002/config.json
+f4f9817531e7419f98e23d128e3582b123d3078ac96c9ca590ca8530b186baa6  study-v2.0/results/posthoc-native-claude-sonnet55-001/config.json
+f8cf2cfe4a72096c23408eb207424ebe141a97fd8f3e23bf107082dddba0a009  study-v2.0/results/test-q5-opus-fix-001/config.json
+91b5db99672d338771d6b2e7464dfc88c27b55391367441427306b116ff1867b  study-v2.0/results/test-q5-opus-s0-001/config.json
+02a2067899f251c18a0e70d3dbf29b6142bc68db9acc1342a62f18190a63603c  study-v2.0/results/test-q5-sonnet-fix-001/config.json
+5cd584037be2f097e8eddec25fb5bf9a5a70cd28665e42e2bd29176dcca487a4  study-v2.0/results/test-q5-opus-s1-001/config.json
+4a6bbcfe07e84ca3242b884ac1e4f044aa6cbb9c2d7e5cdb9736750e8feef3d8  study-v2.0/results/test-q5-sonnet-s0-001/config.json
+5c9cd4ea2ef37f78407b9ec59b01d3a219bb180316b3789a07d7086983736111  study-v2.0/results/test-q5-sonnet-s1-001/config.json
+fbf5dd4df92b1753d2e0fbd55c809860395d99cc7c5146e45e8d2d79de159fce  study-v2.0/harness/backends_q5_ph62.mjs
+4920debe9540a43b7a7e692905b16938dba13b72970d917ca6b34702143cc843  study-v2.0/harness/backends_q5.mjs
+d5154eb578c20021d5bb2e78e31c7d2328c9cd1e392c81b8d8bfe58a2e305ccb  study-v2.0/freeze-v2.0-original-20261120/FREEZE.txt
+d0ca8fc6cac585e44d835a1c5a86cb10425286eac83d095d1cc7572eb750ee82  study-v2.0/freeze-v2.0-original-20261120/SHA256SUMS
+03b076b8ce595da3eddcbef69d85509ad6c6cc59320b6e8ba97ea4cb444c09ce  field-check-agentpack/out-003/audit-sample.jsonl
+03b076b8ce595da3eddcbef69d85509ad6c6cc59320b6e8ba97ea4cb444c09ce  field-check-agentpack/out-002/audit-sample.jsonl

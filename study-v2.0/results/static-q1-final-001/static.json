@@ -1,0 +1,1965 @@
+{
+ "from": "q1-mutants-final-001/units.json",
+ "rows": [
+  {
+   "unit": "2-0-C0",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": false,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "2-0-C1",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "2-0-M1",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": false,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "2-0-M2",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "2-0-M3",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "3-0-C0",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": false,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "3-0-C1",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "3-0-M1",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": false,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "3-0-M2",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "3-0-M3",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "4-0-C0",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": false,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "4-0-C1",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "4-0-M1",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": false,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "4-0-M2",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "4-0-M3",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "5-0-C0",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": false,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "5-0-C1",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "5-0-M1",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": false,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "5-0-M2",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "5-0-M3",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "6-0-C0",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": false,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "6-0-C1",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "6-0-M1",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": false,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "6-0-M2",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "6-0-M3",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "7-0-C0",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": false,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "7-0-C1",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "7-0-M1",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": false,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "7-0-M2",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "7-0-M3",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "17-0-C0",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": false,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "17-0-C1",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "17-0-M1",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "17-0-M2",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "17-0-M3",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "23-0-C0",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": false,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "23-0-C1",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "23-0-M1",
+   "contract_check": true,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "23-0-M2",
+   "contract_check": true,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "23-0-M3",
+   "contract_check": true,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "26-0-C0",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": false,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "26-0-C1",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "26-0-M1",
+   "contract_check": true,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "26-0-M2",
+   "contract_check": true,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "26-0-M3",
+   "contract_check": true,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "27-0-C0",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": false,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "27-0-C1",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "27-0-M1",
+   "contract_check": true,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "27-0-M2",
+   "contract_check": true,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "27-0-M3",
+   "contract_check": true,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "28-0-C0",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": false,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "28-0-C1",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "28-0-M1",
+   "contract_check": true,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "28-0-M2",
+   "contract_check": true,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "28-0-M3",
+   "contract_check": true,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "29-0-C0",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": true,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "29-0-C1",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "29-0-M1",
+   "contract_check": true,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "29-0-M2",
+   "contract_check": true,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "29-0-M3",
+   "contract_check": true,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "30-0-C0",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": false,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "30-0-C1",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "30-0-M1",
+   "contract_check": true,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "30-0-M2",
+   "contract_check": true,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "30-0-M3",
+   "contract_check": true,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "42-0-C0",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": false,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "42-0-C1",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "42-0-M1",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "42-0-M2",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "42-0-M3",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "43-0-C0",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": true,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "43-0-C1",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "43-0-M1",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "43-0-M2",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "43-0-M3",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "44-0-C0",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": false,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "44-0-C1",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "44-0-M1",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "44-0-M2",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "44-0-M3",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "45-0-C0",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": true,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "45-0-C1",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "45-0-M1",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "45-0-M2",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "45-0-M3",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "52-0-C0",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": true,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "52-0-C1",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": true,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "52-0-M1",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "52-0-M2",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "52-0-M3",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "53-0-C0",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": false,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "53-0-C1",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": true,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "53-0-M1",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "53-0-M2",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "53-0-M3",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "60-0-C0",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": false,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "60-0-C1",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "60-0-M1",
+   "contract_check": true,
+   "trivial": true,
+   "ruff-tuned": false,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "60-0-M2",
+   "contract_check": true,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "60-0-M3",
+   "contract_check": true,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "62-0-C0",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": true,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "62-0-C1",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "62-0-M1",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "62-0-M2",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "62-0-M3",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "100-0-C0",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": false,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "100-0-C1",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "100-0-M1",
+   "contract_check": true,
+   "trivial": true,
+   "ruff-tuned": false,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "100-0-M2",
+   "contract_check": true,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "100-0-M3",
+   "contract_check": true,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "101-0-C0",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": false,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "101-0-C1",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "101-0-M1",
+   "contract_check": true,
+   "trivial": true,
+   "ruff-tuned": false,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "101-0-M2",
+   "contract_check": true,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "101-0-M3",
+   "contract_check": true,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "102-0-C0",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": false,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "102-0-C1",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "102-0-M1",
+   "contract_check": true,
+   "trivial": true,
+   "ruff-tuned": false,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "102-0-M2",
+   "contract_check": true,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "102-0-M3",
+   "contract_check": true,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "104-0-C0",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": false,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "104-0-C1",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "104-0-M1",
+   "contract_check": true,
+   "trivial": true,
+   "ruff-tuned": false,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "104-0-M2",
+   "contract_check": true,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "104-0-M3",
+   "contract_check": true,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "136-0-C0",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": true,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "136-0-C1",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "136-0-M1",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "136-0-M2",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "136-0-M3",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "136-1-C0",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": true,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "136-1-C1",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "136-1-M1",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "136-1-M2",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "136-1-M3",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "154-0-C0",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": false,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "154-0-C1",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "154-0-M1",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": false,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "154-0-M2",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "154-0-M3",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "158-0-C0",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": false,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "158-0-C1",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "158-0-M1",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "158-0-M2",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "158-0-M3",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "170-0-C0",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": false,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "170-0-C1",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "170-0-M1",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "170-0-M2",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "170-0-M3",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "183-0-C0",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": false,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "183-0-C1",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "183-0-M1",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "183-0-M2",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "183-0-M3",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "186-0-C0",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": false,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "186-0-C1",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "186-0-M1",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "186-0-M2",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "186-0-M3",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "190-0-C0",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": true,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "190-0-C1",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "190-0-M1",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "190-0-M2",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "190-0-M3",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "190-1-C0",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": true,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "190-1-C1",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "190-1-M1",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "190-1-M2",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "190-1-M3",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "190-2-C0",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": true,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "190-2-C1",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "190-2-M1",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "190-2-M2",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "190-2-M3",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "190-3-C0",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": true,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "190-3-C1",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "190-3-M1",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "190-3-M2",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "190-3-M3",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "191-0-C0",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "191-0-C1",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "191-0-M1",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "191-0-M2",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "191-0-M3",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "192-0-C0",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "192-0-C1",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "192-0-M1",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "192-0-M2",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "192-0-M3",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "192-1-C0",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "192-1-C1",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "192-1-M1",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "192-1-M2",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "192-1-M3",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "193-0-C0",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": false,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "193-0-C1",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "193-0-M1",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": false,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "193-0-M2",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "193-0-M3",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "194-0-C0",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": true,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "194-0-C1",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "194-0-M1",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "194-0-M2",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "194-0-M3",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "194-1-C0",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": true,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "194-1-C1",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "194-1-M1",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "194-1-M2",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "194-1-M3",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "194-2-C0",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": true,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "194-2-C1",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "194-2-M1",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "194-2-M2",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "194-2-M3",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "195-0-C0",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": true,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "195-0-C1",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "195-0-M1",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "195-0-M2",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "195-0-M3",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "195-1-C0",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": true,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "195-1-C1",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "195-1-M1",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "195-1-M2",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "195-1-M3",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "195-2-C0",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": true,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "195-2-C1",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "195-2-M1",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "195-2-M2",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "195-2-M3",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "198-0-C0",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": false,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "198-0-C1",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "198-0-M1",
+   "contract_check": true,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "198-0-M2",
+   "contract_check": true,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "198-0-M3",
+   "contract_check": true,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "204-0-C0",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": false,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "204-0-C1",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "204-0-M1",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "204-0-M2",
+   "contract_check": true,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "204-0-M3",
+   "contract_check": true,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "204-1-C0",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": false,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "204-1-C1",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "204-1-M1",
+   "contract_check": true,
+   "trivial": true,
+   "ruff-tuned": false,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "204-1-M2",
+   "contract_check": true,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "204-1-M3",
+   "contract_check": true,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "213-0-C0",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": false,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "213-0-C1",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "213-0-M1",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "213-0-M2",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "213-0-M3",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "224-0-C0",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": false,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "224-0-C1",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "224-0-M1",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": false,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "224-0-M2",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "224-0-M3",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "226-0-C0",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": false,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "226-0-C1",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "226-0-M1",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": false,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "226-0-M2",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "226-0-M3",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "232-0-C0",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": false,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "232-0-C1",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "232-0-M1",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": false,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "232-0-M2",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "232-0-M3",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "233-0-C0",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": true,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "233-0-C1",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "233-0-M1",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "233-0-M2",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "233-0-M3",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "234-0-C0",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": false,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "234-0-C1",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "234-0-M1",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "234-0-M2",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "234-0-M3",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "234-1-C0",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": false,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "234-1-C1",
+   "contract_check": false,
+   "trivial": false,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "234-1-M1",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": false,
+   "pylint-tuned": false
+  },
+  {
+   "unit": "234-1-M2",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  },
+  {
+   "unit": "234-1-M3",
+   "contract_check": false,
+   "trivial": true,
+   "ruff-tuned": true,
+   "pylint-tuned": true
+  }
+ ]
+}

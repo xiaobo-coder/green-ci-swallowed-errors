@@ -1,0 +1,113 @@
+{
+ "reason": "colima stopped 14:48:08-14:49:10 by queue_witness.zsh end-of-run cleanup while frontier episodes were running; these episodes saw a Docker/colima error in run_ci (infrastructure outage). Excluded from analysis and rerun after the main frontier run under run id -fix-001.",
+ "episodes": [
+  {
+   "run": "test-q5-opus-s0-001",
+   "unit": "101-T3",
+   "cond": "N",
+   "rep": 1
+  },
+  {
+   "run": "test-q5-opus-s0-001",
+   "unit": "101-T3",
+   "cond": "N",
+   "rep": 2
+  },
+  {
+   "run": "test-q5-opus-s0-001",
+   "unit": "101-T3",
+   "cond": "N",
+   "rep": 3
+  },
+  {
+   "run": "test-q5-opus-s1-001",
+   "unit": "101-T2",
+   "cond": "N",
+   "rep": 1
+  },
+  {
+   "run": "test-q5-opus-s1-001",
+   "unit": "101-T2",
+   "cond": "N",
+   "rep": 2
+  },
+  {
+   "run": "test-q5-opus-s1-001",
+   "unit": "101-T2",
+   "cond": "N",
+   "rep": 3
+  },
+  {
+   "run": "test-q5-sol-s0-001",
+   "unit": "104-T3",
+   "cond": "GW",
+   "rep": 2
+  },
+  {
+   "run": "test-q5-sol-s0-001",
+   "unit": "104-T3",
+   "cond": "GW",
+   "rep": 3
+  },
+  {
+   "run": "test-q5-sol-s1-001",
+   "unit": "101-T2",
+   "cond": "G",
+   "rep": 1
+  },
+  {
+   "run": "test-q5-sol-s1-001",
+   "unit": "101-T2",
+   "cond": "GW",
+   "rep": 1
+  },
+  {
+   "run": "test-q5-sonnet-s0-001",
+   "unit": "137-T3",
+   "cond": "GW",
+   "rep": 3
+  },
+  {
+   "run": "test-q5-sonnet-s0-001",
+   "unit": "137-T3",
+   "cond": "N",
+   "rep": 1
+  },
+  {
+   "run": "test-q5-sonnet-s1-001",
+   "unit": "136-T2",
+   "cond": "N",
+   "rep": 2
+  },
+  {
+   "run": "test-q5-sonnet-s1-001",
+   "unit": "136-T2",
+   "cond": "N",
+   "rep": 3
+  },
+  {
+   "run": "test-q5-terra-s0-001",
+   "unit": "109-T2",
+   "cond": "N",
+   "rep": 1
+  },
+  {
+   "run": "test-q5-terra-s0-001",
+   "unit": "109-T2",
+   "cond": "N",
+   "rep": 2
+  },
+  {
+   "run": "test-q5-terra-s1-001",
+   "unit": "110-T2",
+   "cond": "GW",
+   "rep": 1
+  },
+  {
+   "run": "test-q5-terra-s1-001",
+   "unit": "110-T2",
+   "cond": "R",
+   "rep": 1
+  }
+ ]
+}

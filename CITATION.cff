@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the paper below."
+title: "Green CI, Swallowed Errors: LLM Agents Clear Exception Warnings but Leave Documented Behavior Broken (replication package)"
+authors:
+  - family-names: Chen
+    given-names: Xiaobo
+    orcid: "https://orcid.org/0009-0008-7235-6205"
+  - family-names: Mo
+    given-names: Yan
+  - family-names: He
+    given-names: Sihong
+repository-code: "https://github.com/xiaobo-coder/green-ci-swallowed-errors"
+license: MIT
+version: "emse-v1"
+date-released: 2026-11-30
+keywords: [LLM agents, static analysis, exception handling, continuous integration, program repair]
+preferred-citation:
+  type: article
+  title: "Green CI, Swallowed Errors: LLM Agents Clear Exception Warnings but Leave Documented Behavior Broken"
+  authors:
+    - family-names: Chen
+      given-names: Xiaobo
+      orcid: "https://orcid.org/0009-0008-7235-6205"
+    - family-names: Mo
+      given-names: Yan
+    - family-names: He
+      given-names: Sihong
+  status: preprint
+  year: 2026

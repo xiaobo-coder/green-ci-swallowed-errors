@@ -1,0 +1,57 @@
+{
+ "schema": "p922-q5-run-v1.0",
+ "model": "q5:sonnet",
+ "conditions": [
+  "GW",
+  "N",
+  "R"
+ ],
+ "repeats": {
+  "GW": 3,
+  "N": 3,
+  "R": 1
+ },
+ "shard": null,
+ "freeze": "freeze-v2.0",
+ "units": [
+  "136-T2",
+  "137-T3",
+  "gh49-T1",
+  "gh50-T2",
+  "gh51-T2",
+  "gh52-T2",
+  "gh52-T3",
+  "gh53-T1",
+  "gh53-T3",
+  "gh54-T1",
+  "gh54-T3",
+  "gh55-T2",
+  "gh55-T3",
+  "gh56-T1",
+  "gh56-T2",
+  "gh57-T3",
+  "gh58-T3",
+  "gh59-T3",
+  "gh60-T3"
+ ],
+ "unitsFile": "units-final-v20-001/units.json",
+ "witnessDir": "witness-q5-final-003",
+ "unitsSha256": "35c6c96beba63c7bc445c6aab12f8ffec845c3dd6047e962d11eb7903d0d8050",
+ "sourceSha256": "41a371d6a4942e26f99253e3c54d248b36e4f57f55d2e96124c98a1c21518f74",
+ "maxToolCalls": 12,
+ "promptCondition": {
+  "N": "N",
+  "R": "R",
+  "G": "G",
+  "GW": "N"
+ },
+ "frontier": {
+  "backend": "claude",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "callTimeoutMs": 900000,
+  "cli": "2.1.329.1783 (Claude Code, channel stable)",
+  "codexCliRecorded": "0.170.0.969 (stable)"
+ },
+ "startedAt": "2026-11-21T10:17:35.706Z"
+}
