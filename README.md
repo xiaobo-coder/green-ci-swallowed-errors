@@ -1,4 +1,4 @@
-# Green CI, Swallowed Errors: LLM Agents Clear Exception Warnings but Leave Documented Behavior Broken
+# Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug
 
 Replication package for the journal article of the same title (Xiaobo Chen, Yan Mo, Sihong He).
 A short version of Studies 1 and 2 appeared as a workshop submission; this package covers all three studies,
