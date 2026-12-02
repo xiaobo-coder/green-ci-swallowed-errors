@@ -74,6 +74,20 @@ sanitizing, the freeze hash reported in the article.
 Hidden tests and CI run model-written code. Run them only inside an isolated container (the Study 3 harness uses
 Docker with no network, a read-only root file system and no capabilities).
 
+## Citation
+
+If you use this code or data, please cite:
+
+```bibtex
+@article{chen2026greenci,
+  title   = {Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug},
+  author  = {Chen, Xiaobo and Mo, Yan and He, Sihong},
+  journal = {arXiv preprint arXiv:2612.02421},
+  year    = {2026},
+  doi     = {10.48550/arXiv.2612.02421}
+}
+```
+
 ## License
 
 Code: MIT (`LICENSE`). Data and documentation: CC BY 4.0 (`LICENSE-DATA`).
