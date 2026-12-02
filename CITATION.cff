@@ -10,13 +10,18 @@ authors:
   - family-names: He
     given-names: Sihong
 repository-code: "https://github.com/xiaobo-coder/green-ci-swallowed-errors"
+url: "https://arxiv.org/abs/2612.02421"
+identifiers:
+  - type: doi
+    value: 10.48550/arXiv.2612.02421
+    description: "arXiv preprint"
 license: MIT
 version: "emse-v1"
 date-released: 2026-11-30
 keywords: [LLM agents, static analysis, exception handling, continuous integration, program repair]
 preferred-citation:
   type: article
-  title: "Green CI, Swallowed Errors: LLM Agents Clear Exception Warnings but Leave Documented Behavior Broken"
+  title: "Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug"
   authors:
     - family-names: Chen
       given-names: Xiaobo
@@ -25,5 +30,9 @@ preferred-citation:
       given-names: Yan
     - family-names: He
       given-names: Sihong
+  journal: "arXiv preprint arXiv:2612.02421"
+  doi: 10.48550/arXiv.2612.02421
+  url: "https://arxiv.org/abs/2612.02421"
   status: preprint
   year: 2026
+  month: 12
