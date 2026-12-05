@@ -1,8 +1,8 @@
 # Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug
 
 Replication package for the journal article of the same title (Xiaobo Chen, Yan Mo, Sihong He).
-A short version of Studies 1 and 2 appeared as a workshop submission; this package covers all three studies,
-the field check and every post hoc analysis in the article.
+One additional note: a shorter, non-archival version of the paper was **accepted** on December 2, 2026, to the AAAI 2027 Workshop on Agentic Software Engineering, which will take place in Montreal, Canada.
+This package covers all three studies, the field check and every post hoc analysis in the article.
 
 ## Versions
 
